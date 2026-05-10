@@ -182,16 +182,28 @@ def run_single_experiment(
     if skip_training:
         cmd.append('--skip-training')
 
+    print(f"  Running (log: {log_file})...", flush=True)
     start_time = time.time()
+    process = None
     try:
         with open(log_file, 'w', encoding='utf-8') as log_fh:
-            result = subprocess.run(
+            process = subprocess.Popen(
                 cmd,
                 cwd=str(PROJECT_ROOT),
-                stdout=log_fh,
+                stdout=subprocess.PIPE,
                 stderr=subprocess.STDOUT,
                 text=True,
-                timeout=14400,
+            )
+            assert process.stdout is not None
+            for line in process.stdout:
+                log_fh.write(line)
+                log_fh.flush()
+                print(f"  {line.rstrip()}", flush=True)
+            process.wait(timeout=14400)
+            result = subprocess.CompletedProcess(
+                args=cmd,
+                returncode=process.returncode or 0,
+                stdout='',
             )
         elapsed = time.time() - start_time
         return {
@@ -204,6 +216,9 @@ def run_single_experiment(
         }
     except subprocess.TimeoutExpired:
         elapsed = time.time() - start_time
+        if process is not None:
+            process.kill()
+            process.wait()
         print(f"  [TIMEOUT] after {_fmt_duration(elapsed)}", flush=True)
         return {
             'mode': mode_meta['mode'],
@@ -213,6 +228,12 @@ def run_single_experiment(
             'elapsed_sec': elapsed,
             'log_file': str(log_file),
         }
+    except KeyboardInterrupt:
+        print(f"  [CANCELLED] stopping experiment...", flush=True)
+        if process is not None:
+            process.kill()
+            process.wait()
+        raise
 
 
 def main() -> None:
