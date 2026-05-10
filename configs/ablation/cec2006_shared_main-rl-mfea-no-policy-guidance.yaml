@@ -1,6 +1,6 @@
 experiment:
   name: rl_mfea_cec2006_shared_main
-  output_dir: outputs/cec2006_shared_main
+  output_dir: D:\Code\Python\RL\outputs\ablation\cec2006\rl-mfea-no-policy-guidance
   task_names:
   - g01
   - g02

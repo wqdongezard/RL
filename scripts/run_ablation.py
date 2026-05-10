@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import argparse
-import copy
 import json as _json
 import shutil
 import subprocess
@@ -105,6 +104,7 @@ def generate_ablation_config(
     base_config_path: Path,
     mode_meta: dict,
     output_config_dir: Path,
+    dataset_key: str,
 ) -> Path:
     """从基础配置生成消融实验配置，返回生成的配置文件路径。"""
     with open(base_config_path, 'r', encoding='utf-8') as f:
@@ -112,6 +112,13 @@ def generate_ablation_config(
 
     if mode_meta['add_config'] is not None:
         _deep_merge(config, mode_meta['add_config'])
+
+    # Fix: force absolute output_dir so runner's _resolve_output_dir
+    # takes the early absolute-path return, avoiding the bug where it
+    # resolves relative to configs/ablation/ instead of the project root.
+    config['experiment']['output_dir'] = str(
+        PROJECT_ROOT / 'outputs' / 'ablation' / dataset_key / mode_meta['mode'].replace('_', '-')
+    )
 
     config_name = f"{base_config_path.stem}-{mode_meta['mode'].replace('_', '-')}.yaml"
     config_path = output_config_dir / config_name
@@ -176,24 +183,36 @@ def run_single_experiment(
         cmd.append('--skip-training')
 
     start_time = time.time()
-    with open(log_file, 'w', encoding='utf-8') as log_fh:
-        result = subprocess.run(
-            cmd,
-            cwd=str(PROJECT_ROOT),
-            stdout=log_fh,
-            stderr=subprocess.STDOUT,
-            text=True,
-        )
-
-    elapsed = time.time() - start_time
-    return {
-        'mode': mode_meta['mode'],
-        'dataset': dataset_key,
-        'success': result.returncode == 0,
-        'exit_code': result.returncode,
-        'elapsed_sec': elapsed,
-        'log_file': str(log_file),
-    }
+    try:
+        with open(log_file, 'w', encoding='utf-8') as log_fh:
+            result = subprocess.run(
+                cmd,
+                cwd=str(PROJECT_ROOT),
+                stdout=log_fh,
+                stderr=subprocess.STDOUT,
+                text=True,
+                timeout=14400,
+            )
+        elapsed = time.time() - start_time
+        return {
+            'mode': mode_meta['mode'],
+            'dataset': dataset_key,
+            'success': result.returncode == 0,
+            'exit_code': result.returncode,
+            'elapsed_sec': elapsed,
+            'log_file': str(log_file),
+        }
+    except subprocess.TimeoutExpired:
+        elapsed = time.time() - start_time
+        print(f"  [TIMEOUT] after {_fmt_duration(elapsed)}", flush=True)
+        return {
+            'mode': mode_meta['mode'],
+            'dataset': dataset_key,
+            'success': False,
+            'exit_code': -1,
+            'elapsed_sec': elapsed,
+            'log_file': str(log_file),
+        }
 
 
 def main() -> None:
@@ -269,16 +288,31 @@ def main() -> None:
                 PROJECT_ROOT / ds_meta['base_config'],
                 mode_meta,
                 config_dir,
+                ds_key,
             )
             print(f"  Config: {config_path}")
 
             if args.resume:
                 output_prefix = PROJECT_ROOT / 'outputs' / 'ablation' / ds_key
-                # Check if any timestamped directory for this mode has summary.json
-                expected_output = output_prefix / mode_label
-                if expected_output.exists() and (expected_output / 'summary.json').exists():
-                    print(f"  [RESUME] Already completed, skipping")
-                    continue
+                if output_prefix.exists():
+                    found = False
+                    for subdir in sorted(output_prefix.iterdir(), reverse=True):
+                        if not subdir.is_dir():
+                            continue
+                        summary_path = subdir / 'summary.json'
+                        if not summary_path.exists():
+                            continue
+                        try:
+                            with open(summary_path, 'r', encoding='utf-8') as f:
+                                data = _json.load(f)
+                            if data.get('ablation_mode') == mode_meta['mode']:
+                                found = True
+                                print(f"  [RESUME] Found completed: {subdir.name}")
+                                break
+                        except Exception:
+                            continue
+                    if found:
+                        continue
 
             if args.dry_run:
                 skip_flag = ' --skip-training' if mode_meta['skip_training'] else ''
