@@ -1,0 +1,36 @@
+=== 3.5.5 full section ===
+
+---
+=== epsilon #1 at 212417 ===
+
+---
+=== epsilon #2 at 212417 ===
+
+---
+=== epsilon #3 at 212417 ===
+
+---
+=== epsilon #4 at 212417 ===
+
+---
+=== epsilon #5 at 212417 ===
+
+---
+=== epsilon #6 at 212417 ===
+
+---
+=== epsilon #7 at 212417 ===
+
+---
+=== epsilon #8 at 212417 ===
+
+---
+=== epsilon #9 at 212417 ===
+
+---
+=== CEC2006 section context ===
+约束连续优化问题与 CEC2020 RWCO 真实世界约束优化问题，并分别设置共享任务与显式 train/validation/test 拆分协议，构建统一的问题接口、训练评测流程和结果统计框架，为多任务约束优化研究提供标准化实验平台。<w:tab w:val="num" w:pos="720"/></w:tabs><w:spacing w:line="400" w:lineRule="exact"/><w:ind w:firstLineChars="200" w:firstLine="480"/><w:rPr><w:szCs w:val="28"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:eastAsia="宋体" w:hAnsi="Times New Roman"/></w:rPr><w:t xml:space="preserve">2. 设计固定参数的 CDE 基线搜索内核，将差分变异、精英引导、二项式交叉、概率局部搜索与可行优先替换机制进行整合，为强化学习增强前后的性能对比提供可靠参照。
+---
+=== 4.4.2 section ===
+相对误差</w:r><w:r w:rsidR="00985932"><w:rPr><w:rFonts w:hint="eastAsia"/><w:noProof/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r><w:r w:rsidR="00985932"><w:rPr><w:rFonts w:hint="eastAsia"/><w:noProof/></w:rPr><w:instrText xml:space="preserve"> </w:instrText></w:r><w:r w:rsidR="00985932"><w:rPr><w:noProof/></w:rPr><w:instrText>PAGEREF _Toc228212670 \h</w:instrText></w:r><w:r w:rsidR="00985932"><w:rPr><w:rFonts w:hint="eastAsia"/><w:noProof/></w:rPr><w:instrText xml:space="preserve"> </w:instrText></w:r><w:r w:rsidR="00985932"><w:rPr><w:rFonts w:hint="eastAsia"/><w:noProof/></w:rPr></w:r><w:r w
+---

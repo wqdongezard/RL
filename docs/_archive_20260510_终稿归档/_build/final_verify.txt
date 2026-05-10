@@ -1,0 +1,31 @@
+[1] Gupta: FOUND
+[2] Eiben: FOUND
+[8] Tan: FOUND
+[3] Deb: FOUND
+[9] Storn: FOUND
+
+TOC 4.5.4 fix: OK
+Action space 8-tuple: OK
+Phase-aware weights: OK
+Archive component: OK
+Event reward coef fix: OK
+Archive event rewards: OK
+Delayed credit assignment: OK
+3.5.5 notation fix: OK
+Variable symbols restored: OK
+MPS ≥ 0 explanation: OK
+State space binning: OK
+RTS formula update: MISSING
+PIR denominator: OK
+Relative error ε_0: OK
+g10/g16 exclusion: OK
+CEC2020 task selection: OK
+Negative transfer guard: OK
+Storage complexity: OK
+stable_refine sigma: OK
+Tie criterion: OK
+MPS formula update: OK
+
+=== Chapter 5 verification (should be unchanged) ===
+Ch5: g24: PRESENT at 1010910
+Ch5: rwco25 PIR 65.98: PRESENT at 1117651

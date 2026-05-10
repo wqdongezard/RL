@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Read(//tmp/**)",
+      "Bash(python docs/_tmp_unpack/debug3.py)",
+      "Bash(python docs/_tmp_unpack/debug4.py)",
+      "Bash(python docs/_tmp_unpack/debug7.py)",
+      "Bash(python docs/fix_remaining.py)",
+      "Bash(pandoc \"d:/Code/Python/RL/docs/初稿_d.docx\" -t markdown --wrap=none)"
+    ],
+    "additionalDirectories": [
+      "d:\\Code\\Python\\RL\\docs"
+    ]
+  }
+}

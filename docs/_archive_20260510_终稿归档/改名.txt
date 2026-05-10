@@ -1,0 +1,42 @@
+是的，如果按学术严谨性，当前的 MFEA / RL-MFEA 命名不够贴切。更贴近真实实现的名字应该突出三件事：差分进化搜索内核、约束优化、RL 参数控制/策略迁移。
+
+我建议这样改：
+
+基线算法：CDE-LS 或 ECDE
+含义可以是：
+
+Constrained Differential Evolution with Local Search
+带局部搜索与约束处理的差分进化算法
+
+更完整一点：
+
+CRDE：Constraint-Repaired Differential Evolution
+约束修复差分进化算法
+
+强化学习版本：RL-CDE 或 RL-CRDE
+含义是：
+
+Reinforcement Learning Controlled Constrained Differential Evolution
+强化学习控制的约束差分进化算法
+
+如果你想突出多任务训练和策略迁移，最推荐：
+
+MT-RL-CDE
+Multi-Task Reinforcement Learning Controlled Constrained Differential Evolution
+多任务强化学习控制的约束差分进化算法
+
+对应中文可以写成：
+
+多任务强化学习参数控制约束差分进化算法
+
+我认为最稳的一组命名是：
+
+基线：CDE-LS，即“带局部搜索与约束修复的约束差分进化算法”
+本文方法：MT-RL-CDE，即“多任务强化学习参数控制约束差分进化算法”
+如果论文里还想保留原来的名字，可以用过渡写法：
+
+为避免与经典 MFEA 产生混淆，本文将原 RL-MFEA 更准确地命名为 MT-RL-CDE，即多任务强化学习参数控制约束差分进化算法；其基线方法记为 CDE-LS。
+
+一句最推荐的论文表述：
+
+本文提出一种多任务强化学习参数控制约束差分进化算法 MT-RL-CDE。该方法以带局部搜索与约束修复的约束差分进化算法 CDE-LS 为搜索内核，通过跨任务共享 Q-learning 控制器，在不同搜索状态下自适应选择进化参数动作组合。

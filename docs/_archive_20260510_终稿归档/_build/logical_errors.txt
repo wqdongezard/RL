@@ -1,0 +1,35 @@
+Found 10 issues:
+
+1. ORPHANED REF: [2] found: ...将参数控制建模为序列决策问题并用强化学习进行调度，能够在复杂约束场景下实现更灵活的阶段感知参数切换。[2]
+然而，当优化问题进一步叠加复杂约束条件后，多任务迁移会面临新的困难。一方面，不同任务的可行域...
+
+2. ORPHANED REF: [8] found: ...个体级迁移扩展到策略级迁移，在理论上具有明确合理性，也构成了强化学习增强型多任务优化方法的重要基础。[8]
+2.2约束连续优化的可行性理论
+约束连续优化问题的一般形式可表示为
+
+subject to
+...
+
+3. XML ARTIFACT: <w: in text: ...享控制策略实现参数经验的策略级复用。
+本文完成的工作如下：
+<w:tab w:val="num" w:pos="720"/></w:tabs><w:spacin...
+
+4. XML ARTIFACT: </w: in text: ...:tab w:val="num" w:pos="720"/></w:tabs><w:spacing w:line="400" w:lineRule="exact...
+
+5. XML ARTIFACT: <w:t in text: ...享控制策略实现参数经验的策略级复用。
+本文完成的工作如下：
+<w:tab w:val="num" w:pos="720"/></w:tabs><w:spacin...
+
+6. XML ARTIFACT: w:val= in text: ...参数经验的策略级复用。
+本文完成的工作如下：
+<w:tab w:val="num" w:pos="720"/></w:tabs><w:spacing w:lin...
+
+7. XML ARTIFACT: w:pos= in text: ...本文完成的工作如下：
+<w:tab w:val="num" w:pos="720"/></w:tabs><w:spacing w:line="400" w:li...
+
+8. EMPTY PARAGRAPHS: 149 empty paragraphs found
+
+9. TITLE MISMATCH: "<w:tab w:val="right" w:leader="dot" w:pos="8494"/></w:tabs><w:ind w:left="960"/>" still references 进化多任务优化
+
+10. TITLE MISMATCH: "1.2.1 进化多任务优化研究现状" still references 进化多任务优化
+

@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1880" height="1040" viewBox="0 0 1880 1040">
+<defs><linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#075BB9"/><stop offset="100%" stop-color="#1267CF"/></linearGradient><filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#D8E2F1" flood-opacity="0.8"/></filter></defs>
+<text x="940.0" y="38.0" font-family="Microsoft YaHei" font-size="38" font-weight="700" fill="#113A77" text-anchor="middle" dominant-baseline="middle">RL-MEFA 关键算法流程</text>
+<rect x="20" y="80" width="335" height="48" rx="5" ry="5" fill="url(#blueGrad)" />
+<text x="187.5" y="104.0" font-family="Microsoft YaHei" font-size="25" font-weight="700" fill="white" text-anchor="middle" dominant-baseline="middle">1. 输入与任务集</text>
+<rect x="410" y="80" width="1000" height="48" rx="5" ry="5" fill="url(#blueGrad)" />
+<text x="910.0" y="104.0" font-family="Microsoft YaHei" font-size="25" font-weight="700" fill="white" text-anchor="middle" dominant-baseline="middle">2. 训练阶段</text>
+<rect x="1470" y="80" width="390" height="48" rx="5" ry="5" fill="url(#blueGrad)" />
+<text x="1665.0" y="104.0" font-family="Microsoft YaHei" font-size="25" font-weight="700" fill="white" text-anchor="middle" dominant-baseline="middle">3. 部署评估阶段</text>
+<line x1="382" y1="78" x2="382" y2="995" stroke="#9AA7B7" stroke-width="2" stroke-dasharray="10 10" />
+<line x1="1436" y1="78" x2="1436" y2="995" stroke="#9AA7B7" stroke-width="2" stroke-dasharray="10 10" />
+<rect x="20" y="195" width="325" height="128" rx="8" ry="8" fill="#F8FBFF" stroke="#1D5FBF" stroke-width="2"/>
+<rect x="45" y="231" width="46" height="60" rx="5" ry="5" fill="white" stroke="#0B57B8" stroke-width="4"/>
+<rect x="57" y="224" width="22" height="13" rx="4" ry="4" fill="white" stroke="#0B57B8" stroke-width="4"/>
+<line x1="57" y1="248" x2="76" y2="248" stroke="#0B57B8" stroke-width="4" />
+<line x1="81" y1="246" x2="84" y2="251" stroke="#0B57B8" stroke-width="3" />
+<line x1="57" y1="262" x2="76" y2="262" stroke="#0B57B8" stroke-width="4" />
+<line x1="81" y1="260" x2="84" y2="265" stroke="#0B57B8" stroke-width="3" />
+<line x1="57" y1="276" x2="76" y2="276" stroke="#0B57B8" stroke-width="4" />
+<line x1="81" y1="274" x2="84" y2="279" stroke="#0B57B8" stroke-width="3" />
+<text x="145" y="226.0" font-family="Microsoft YaHei" font-size="22" font-weight="700" fill="#161616" text-anchor="start" dominant-baseline="auto">约束优化任务集 T</text>
+<text x="145" y="260.0" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="start" dominant-baseline="auto">目标函数、约束条件</text>
+<text x="145" y="280.06" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="start" dominant-baseline="auto">变量边界、参考最优值等</text>
+<rect x="20" y="380" width="325" height="128" rx="8" ry="8" fill="#F8FBFF" stroke="#1D5FBF" stroke-width="2"/>
+<circle cx="52" cy="446" r="7" fill="#0B57B8"/>
+<line x1="59" y1="446" x2="97" y2="426" stroke="#0B57B8" stroke-width="5" />
+<line x1="59" y1="446" x2="97" y2="466" stroke="#0B57B8" stroke-width="5" />
+<line x1="87" y1="431" x2="101" y2="423" stroke="#0B57B8" stroke-width="4" />
+<polygon points="101,423 95.96148851437012,431.63790495485887 91.00009913080179,422.9554735336143" fill="#0B57B8" />
+<line x1="87" y1="461" x2="101" y2="469" stroke="#0B57B8" stroke-width="4" />
+<polygon points="101,469 91.00009913080179,469.0445264663857 95.96148851437012,460.36209504514113" fill="#0B57B8" />
+<text x="145" y="411.0" font-family="Microsoft YaHei" font-size="22" font-weight="700" fill="#161616" text-anchor="start" dominant-baseline="auto">动作空间 A</text>
+<text x="145" y="445.0" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="start" dominant-baseline="auto">baseline / explore / repair</text>
+<text x="145" y="465.06" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="start" dominant-baseline="auto">refine / stable_refine</text>
+<rect x="20" y="565" width="325" height="128" rx="8" ry="8" fill="#F8FBFF" stroke="#1D5FBF" stroke-width="2"/>
+<rect x="45" y="601" width="56" height="56" rx="2" ry="2" fill="white" stroke="#0B57B8" stroke-width="4"/>
+<line x1="63.7" y1="601" x2="63.7" y2="657" stroke="#0B57B8" stroke-width="3" />
+<line x1="45" y1="619.7" x2="101" y2="619.7" stroke="#0B57B8" stroke-width="3" />
+<line x1="82.4" y1="601" x2="82.4" y2="657" stroke="#0B57B8" stroke-width="3" />
+<line x1="45" y1="638.4" x2="101" y2="638.4" stroke="#0B57B8" stroke-width="3" />
+<text x="145" y="596.0" font-family="Microsoft YaHei" font-size="22" font-weight="700" fill="#161616" text-anchor="start" dominant-baseline="auto">共享 Q 表</text>
+<text x="145" y="630.0" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="start" dominant-baseline="auto">Q(s, a) 状态-动作价值</text>
+<text x="145" y="650.06" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="start" dominant-baseline="auto">跨任务共享控制经验</text>
+<rect x="20" y="750" width="325" height="128" rx="8" ry="8" fill="#F8FBFF" stroke="#1D5FBF" stroke-width="2"/>
+<line x1="98.0" y1="813.0" x2="106.0" y2="813.0" stroke="#0B57B8" stroke-width="6" />
+<line x1="91.55634918610404" y1="828.5563491861041" x2="97.21320343559643" y2="834.2132034355964" stroke="#0B57B8" stroke-width="6" />
+<line x1="76.0" y1="835.0" x2="76.0" y2="843.0" stroke="#0B57B8" stroke-width="6" />
+<line x1="60.44365081389596" y1="828.5563491861041" x2="54.78679656440357" y2="834.2132034355964" stroke="#0B57B8" stroke-width="6" />
+<line x1="54.0" y1="813.0" x2="46.0" y2="813.0" stroke="#0B57B8" stroke-width="6" />
+<line x1="60.44365081389595" y1="797.4436508138959" x2="54.78679656440357" y2="791.7867965644036" stroke="#0B57B8" stroke-width="6" />
+<line x1="76.0" y1="791.0" x2="76.0" y2="783.0" stroke="#0B57B8" stroke-width="6" />
+<line x1="91.55634918610404" y1="797.4436508138959" x2="97.21320343559643" y2="791.7867965644035" stroke="#0B57B8" stroke-width="6" />
+<circle cx="76" cy="813" r="23" fill="none" stroke="#0B57B8" stroke-width="5"/>
+<circle cx="76" cy="813" r="9" fill="none" stroke="#0B57B8" stroke-width="5"/>
+<text x="145" y="781.0" font-family="Microsoft YaHei" font-size="22" font-weight="700" fill="#161616" text-anchor="start" dominant-baseline="auto">MEFA 参数接口</text>
+<text x="145" y="815.0" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="start" dominant-baseline="auto">F、CR、局部搜索</text>
+<text x="145" y="835.06" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="start" dominant-baseline="auto">约束修复、epsilon-level</text>
+<rect x="445" y="150" width="315" height="70" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="602.5" y="173.79000000000002" font-family="Microsoft YaHei" font-size="19" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.1 任务采样</text>
+<text x="602.5" y="196.21" font-family="Microsoft YaHei" font-size="19" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">difficulty_weighted / balanced</text>
+<line x1="602.5" y1="220" x2="602.5" y2="240" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="602.5,240 597.5,231.3397459621556 607.5,231.3397459621556" fill="#1A1A1A" />
+<rect x="445" y="250" width="315" height="60" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="602.5" y="280.0" font-family="Microsoft YaHei" font-size="19" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.2 初始化种群 P0</text>
+<line x1="602.5" y1="310" x2="602.5" y2="340" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="602.5,340 597.5,331.33974596215563 607.5,331.33974596215563" fill="#1A1A1A" />
+<rect x="445" y="350" width="315" height="96" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="602.5" y="377.94" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.3 状态编码 st：</text>
+<text x="602.5" y="398.0" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">进度、可行率、改进、违约</text>
+<text x="602.5" y="418.06" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">任务元信息</text>
+<line x1="602.5" y1="446" x2="602.5" y2="470" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="602.5,470 597.5,461.33974596215563 607.5,461.33974596215563" fill="#1A1A1A" />
+<rect x="445" y="480" width="315" height="78" rx="10" ry="10" fill="#EAF6E4" stroke="#4D8E45" stroke-width="2"/>
+<text x="602.5" y="507.78999999999996" font-family="Microsoft YaHei" font-size="19" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.4 epsilon-greedy 选择动作 at</text>
+<text x="602.5" y="530.2099999999999" font-family="Microsoft YaHei" font-size="19" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">基于 Q 表 Q(st, a)</text>
+<line x1="602.5" y1="558" x2="602.5" y2="590" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="602.5,590 597.5,581.3397459621556 607.5,581.3397459621556" fill="#1A1A1A" />
+<rect x="445" y="600" width="315" height="58" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="602.5" y="629.0" font-family="Microsoft YaHei" font-size="19" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.5 MEFA 单代进化</text>
+<line x1="602.5" y1="658" x2="602.5" y2="690" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="602.5,690 597.5,681.3397459621556 607.5,681.3397459621556" fill="#1A1A1A" />
+<rect x="445" y="700" width="315" height="100" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="602.5" y="729.9399999999999" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.6 阶段感知奖励 rt：</text>
+<text x="602.5" y="749.9999999999999" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">目标改进 + 违约下降 +</text>
+<text x="602.5" y="770.06" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">可行率提升 + 档案改进</text>
+<line x1="602.5" y1="800" x2="602.5" y2="815" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="602.5,815 597.5,806.3397459621556 607.5,806.3397459621556" fill="#1A1A1A" />
+<rect x="445" y="825" width="315" height="95" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="602.5" y="862.47" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.7 按 reward_update_interval</text>
+<text x="602.5" y="882.53" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">窗口化更新 Q 表</text>
+<line x1="427" y1="870" x2="398" y2="870" stroke="#1A1A1A" stroke-width="2.2" />
+<line x1="398" y1="870" x2="398" y2="403" stroke="#1A1A1A" stroke-width="2.2" />
+<line x1="398" y1="403" x2="445" y2="403" stroke="#1A1A1A" stroke-width="2.2" />
+<line x1="398" y1="403" x2="445" y2="403" stroke="#1A1A1A" stroke-width="2.2" />
+<polygon points="445,403 436.33974596215563,408.0 436.33974596215563,398.0" fill="#1A1A1A" />
+<rect x="860" y="150" width="430" height="580" rx="14" ry="14" fill="white" stroke="#1D5FBF" stroke-width="2" stroke-dasharray="9 8"/>
+<text x="1075.0" y="188.0" font-family="Microsoft YaHei" font-size="24" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.5 MEFA 单代进化子流程</text>
+<rect x="900" y="238" width="350" height="43" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1075.0" y="259.5" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.5.1  精英选择</text>
+<line x1="1075.0" y1="281" x2="1075.0" y2="293" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="1075.0,293 1070.0,284.33974596215563 1080.0,284.33974596215563" fill="#1A1A1A" />
+<rect x="900" y="295" width="350" height="43" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1075.0" y="316.5" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.5.2  差分变异</text>
+<line x1="1075.0" y1="338" x2="1075.0" y2="350" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="1075.0,350 1070.0,341.33974596215563 1080.0,341.33974596215563" fill="#1A1A1A" />
+<rect x="900" y="352" width="350" height="43" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1075.0" y="373.5" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.5.3  二项式交叉</text>
+<line x1="1075.0" y1="395" x2="1075.0" y2="407" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="1075.0,407 1070.0,398.33974596215563 1080.0,398.33974596215563" fill="#1A1A1A" />
+<rect x="900" y="409" width="350" height="43" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1075.0" y="430.5" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.5.4  局部高斯扰动</text>
+<line x1="1075.0" y1="452" x2="1075.0" y2="464" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="1075.0,464 1070.0,455.33974596215563 1080.0,455.33974596215563" fill="#1A1A1A" />
+<rect x="900" y="466" width="350" height="43" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1075.0" y="487.5" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.5.5  边界截断</text>
+<line x1="1075.0" y1="509" x2="1075.0" y2="521" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="1075.0,521 1070.0,512.3397459621556 1080.0,512.3397459621556" fill="#1A1A1A" />
+<rect x="900" y="523" width="350" height="43" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1075.0" y="544.5" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.5.6  方向性约束修复</text>
+<line x1="1075.0" y1="566" x2="1075.0" y2="578" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="1075.0,578 1070.0,569.3397459621556 1080.0,569.3397459621556" fill="#1A1A1A" />
+<rect x="900" y="580" width="350" height="43" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1075.0" y="601.5" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.5.7  epsilon-level 可行优先替换</text>
+<line x1="1075.0" y1="623" x2="1075.0" y2="635" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="1075.0,635 1070.0,626.3397459621556 1080.0,626.3397459621556" fill="#1A1A1A" />
+<rect x="900" y="637" width="350" height="43" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1075.0" y="658.5" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.5.8  严格 best-so-far 档案</text>
+<line x1="760" y1="629" x2="860" y2="629" stroke="#1D5FBF" stroke-width="2.2" stroke-dasharray="8 8" />
+<polygon points="860,629 851.3397459621556,634.0 851.3397459621556,624.0" fill="#1D5FBF" />
+<rect x="895" y="835" width="220" height="70" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1005.0" y="859.38" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.8 验证 checkpoint</text>
+<text x="1005.0" y="880.62" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">固定轮次/时间间隔</text>
+<line x1="760" y1="872" x2="895" y2="872" stroke="#1D5FBF" stroke-width="2.2" stroke-dasharray="8 8" />
+<polygon points="895,872 886.3397459621556,877.0 886.3397459621556,867.0" fill="#1D5FBF" />
+<rect x="1175" y="835" width="210" height="70" rx="10" ry="10" fill="#EAF6E4" stroke="#4D8E45" stroke-width="2"/>
+<text x="1280.0" y="859.38" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">2.9 选择最佳 Q 表</text>
+<text x="1280.0" y="880.62" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">保证集性能最优</text>
+<line x1="1115" y1="872" x2="1175" y2="872" stroke="#1A1A1A" stroke-width="2.2" />
+<polygon points="1175,872 1166.3397459621556,877.0 1166.3397459621556,867.0" fill="#1A1A1A" />
+<rect x="1495" y="145" width="335" height="60" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1662.5" y="164.97" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">3.1 冻结 Q 表</text>
+<text x="1662.5" y="185.03" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">使用验证选定的最佳 Q 表</text>
+<line x1="1662.5" y1="205" x2="1662.5" y2="235" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="1662.5,235 1657.5,226.3397459621556 1667.5,226.3397459621556" fill="#1A1A1A" />
+<rect x="1495" y="245" width="335" height="88" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1662.5" y="267.76" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">3.2 状态编码 st</text>
+<text x="1662.5" y="289.0" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">进度、可行率、改进、违约</text>
+<text x="1662.5" y="310.24" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">任务元信息</text>
+<line x1="1662.5" y1="333" x2="1662.5" y2="360" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="1662.5,360 1657.5,351.33974596215563 1667.5,351.33974596215563" fill="#1A1A1A" />
+<rect x="1495" y="370" width="335" height="78" rx="10" ry="10" fill="#EAF6E4" stroke="#4D8E45" stroke-width="2"/>
+<text x="1662.5" y="398.38" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">3.3 安全动作选择</text>
+<text x="1662.5" y="419.62" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">argmax Q + 近邻估计/回退/掩码</text>
+<rect x="1485" y="500" width="360" height="310" rx="14" ry="14" fill="white" stroke="#1D5FBF" stroke-width="2" stroke-dasharray="9 8"/>
+<text x="1665.0" y="533.0" font-family="Microsoft YaHei" font-size="21" font-weight="700" fill="#113A77" text-anchor="middle" dominant-baseline="middle">3.x 安全保护模块</text>
+<rect x="1515" y="563" width="300" height="37" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1665.0" y="581.5" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">3.x.1  近邻状态估计</text>
+<rect x="1515" y="609" width="300" height="37" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1665.0" y="627.5" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">3.x.2  未知状态安全回退</text>
+<rect x="1515" y="655" width="300" height="37" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1665.0" y="673.5" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">3.x.3  低置信 Q 保护</text>
+<rect x="1515" y="701" width="300" height="37" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1665.0" y="719.5" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">3.x.4  脆弱阶段动作掩码</text>
+<rect x="1515" y="747" width="300" height="37" rx="10" ry="10" fill="white" stroke="#1D5FBF" stroke-width="2"/>
+<text x="1665.0" y="765.5" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">3.x.5  negative transfer guard</text>
+<line x1="1662.5" y1="448" x2="1662.5" y2="500" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="1662.5,500 1657.5,491.33974596215563 1667.5,491.33974596215563" fill="#1A1A1A" />
+<rect x="1465" y="855" width="390" height="105" rx="10" ry="10" fill="#EAF6E4" stroke="#4D8E45" stroke-width="2"/>
+<text x="1660.0" y="895.6999999999999" font-family="Microsoft YaHei" font-size="20" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">3.4 测试任务结果：</text>
+<text x="1660.0" y="919.3" font-family="Microsoft YaHei" font-size="20" font-weight="400" fill="#161616" text-anchor="middle" dominant-baseline="middle">收敛曲线、PIR、STR/NTR、显著性检验</text>
+<rect x="1495" y="918" width="12" height="18" rx="1" ry="1" fill="#F2FAEF" stroke="#4D8E45" stroke-width="2"/>
+<rect x="1514" y="905" width="12" height="31" rx="1" ry="1" fill="#F2FAEF" stroke="#4D8E45" stroke-width="2"/>
+<rect x="1533" y="891" width="12" height="45" rx="1" ry="1" fill="#F2FAEF" stroke="#4D8E45" stroke-width="2"/>
+<line x1="1499" y1="923" x2="1517" y2="912" stroke="#4D8E45" stroke-width="4" />
+<line x1="1517" y1="912" x2="1533" y2="917" stroke="#4D8E45" stroke-width="4" />
+<line x1="1533" y1="917" x2="1554" y2="892" stroke="#4D8E45" stroke-width="4" />
+<line x1="1533" y1="917" x2="1554" y2="892" stroke="#4D8E45" stroke-width="4" />
+<polygon points="1554,892 1552.2583174603913,901.8471590792077 1544.6012688124952,895.4152382149749" fill="#4D8E45" />
+<line x1="1662.5" y1="810" x2="1662.5" y2="855" stroke="#1A1A1A" stroke-width="2.4" />
+<polygon points="1662.5,855 1657.5,846.3397459621556 1667.5,846.3397459621556" fill="#1A1A1A" />
+<line x1="1385" y1="872" x2="1435" y2="872" stroke="#1D5FBF" stroke-width="2.2" stroke-dasharray="8 8" />
+<line x1="1435" y1="872" x2="1435" y2="913" stroke="#1D5FBF" stroke-width="2.2" stroke-dasharray="8 8" />
+<line x1="1435" y1="913" x2="1465" y2="913" stroke="#1D5FBF" stroke-width="2.2" stroke-dasharray="8 8" />
+<line x1="1435" y1="913" x2="1465" y2="913" stroke="#1D5FBF" stroke-width="2.2" stroke-dasharray="8 8" />
+<polygon points="1465,913 1456.3397459621556,918.0 1456.3397459621556,908.0" fill="#1D5FBF" />
+</svg>

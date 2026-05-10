@@ -1,0 +1,9 @@
+RTS: first body occurrence at pos 791391
+Context: '两个角度描述共享控制策略的效果，但二者均未显式计入负迁移带来的风险。若一种策略在大多数任务上表现良好，却在少数任务上引入极强退化，其整体实用性仍然存疑。为此，本文定义稳健迁移分数（Robust Transfer Score, RTS）为'
+
+稳健迁移分数: first body occurrence at pos 788632
+Context: '4.5.4 稳健迁移分数'
+
+迁移效率 TE: first body occurrence at pos -1
+Robust Transfer Score: first body occurrence at pos 791368
+Context: '两个角度描述共享控制策略的效果，但二者均未显式计入负迁移带来的风险。若一种策略在大多数任务上表现良好，却在少数任务上引入极强退化，其整体实用性仍然存疑。为此，本文定义稳健迁移分数（Robust Transfer Score, RTS）为'
