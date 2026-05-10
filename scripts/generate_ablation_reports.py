@@ -52,8 +52,11 @@ def load_all_summaries(output_dirs: dict[str, Path]) -> dict:
     """加载所有消融模式的 summary.json。"""
     summaries = {}
     for mode, dir_path in output_dirs.items():
-        with open(dir_path / 'summary.json', 'r', encoding='utf-8') as f:
-            summaries[mode] = json.load(f)
+        try:
+            with open(dir_path / 'summary.json', 'r', encoding='utf-8') as f:
+                summaries[mode] = json.load(f)
+        except (json.JSONDecodeError, OSError):
+            continue
     return summaries
 
 
@@ -194,16 +197,6 @@ def build_guard_analysis(diagnostics: dict) -> list[dict]:
     return rows
 
 
-def _fmt_pct(value: float) -> str:
-    return f"{value * 100:.2f}%"
-
-
-def _fmt_duration(seconds: float) -> str:
-    h = int(seconds // 3600)
-    m = int((seconds % 3600) // 60)
-    if h > 0:
-        return f"{h}h{m:02d}m"
-    return f"{m}m"
 
 
 def generate_report(
