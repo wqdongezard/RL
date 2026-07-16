@@ -84,6 +84,19 @@ This is the complete multi-task RL-CDE training configuration. It trains the
 Q-table for 120 episodes, then evaluates CDE and RL-CDE on six CEC2006 tasks
 with three seeds. The Q-table is saved inside the timestamped output folder.
 
+The formal, like-for-like comparison set is:
+
+| YAML | Backend/device | Purpose |
+| --- | --- | --- |
+| `configs/cec2006_numpy_train.yaml` | NumPy / CPU | Legacy formal baseline |
+| `configs/cec2006_evox_cpu_train.yaml` | EvoX / CPU | Isolate EvoX implementation overhead |
+| `configs/cec2006_evox_cuda_train.yaml` | EvoX / CUDA | Test GPU execution path |
+
+All three have the same tasks, seeds, population size, generations, training
+episodes, actions, reward settings, and Q-learning settings. Run them one at a
+time and compare the `training_wall_clock_time_sec` and
+`evaluation_wall_clock_time_sec` fields in each `summary.json`.
+
 To train only, create a second run configuration using
 `scripts/train_rl.py` and these parameters:
 
@@ -101,9 +114,11 @@ Replace the directory name with the actual training output directory.
 
 ## 5. Measure Whether EvoX Is Faster
 
-Run these two configurations separately, after closing unrelated GPU-heavy
-applications. Both use the same task (`g06`), seed, population size (160),
-generation count (300), and fixed baseline action:
+The two `*_benchmark.yaml` files are only small smoke benchmarks. For a formal
+experiment, use the three `*_train.yaml` files in section 4. If you want a
+fast initial timing check, run these two configurations separately after
+closing unrelated GPU-heavy applications. Both use the same task (`g06`),
+seed, population size (160), generation count (300), and fixed baseline action:
 
 ```text
 --config configs/cec2006_numpy_benchmark.yaml

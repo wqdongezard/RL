@@ -1,0 +1,81 @@
+experiment:
+  name: cec2006_numpy_train
+  output_dir: outputs/cec2006_numpy_train
+  task_names: [g01, g04, g06, g10, g17, g24]
+  seeds: [0, 1, 2]
+  validation_seeds: [0, 1]
+  base_seed: 20260716
+  infeasible_penalty: 1000000.0
+
+statistics:
+  bootstrap_resamples: 500
+  bootstrap_seed: 20260717
+
+optimizer:
+  backend: numpy
+  device: cpu
+  pop_size: 80
+  generations: 200
+  elite_fraction: 0.2
+  baseline_action:
+    label: baseline
+    F: 0.65
+    CR: 0.90
+    local_search_prob: 0.10
+    local_search_sigma: 0.04
+
+rl:
+  train_episodes: 120
+  reward_update_interval: 5
+  task_sampling: balanced
+  q_table_file: q_table.json
+  load_existing_q_table: false
+  include_baseline_action: true
+  q_learning:
+    learning_rate: 0.18
+    gamma: 0.94
+    epsilon: 0.30
+    epsilon_min: 0.05
+    epsilon_decay: 0.994
+  state_encoder:
+    progress_bins: 5
+    feasibility_bins: 4
+    improvement_bins: 4
+    violation_bins: 4
+    violation_log_lower: -12.0
+    violation_log_upper: 8.0
+  reward_weights:
+    improvement: 1.0
+    feasibility: 0.35
+    violation: 0.30
+    archive: 0.45
+  policy_guidance:
+    fallback_on_unseen: true
+    min_q_gap: 0.015
+    neighbor_top_k: 6
+    neighbor_min_exact_matches: 4
+  action_space:
+    - label: balanced_search
+      F: 0.70
+      CR: 0.90
+      local_search_prob: 0.10
+      local_search_sigma: 0.04
+      repair_prob: 0.25
+      repair_attempts: 4
+      repair_sigma: 0.025
+      repair_blend: 0.35
+    - label: constraint_repair_first
+      F: 0.55
+      CR: 0.65
+      local_search_prob: 0.30
+      local_search_sigma: 0.03
+      repair_prob: 0.85
+      repair_attempts: 8
+      repair_sigma: 0.02
+      repair_blend: 0.60
+
+logging:
+  enabled: true
+  generation_interval: 20
+  show_training_progress: true
+  show_evaluation_progress: true
