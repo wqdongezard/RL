@@ -147,6 +147,10 @@ class ExperimentRunner:
         stats_cfg = config.get('statistics', {})
 
         self.task_splits = self._parse_task_splits(exp)
+        self.optimizer_backend = str(opt.get('backend', 'numpy')).strip().lower()
+        if self.optimizer_backend not in {'numpy', 'evox'}:
+            raise ValueError("optimizer.backend must be either 'numpy' or 'evox'")
+        self.optimizer_device = str(opt.get('device', 'cpu')).strip().lower()
         self.eval_seeds = [int(seed) for seed in exp.get('seeds', [0, 1, 2, 3, 4])]
         self.validation_seeds = [int(seed) for seed in exp.get('validation_seeds', self.eval_seeds)]
         self.base_seed = int(exp.get('base_seed', 2026))
