@@ -285,6 +285,22 @@ class ExperimentRunner:
             ablation=self.rl_ablation,
             reward_update_interval=int(rl.get('reward_update_interval', rl.get('temporal_credit_window', 1))),
         )
+        if self.optimizer_backend == 'evox':
+            from src.evox_adapter.backend import build_evox_optimizers
+
+            self.cde_optimizer, self.rl_optimizer = build_evox_optimizers(
+                config=self.cde_config,
+                baseline_action=baseline_action,
+                actions=actions,
+                agent=self.agent,
+                state_encoder=self.state_encoder,
+                reward_weights=reward_weights,
+                baseline_action_index=baseline_action_index,
+                policy_guidance=policy_guidance,
+                ablation=self.rl_ablation,
+                reward_update_interval=int(rl.get('reward_update_interval', rl.get('temporal_credit_window', 1))),
+                device=self.optimizer_device,
+            )
 
         self.validation_config = self._parse_validation_config(rl.get('model_selection', {}))
         self.validation_selection_info: dict = {
@@ -623,6 +639,8 @@ class ExperimentRunner:
         payload['resolved'] = {
             'output_dir': str(self.output_dir),
             'q_table_path': str(self.q_table_path),
+            'optimizer_backend': self.optimizer_backend,
+            'optimizer_device': self.optimizer_device,
             'state_encoder': self._state_encoder_summary(),
         }
         return payload
@@ -1489,6 +1507,8 @@ class ExperimentRunner:
     ) -> dict:
         return {
             'config': self.config_path,
+            'optimizer_backend': self.optimizer_backend,
+            'optimizer_device': self.optimizer_device,
             'resolved_config': str(self.resolved_config_path),
             'config_snapshot': str(self.config_snapshot_path),
             'output_dir': str(self.output_dir),

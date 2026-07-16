@@ -1,0 +1,32 @@
+experiment:
+  name: cec2006_evox_quickstart
+  output_dir: outputs/cec2006_evox_quickstart
+  task_names: [g06]
+  seeds: [0]
+  base_seed: 20260716
+  infeasible_penalty: 1000000.0
+
+statistics:
+  bootstrap_resamples: 20
+  bootstrap_seed: 20260717
+
+optimizer:
+  backend: evox
+  device: cpu
+  pop_size: 16
+  generations: 8
+  elite_fraction: 0.25
+  baseline_action:
+    label: baseline
+    F: 0.65
+    CR: 0.90
+    local_search_prob: 0.10
+    local_search_sigma: 0.04
+
+rl:
+  train_episodes: 1
+  load_existing_q_table: false
+  action_space: []
+
+logging:
+  enabled: false

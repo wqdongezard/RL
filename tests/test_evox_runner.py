@@ -2,6 +2,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from src.utils.config import load_json
+
 from src.experiments.runner import ExperimentRunner
 
 
@@ -36,6 +38,22 @@ class EvoXRunnerTest(unittest.TestCase):
             config["optimizer"]["backend"] = "invalid"
             with self.assertRaisesRegex(ValueError, "optimizer.backend"):
                 ExperimentRunner(config, str(Path(directory) / "config.yaml"))
+
+    def test_runner_selects_evox_optimizers(self):
+        with tempfile.TemporaryDirectory() as directory:
+            config = minimal_config(directory)
+            config["optimizer"].update({"backend": "evox", "device": "cpu"})
+            runner = ExperimentRunner(config, str(Path(directory) / "config.yaml"))
+        self.assertEqual(runner.cde_optimizer.name, "EvoX-CDE")
+        self.assertEqual(runner.rl_optimizer.name, "EvoX-RL-CDE")
+
+    def test_evox_run_writes_backend_to_summary(self):
+        with tempfile.TemporaryDirectory() as directory:
+            config = minimal_config(directory)
+            config["optimizer"].update({"backend": "evox", "device": "cpu"})
+            outputs = ExperimentRunner(config, str(Path(directory) / "config.yaml")).run()
+            summary = load_json(outputs.summary_json)
+        self.assertEqual(summary["optimizer_backend"], "evox")
 
 
 if __name__ == "__main__":

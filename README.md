@@ -13,6 +13,9 @@
 pip install -r requirements.txt
 ```
 
+EvoX 后端需要 `PyTorch` 与 `evox[default]`（已包含在 `requirements.txt`）。CUDA 可用时，
+将配置中的 `optimizer.device` 设为 `cuda`。
+
 ## 2. 先做公式一致性校验（强烈建议）
 
 ```bash
@@ -104,6 +107,8 @@ tests/
 - `experiment.task_names`：任务列表
 - `experiment.seeds`：重复实验种子
 - `optimizer.*`：CDE 通用参数
+- `optimizer.backend`：`numpy`（默认，保留历史实验行为）或 `evox`
+- `optimizer.device`：EvoX 后端的执行设备，默认为 `cpu`；CUDA 可用时可设为 `cuda`
 - `rl.action_space`：RL 可选动作（即不同进化参数组合）
 - `rl.q_learning`：Q-learning 超参数
 - `rl.reward_weights`：奖励权重（改进/可行率/违约下降）
@@ -124,3 +129,19 @@ tests/
 - `show_evaluation_progress`：评估阶段是否输出
 
 日志会实时显示：任务、种子、当前代、最优评分、违约、可行率、动作标签，以及任务完成后的改进率。
+
+## 10. EvoX 后端
+
+EvoX 后端使用 PyTorch 张量实现种群生成、差分变异、交叉、局部扰动和约束选择，固定 CDE 与
+RL-CDE 都沿用现有的 `OptimizationResult`、Q 表和报告格式。可用最小配置快速验证：
+
+```bash
+python scripts/run_experiment.py --config configs/cec2006_evox_quickstart.yaml
+```
+
+迁移期间 NumPy 后端仍是默认值，历史配置无需修改。相同种子在同一后端内可复现，但 NumPy 与
+EvoX/PyTorch 的随机数生成器不同，不承诺逐个候选解完全一致。
+
+当前基准问题沿用项目中经过验证的标量 NumPy 公式，通过 EvoX 适配层批量评估并将结果返回到
+指定设备；因此 GPU 首先加速种群演化，而非所有目标函数的计算。要让自定义问题获得端到端 GPU
+加速，请提供纯 PyTorch、批量化的目标与约束实现，避免在评估函数中调用 NumPy 或 Python 标量循环。
