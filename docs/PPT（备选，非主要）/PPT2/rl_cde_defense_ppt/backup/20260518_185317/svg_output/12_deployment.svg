@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">部署稳定机制（本文首次提出）</text>
+
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">三项机制使表格型 RL 控制器从"能训练"走向"能部署"</text>
+
+  <!-- 三列卡片 -->
+  <g id="threeCards">
+    <!-- 卡片1: 平衡任务采样 -->
+    <rect x="40" y="135" width="380" height="230" fill="#F5F7FA" rx="8" stroke="#003366" stroke-width="1"/>
+    <use data-icon="tabler-outline/users" x="195" y="150" width="40" height="40" fill="#003366"/>
+    <text x="230" y="210" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold">平衡任务采样</text>
+    <text x="230" y="240" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="60" dy="0">difficulty_weighted 策略</tspan>
+      <tspan x="60" dy="20">EMA 统计量驱动</tspan>
+      <tspan x="60" dy="20">困难任务获得更高采样权重</tspan>
+      <tspan x="60" dy="20">权重设有下界防完全跳过</tspan>
+    </text>
+
+    <!-- 卡片2: 近邻回退 -->
+    <rect x="450" y="135" width="380" height="230" fill="#F5F7FA" rx="8" stroke="#0066CC" stroke-width="1"/>
+    <use data-icon="tabler-outline/search" x="605" y="150" width="40" height="40" fill="#0066CC"/>
+    <text x="640" y="210" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold">未知状态近邻回退</text>
+    <text x="640" y="240" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="470" dy="0">汉明距离筛选兼容近邻</tspan>
+      <tspan x="470" dy="20">加权 Q 值估计</tspan>
+      <tspan x="470" dy="20">近邻不足时回退启发式</tspan>
+      <tspan x="470" dy="20">安全动作</tspan>
+    </text>
+
+    <!-- 卡片3: 脆弱阶段约束 -->
+    <rect x="860" y="135" width="380" height="230" fill="#F5F7FA" rx="8" stroke="#CC0000" stroke-width="1"/>
+    <use data-icon="tabler-outline/shield" x="1015" y="150" width="40" height="40" fill="#CC0000"/>
+    <text x="1050" y="210" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold">脆弱阶段动作约束</text>
+    <text x="1050" y="240" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="880" dy="0">刚接近可行边界时</tspan>
+      <tspan x="880" dy="20">限制安全动作子集</tspan>
+      <tspan x="880" dy="20">{baseline, refine, stable_refine}</tspan>
+      <tspan x="880" dy="20">防止可行状态退化</tspan>
+    </text>
+  </g>
+
+  <!-- 下方：部署期安全动作选择流程图 -->
+  <g id="flowDiagram">
+    <image href="../sources/基于强化学习的多任务约束优化算法研究_files/image_005.jpeg" x="40" y="380" width="1200" height="275" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第三章 RL-CDE 算法</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">12 / 25</text>
+</svg>

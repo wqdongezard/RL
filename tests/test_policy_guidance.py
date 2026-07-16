@@ -2,24 +2,24 @@ import unittest
 
 import numpy as np
 
-from src.algorithms.base import MFEAAction
-from src.algorithms.mfea import MFEAConfig
-from src.algorithms.rl_mfea import PolicyGuidanceConfig, RLMFEAOptimizer, RewardWeights
+from src.algorithms.base import CDEAction
+from src.algorithms.cde import CDEConfig
+from src.algorithms.rl_cde import PolicyGuidanceConfig, RLCDEOptimizer, RewardWeights
 from src.rl.q_agent import QLearningConfig, TabularQAgent
 from src.rl.state_encoder import StateEncoder
 
 
 class TransferGuardCase(unittest.TestCase):
-    def _optimizer(self) -> RLMFEAOptimizer:
+    def _optimizer(self) -> RLCDEOptimizer:
         actions = [
-            MFEAAction(
+            CDEAction(
                 label='baseline',
                 F=0.65,
                 CR=0.9,
                 local_search_prob=0.1,
                 local_search_sigma=0.04,
             ),
-            MFEAAction(
+            CDEAction(
                 label='constraint_repair_first',
                 F=0.55,
                 CR=0.65,
@@ -44,8 +44,8 @@ class TransferGuardCase(unittest.TestCase):
                 'known': [0.10, 0.105],
             },
         )
-        return RLMFEAOptimizer(
-            config=MFEAConfig(
+        return RLCDEOptimizer(
+            config=CDEConfig(
                 pop_size=8,
                 generations=4,
                 elite_fraction=0.25,

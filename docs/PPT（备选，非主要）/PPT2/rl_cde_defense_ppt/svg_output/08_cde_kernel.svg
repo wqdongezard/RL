@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">CDE 搜索内核</text>
+
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">精英引导变异 + 二项式交叉 + 概率局部搜索 + 方向性约束修复</text>
+
+  <!-- 左侧：流程图 -->
+  <g id="flowDiagram">
+    <image href="../sources/基于强化学习的多任务约束优化算法研究_files/image_006.png" x="40" y="135" width="520" height="515" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <!-- 右侧：要点说明 -->
+  <g id="keyPoints">
+    <!-- 变异 -->
+    <rect x="580" y="140" width="660" height="85" fill="#F5F7FA" rx="6"/>
+    <rect x="580" y="140" width="6" height="85" fill="#003366" rx="3"/>
+    <text x="600" y="165" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">精英引导变异</text>
+    <text x="600" y="190" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">v = x_r1 + F·(x_r2 - x_r3) + 0.15·(x_elite - x_i)</text>
+    <text x="600" y="212" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">差分项继承全局探索，精英引导项增强向优势区域收缩</text>
+
+    <!-- 交叉 -->
+    <rect x="580" y="235" width="660" height="70" fill="#F5F7FA" rx="6"/>
+    <rect x="580" y="235" width="6" height="70" fill="#0066CC" rx="3"/>
+    <text x="600" y="260" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">二项式交叉 + 概率局部搜索</text>
+    <text x="600" y="285" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">交叉概率 CR 控制信息混合；概率 p_ls 触发高斯局部扰动</text>
+
+    <!-- 约束修复 -->
+    <rect x="580" y="315" width="660" height="100" fill="#F5F7FA" rx="6"/>
+    <rect x="580" y="315" width="6" height="100" fill="#CC0000" rx="3"/>
+    <text x="600" y="340" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">方向性约束修复</text>
+    <text x="600" y="365" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">
+      <tspan x="600" dy="0">有限差分 Jacobian 近似活跃约束残差敏感性</tspan>
+      <tspan x="600" dy="18">带阻尼最小二乘方向降低归一化违约</tspan>
+      <tspan x="600" dy="18">不足时围绕精英方向做带高斯扰动的随机修复</tspan>
+    </text>
+
+    <!-- 替换 -->
+    <rect x="580" y="425" width="660" height="70" fill="#F5F7FA" rx="6"/>
+    <rect x="580" y="425" width="6" height="70" fill="#003366" rx="3"/>
+    <text x="600" y="450" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">epsilon-level 可行优先替换</text>
+    <text x="600" y="475" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">逐代收紧约束放松阈值；严格 best-so-far 档案始终零容差</text>
+
+    <!-- RL 接口 -->
+    <rect x="580" y="505" width="660" height="70" fill="#E8F4FC" rx="6" stroke="#0066CC" stroke-width="1"/>
+    <use data-icon="tabler-outline/settings" x="600" y="520" width="28" height="28" fill="#0066CC"/>
+    <text x="640" y="540" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">RL 可调度接口</text>
+    <text x="640" y="560" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">F, CR, p_ls, sigma_ls, p_repair 等参数开放为动作</text>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第三章 RL-CDE 算法</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">8 / 25</text>
+</svg>

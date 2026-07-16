@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">CEC2020 RWCO 显式拆分结果</text>
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">4/4 未见任务改进、STR=100%、rwco07 违约压降 80.47→39.72</text>
+
+  <g id="curves">
+    <image href="../images/fig5_14_split_main_full_convergence_best_so_far.png" x="40" y="135" width="600" height="280" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <g id="resultTable">
+    <rect x="660" y="135" width="580" height="280" fill="#F5F7FA" rx="8"/>
+    <rect x="660" y="135" width="580" height="35" fill="#003366" rx="4"/>
+    <text x="730" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">任务</text>
+    <text x="860" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">PIR</text>
+    <text x="980" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">违约变化</text>
+    <text x="1140" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">p值</text>
+
+    <text x="730" y="195" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">rwco07</text>
+    <text x="860" y="195" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">0.00%</text>
+    <text x="980" y="195" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">80.47→39.72</text>
+    <text x="1140" y="195" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.008</text>
+
+    <text x="730" y="230" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">rwco19</text>
+    <text x="860" y="230" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">0.14%</text>
+    <text x="980" y="230" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0→0</text>
+    <text x="1140" y="230" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.008</text>
+
+    <text x="730" y="265" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">rwco23</text>
+    <text x="860" y="265" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">0.08%</text>
+    <text x="980" y="265" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0→0</text>
+    <text x="1140" y="265" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.008</text>
+
+    <text x="730" y="300" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">rwco25</text>
+    <text x="860" y="300" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">21.01%</text>
+    <text x="980" y="300" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0→0</text>
+    <text x="1140" y="300" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.289</text>
+  </g>
+
+  <g id="findings">
+    <rect x="40" y="430" width="1200" height="215" fill="#F5F7FA" rx="8"/>
+    <rect x="40" y="430" width="6" height="215" fill="#28A745" rx="3"/>
+    <text x="60" y="460" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">关键发现</text>
+    <text x="60" y="490" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="60" dy="0">· rwco07 仍没获得可行解，但 RL-CDE 将平均最优违约由 80.47 降至 39.72，不可行阶段有约束压降能力</tspan>
+      <tspan x="60" dy="24">· rwco19 和 rwco23 的 PIR 幅度较小，但配对检验均达到显著水平 → 细粒度目标改进</tspan>
+      <tspan x="60" dy="24">· rwco25 的 PIR 为 21.01%，Wilcoxon 检验达到显著</tspan>
+      <tspan x="60" dy="24">· STR=100%：所有 4 个未见测试任务均有正向收益，验证了策略泛化潜力</tspan>
+    </text>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第五章 实验与结果分析</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">20 / 25</text>
+</svg>

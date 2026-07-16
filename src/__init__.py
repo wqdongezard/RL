@@ -1,1 +1,1 @@
-﻿"""RL-enhanced MFEA package."""
+﻿"""RL-enhanced CDE package."""

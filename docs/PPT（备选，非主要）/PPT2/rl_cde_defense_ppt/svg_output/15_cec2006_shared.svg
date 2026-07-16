@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">CEC2006 共享任务结果</text>
+
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">15/22 改进、0 退化、STR=68.18%、平均 PIR=9.15%、9 个显著更优</text>
+
+  <!-- 左侧：KPI 卡片 + 改进条形图 -->
+  <g id="leftPanel">
+    <!-- KPI 卡片 -->
+    <rect x="40" y="140" width="280" height="90" fill="#F5F7FA" rx="6" stroke="#003366" stroke-width="1"/>
+    <text x="180" y="170" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">成功迁移率 STR</text>
+    <text x="180" y="205" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">68.18%</text>
+
+    <rect x="340" y="140" width="280" height="90" fill="#F5F7FA" rx="6" stroke="#003366" stroke-width="1"/>
+    <text x="480" y="170" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">负迁移率 NTR</text>
+    <text x="480" y="205" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">0.00%</text>
+
+    <rect x="40" y="240" width="280" height="90" fill="#F5F7FA" rx="6" stroke="#003366" stroke-width="1"/>
+    <text x="180" y="270" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">平均 PIR</text>
+    <text x="180" y="305" text-anchor="middle" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">9.15%</text>
+
+    <rect x="340" y="240" width="280" height="90" fill="#F5F7FA" rx="6" stroke="#003366" stroke-width="1"/>
+    <text x="480" y="270" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">显著更优任务</text>
+    <text x="480" y="305" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">9 / 22</text>
+
+    <!-- 改进条形图 -->
+    <image href="../images/fig5_1_shared_task_improvements.png" x="40" y="350" width="580" height="290" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <!-- 右侧：关键发现 -->
+  <g id="rightPanel">
+    <rect x="640" y="140" width="600" height="240" fill="#F5F7FA" rx="8"/>
+    <rect x="640" y="140" width="6" height="240" fill="#28A745" rx="3"/>
+    <text x="660" y="170" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">可行性突破型任务</text>
+    <text x="660" y="200" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="660" dy="0">g05: PIR=99.48%, FR 0→100%</tspan>
+      <tspan x="660" dy="22">g15: PIR=87.42%, FR 0→87.5%</tspan>
+      <tspan x="660" dy="22">基线完全不可行 → RL 找到可行解</tspan>
+      <tspan x="660" dy="22">约束修复优先 + 可行域精修动作组合</tspan>
+    </text>
+
+    <rect x="640" y="395" width="600" height="240" fill="#F5F7FA" rx="8"/>
+    <rect x="640" y="395" width="6" height="240" fill="#0066CC" rx="3"/>
+    <text x="660" y="425" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">可行域内目标改进型任务</text>
+    <text x="660" y="455" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="660" dy="0">g02: PIR=21.35%, 两算法均可行</tspan>
+      <tspan x="660" dy="22">g07: PIR=29.56%, 目标值改进显著</tspan>
+      <tspan x="660" dy="22">g18: PIR=20.21%, 可行后继续精修</tspan>
+      <tspan x="660" dy="22">RL 不只帮着修约束，可行后也改善搜索质量</tspan>
+    </text>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第五章 实验与结果分析</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">15 / 25</text>
+</svg>

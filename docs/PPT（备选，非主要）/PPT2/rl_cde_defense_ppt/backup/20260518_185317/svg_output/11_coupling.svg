@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">RL 与 CDE 的代际耦合</text>
+
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">RL 每代选一次动作驱动 CDE，奖励滞后一代</text>
+
+  <!-- 中央：耦合机制图 -->
+  <g id="couplingDiagram">
+    <image href="../sources/基于强化学习的多任务约束优化算法研究_files/image_004.png" x="140" y="135" width="1000" height="350" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <!-- 下方：四个要点 -->
+  <g id="keyPoints">
+    <rect x="40" y="500" width="280" height="145" fill="#F5F7FA" rx="8"/>
+    <rect x="40" y="500" width="280" height="5" fill="#003366" rx="3"/>
+    <use data-icon="tabler-outline/target" x="155" y="515" width="32" height="32" fill="#003366"/>
+    <text x="180" y="565" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">作用于"代"</text>
+    <text x="180" y="590" text-anchor="middle" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">
+      <tspan x="60" dy="0">同一代所有个体共享</tspan>
+      <tspan x="60" dy="16">同一组搜索参数</tspan>
+    </text>
+
+    <rect x="340" y="500" width="280" height="145" fill="#F5F7FA" rx="8"/>
+    <rect x="340" y="500" width="280" height="5" fill="#0066CC" rx="3"/>
+    <use data-icon="tabler-outline/clock" x="455" y="515" width="32" height="32" fill="#0066CC"/>
+    <text x="480" y="565" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">奖励滞后一代</text>
+    <text x="480" y="590" text-anchor="middle" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">
+      <tspan x="360" dy="0">奖励由动作执行完一整代</tspan>
+      <tspan x="360" dy="16">进化后的群体状态变化决定</tspan>
+    </text>
+
+    <rect x="640" y="500" width="280" height="145" fill="#F5F7FA" rx="8"/>
+    <rect x="640" y="500" width="280" height="5" fill="#CC0000" rx="3"/>
+    <use data-icon="tabler-outline/eye" x="755" y="515" width="32" height="32" fill="#CC0000"/>
+    <text x="780" y="565" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">训练/部署分离</text>
+    <text x="780" y="590" text-anchor="middle" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">
+      <tspan x="660" dy="0">训练期保留探索性</tspan>
+      <tspan x="660" dy="16">部署期关闭 Q 更新</tspan>
+    </text>
+
+    <rect x="940" y="500" width="300" height="145" fill="#F5F7FA" rx="8"/>
+    <rect x="940" y="500" width="300" height="5" fill="#28A745" rx="3"/>
+    <use data-icon="tabler-outline/users" x="1065" y="515" width="32" height="32" fill="#28A745"/>
+    <text x="1090" y="565" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">共享控制知识</text>
+    <text x="1090" y="590" text-anchor="middle" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">
+      <tspan x="960" dy="0">多任务共享的不是候选解</tspan>
+      <tspan x="960" dy="16">而是参数控制策略</tspan>
+    </text>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第三章 RL-CDE 算法</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">11 / 25</text>
+</svg>

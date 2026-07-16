@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+<rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="toc-header">
+<rect x="80" y="50" width="4" height="60" rx="2" fill="#006DB8"/>
+<text x="100" y="82" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="36" font-weight="bold" fill="#262626">目录</text>
+<text x="100" y="105" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" fill="#595959" letter-spacing="2">CONTENTS</text>
+</g>
+<line x1="80" y1="140" x2="1200" y2="140" stroke="#E8E8E8" stroke-width="1.5"/>
+<g id="toc-rail">
+<line x1="130" y1="200" x2="130" y2="620" stroke="url(#tocRailGrad)" stroke-width="3" stroke-linecap="round"/>
+<defs>
+<linearGradient id="tocRailGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop offset="0%" stop-color="#006DB8"/>
+<stop offset="100%" stop-color="#6096E6"/>
+</linearGradient>
+</defs>
+</g>
+<g id="toc-item-01" transform="translate(0, 180)">
+<circle cx="130" cy="30" r="24" fill="#FFFFFF" stroke="#006DB8" stroke-width="2.5"/>
+<text x="130" y="37" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#006DB8" text-anchor="middle">01</text>
+<text x="185" y="25" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="20" font-weight="bold" fill="#262626">研究背景与动机</text>
+<text x="185" y="50" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#595959">工程优化问题复杂化、进化多任务优化、固定参数局限</text>
+</g>
+<g id="toc-item-02" transform="translate(0, 270)">
+<circle cx="130" cy="30" r="24" fill="#FFFFFF" stroke="#006DB8" stroke-width="2.5"/>
+<text x="130" y="37" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#006DB8" text-anchor="middle">02</text>
+<text x="185" y="25" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="20" font-weight="bold" fill="#262626">理论基础</text>
+<text x="185" y="50" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#595959">约束差分进化（CDE）、强化学习参数控制</text>
+</g>
+<g id="toc-item-03" transform="translate(0, 360)">
+<circle cx="130" cy="30" r="24" fill="#FFFFFF" stroke="#006DB8" stroke-width="2.5"/>
+<text x="130" y="37" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#006DB8" text-anchor="middle">03</text>
+<text x="185" y="25" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="20" font-weight="bold" fill="#262626">RL-CDE 算法设计</text>
+<text x="185" y="50" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#595959">总体框架、状态空间、动作空间、奖励函数、部署机制</text>
+</g>
+<g id="toc-item-04" transform="translate(0, 450)">
+<circle cx="130" cy="30" r="24" fill="#FFFFFF" stroke="#006DB8" stroke-width="2.5"/>
+<text x="130" y="37" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#006DB8" text-anchor="middle">04</text>
+<text x="185" y="25" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="20" font-weight="bold" fill="#262626">实验设计</text>
+<text x="185" y="50" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#595959">基准测试集、实验协议、评价指标体系</text>
+</g>
+<g id="toc-item-05" transform="translate(0, 540)">
+<circle cx="130" cy="30" r="24" fill="#006DB8"/>
+<text x="130" y="37" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">05</text>
+<text x="185" y="25" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="20" font-weight="bold" fill="#262626">实验结果与消融分析</text>
+<text x="185" y="50" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#595959">CEC2006/CEC2020 结果、消融实验对比</text>
+</g>
+<g id="toc-footer">
+<text x="80" y="690" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="12" fill="#8C8C8C">
+<tspan>2026年5月</tspan>
+</text>
+<text x="1200" y="690" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#8C8C8C">2</text>
+</g>
+</svg>

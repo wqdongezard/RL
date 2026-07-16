@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+<rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="header"><rect x="0" y="0" width="1280" height="80" fill="url(#hg12)"/><defs><linearGradient id="hg12" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#006DB8"/><stop offset="100%" stop-color="#6096E6"/></linearGradient></defs><text x="64" y="50" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF">CEC2020 RWCO 实验结果</text></g>
+<g id="kpi-shared" transform="translate(64, 100)">
+<rect x="0" y="0" width="270" height="130" rx="10" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<text x="135" y="30" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#595959">共享任务 改进/退化</text>
+<text x="135" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#56CA95">10/1</text>
+<text x="135" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" fill="#595959">STR=58.82%</text>
+</g>
+<g id="kpi-pir" transform="translate(360, 100)">
+<rect x="0" y="0" width="270" height="130" rx="10" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<text x="135" y="30" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#595959">共享 平均 PIR</text>
+<text x="135" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#006DB8">14.40%</text>
+<text x="135" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" fill="#595959">性能提升率</text>
+</g>
+<g id="kpi-split" transform="translate(656, 100)">
+<rect x="0" y="0" width="270" height="130" rx="10" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<text x="135" y="30" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#595959">拆分 STR</text>
+<text x="135" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#56CA95">100%</text>
+<text x="135" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" fill="#595959">4/4 全部改进</text>
+</g>
+<g id="kpi-case" transform="translate(952, 100)">
+<rect x="0" y="0" width="270" height="130" rx="10" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<text x="135" y="30" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#595959">rwco03 PIR</text>
+<text x="135" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#56CA95">760.89%</text>
+<text x="135" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" fill="#595959">代表性案例</text>
+</g>
+<g id="case-rwco04" transform="translate(64, 260)">
+<text x="0" y="15" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#262626">rwco04: FR 37.5%→100%</text>
+<image href="../images/convergence_rwco04.png" x="0" y="25" width="560" height="350" preserveAspectRatio="xMidYMid meet"/>
+</g>
+<g id="case-rwco03" transform="translate(656, 260)">
+<text x="0" y="15" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#262626">rwco03: PIR=760.89%</text>
+<image href="../images/convergence_rwco03.png" x="0" y="25" width="560" height="350" preserveAspectRatio="xMidYMid meet"/>
+</g>
+<g id="footer"><line x1="64" y1="660" x2="1216" y2="660" stroke="#E8E8E8" stroke-width="1"/><text x="64" y="690" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="12" fill="#8C8C8C">2026年5月</text><text x="1216" y="690" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#8C8C8C">21</text></g>
+</svg>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">状态空间与动作空间设计</text>
+
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">状态 = (p, f, i, v, 任务特征) → 分箱离散化；动作 = 6 种语义化参数组合</text>
+
+  <!-- 左侧：状态空间（50%） -->
+  <g id="stateSpace">
+    <rect x="40" y="135" width="580" height="515" fill="#F5F7FA" rx="8"/>
+    <rect x="40" y="135" width="580" height="45" fill="#003366" rx="8"/>
+    <rect x="40" y="160" width="580" height="20" fill="#003366"/>
+    <text x="330" y="167" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold">状态空间设计</text>
+
+    <text x="330" y="210" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">四维基础状态 + 扩展特征</text>
+
+    <!-- 状态分量表 -->
+    <text x="70" y="245" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="70" dy="0" font-weight="bold" fill="#003366">分量</tspan>
+      <tspan x="250" dy="0" font-weight="bold" fill="#003366">含义</tspan>
+      <tspan x="450" dy="0" font-weight="bold" fill="#003366">分箱</tspan>
+    </text>
+    <line x1="60" y1="255" x2="600" y2="255" stroke="#D0D7E0" stroke-width="1"/>
+
+    <text x="70" y="280" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="70" dy="0" font-weight="bold">p (progress)</tspan>
+      <tspan x="250" dy="0">搜索进度</tspan>
+      <tspan x="450" dy="0">6 bins</tspan>
+    </text>
+    <text x="70" y="305" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="70" dy="0" font-weight="bold">f (feasibility)</tspan>
+      <tspan x="250" dy="0">种群可行率</tspan>
+      <tspan x="450" dy="0">5 bins</tspan>
+    </text>
+    <text x="70" y="330" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="70" dy="0" font-weight="bold">i (improvement)</tspan>
+      <tspan x="250" dy="0">评分改进幅度</tspan>
+      <tspan x="450" dy="0">4 bins</tspan>
+    </text>
+    <text x="70" y="355" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="70" dy="0" font-weight="bold">v (violation)</tspan>
+      <tspan x="250" dy="0">违约严重度(对数)</tspan>
+      <tspan x="450" dy="0">4 bins</tspan>
+    </text>
+
+    <line x1="60" y1="370" x2="600" y2="370" stroke="#D0D7E0" stroke-width="1"/>
+    <text x="70" y="395" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">扩展特征</text>
+    <text x="70" y="420" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">
+      <tspan x="70" dy="0">eq_ratio(3) · scale(2) · action_success(2)</tspan>
+      <tspan x="70" dy="18">population_diversity(2) · archive_improvement(2)</tspan>
+      <tspan x="70" dy="18">tolerance_ratio(2)</tspan>
+    </text>
+
+    <rect x="60" y="470" width="540" height="40" fill="#003366" rx="6"/>
+    <text x="330" y="496" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">状态空间 ≈ 46080 个离散状态</text>
+
+    <text x="330" y="540" text-anchor="middle" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">
+      <tspan x="70" dy="0">编码为管道分隔字符串键</tspan>
+      <tspan x="70" dy="18">如 "p3|f2|i1|v0|e1|s0|a1|d0|r1|t0"</tspan>
+    </text>
+    <text x="330" y="590" text-anchor="middle" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">
+      <tspan x="70" dy="0">可解释特征 → Q 表可查阅 → 决策可审计</tspan>
+    </text>
+  </g>
+
+  <!-- 右侧：动作空间（50%） -->
+  <g id="actionSpace">
+    <rect x="640" y="135" width="600" height="515" fill="#F5F7FA" rx="8"/>
+    <rect x="640" y="135" width="600" height="45" fill="#0066CC" rx="8"/>
+    <rect x="640" y="160" width="600" height="20" fill="#0066CC"/>
+    <text x="940" y="167" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold">动作空间设计</text>
+
+    <text x="940" y="210" text-anchor="middle" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">6 种语义化动作</text>
+
+    <!-- 动作列表 -->
+    <rect x="660" y="230" width="560" height="55" fill="#FFFFFF" rx="6" stroke="#D0D7E0" stroke-width="1"/>
+    <text x="680" y="255" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">1. baseline</text>
+    <text x="680" y="275" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">默认参数，保住算法下限</text>
+
+    <rect x="660" y="292" width="560" height="55" fill="#FFFFFF" rx="6" stroke="#D0D7E0" stroke-width="1"/>
+    <text x="680" y="317" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">2. large_step_explore</text>
+    <text x="680" y="337" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">大 F、大扰动，跳出局部区域</text>
+
+    <rect x="660" y="354" width="560" height="55" fill="#FFFFFF" rx="6" stroke="#D0D7E0" stroke-width="1"/>
+    <text x="680" y="379" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">3. balanced_search</text>
+    <text x="680" y="399" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">探索与开发平衡的中间参数</text>
+
+    <rect x="660" y="416" width="560" height="55" fill="#FFFFFF" rx="6" stroke="#D0D7E0" stroke-width="1"/>
+    <text x="680" y="441" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">4. feasible_region_refine</text>
+    <text x="680" y="461" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">可行域内精修，小步改进目标值</text>
+
+    <rect x="660" y="478" width="560" height="55" fill="#FFFFFF" rx="6" stroke="#D0D7E0" stroke-width="1"/>
+    <text x="680" y="503" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">5. constraint_repair_first</text>
+    <text x="680" y="523" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">高修复概率 + 多修复尝试，强化可行域逼近</text>
+
+    <rect x="660" y="540" width="560" height="55" fill="#FFFFFF" rx="6" stroke="#D0D7E0" stroke-width="1"/>
+    <text x="680" y="565" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">6. stable_refine</text>
+    <text x="680" y="585" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">小 F、低扰动，防止可行解结构被破坏</text>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第三章 RL-CDE 算法</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">9 / 25</text>
+</svg>

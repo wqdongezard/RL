@@ -1,9 +1,9 @@
-# RL-MFEA：强化学习优化 MFEA（CEC2006 + CEC2020 RWCO 子集）
+# RL-CDE：强化学习优化 CDE（CEC2006 + CEC2020 RWCO 子集）
 
 本项目面向**单目标多任务约束连续优化**，提供完整研究流程：
 
-- 基线：`MFEA`（固定参数）
-- 增强：`RL-MFEA`（Q-learning 动态调参）
+- 基线：`CDE`（固定参数）
+- 增强：`RL-CDE`（Q-learning 动态调参）
 - 基准：`CEC2006` 全 24 题（`g01 ~ g24`），以及从 MTO-Platform 迁入的 `CEC2020 RWCO` 低维约束子集（`rwco01`、`rwco03`、`rwco04`、`rwco05`、`rwco15`、`rwco16`、`rwco17`、`rwco19`、`rwco20`）
 - 评估：多任务多种子统计、显著性检验、中文图文报告、中文终端结论
 
@@ -103,7 +103,7 @@ tests/
 
 - `experiment.task_names`：任务列表
 - `experiment.seeds`：重复实验种子
-- `optimizer.*`：MFEA 通用参数
+- `optimizer.*`：CDE 通用参数
 - `rl.action_space`：RL 可选动作（即不同进化参数组合）
 - `rl.q_learning`：Q-learning 超参数
 - `rl.reward_weights`：奖励权重（改进/可行率/违约下降）

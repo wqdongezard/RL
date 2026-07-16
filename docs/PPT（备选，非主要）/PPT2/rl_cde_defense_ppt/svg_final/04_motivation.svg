@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  <rect x="0" y="0" width="1280" height="70" fill="#003366" />
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000" />
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">现有方法不足与本文动机</text>
+
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC" />
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC" />
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">三类局限 → 本文对策：从候选解迁移扩展到策略级迁移</text>
+
+  
+  
+  <path fill="#003366" d="M44,140 H1236 A4,4 0 0 1 1240,144 V181 A4,4 0 0 1 1236,185 H44 A4,4 0 0 1 40,181 V144 A4,4 0 0 1 44,140 Z" />
+  <text x="220" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">现有方法不足</text>
+  <text x="640" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">具体问题</text>
+  <text x="1060" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">本文对策</text>
+
+  
+  <g id="row1">
+    <path fill="#FFF5F5" d="M44,190 H396 A4,4 0 0 1 400,194 V326 A4,4 0 0 1 396,330 H44 A4,4 0 0 1 40,326 V194 A4,4 0 0 1 44,190 Z" />
+    
+  <g transform="translate(60.0, 210.0) scale(1.3333333333333333)" fill="none" stroke="#CC0000" stroke-width="2">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+    <path d="M12 8v4" />
+    <path d="M12 16h.01" />
+  </g>
+    <text x="220" y="235" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">候选解迁移易负迁移</text>
+    <text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="60" y="265">传统多任务优化在候选解</text><text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="60" y="283">层面共享知识，对异构约束</text><text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="60" y="301">任务易引发负迁移</text><path fill="#F5F7FA" d="M414,190 H826 A4,4 0 0 1 830,194 V326 A4,4 0 0 1 826,330 H414 A4,4 0 0 1 410,326 V194 A4,4 0 0 1 414,190 Z" />
+    <text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="430" y="225">不同任务可行域可能不相交，</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="430" y="245">直接共享候选解容易把种群</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="430" y="265">推离可行域。张启阳等指出，</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="430" y="285">跨任务分布差异过大时直接</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="430" y="305">共享策略可能导致性能下降</text><path fill="#F0FFF0" d="M844,190 H1236 A4,4 0 0 1 1240,194 V326 A4,4 0 0 1 1236,330 H844 A4,4 0 0 1 840,326 V194 A4,4 0 0 1 844,190 Z" />
+    
+  <g transform="translate(860.0, 210.0) scale(1.3333333333333333)" fill="none" stroke="#28A745" stroke-width="2">
+    <path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+    <path d="M7 12a5 5 0 1 0 10 0a5 5 0 1 0 -10 0" />
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+  </g>
+    <text x="1040" y="235" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">策略级迁移（共享 Q 表）</text>
+    <text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="860" y="265">迁移载体从候选解转移到</text><text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="860" y="283">参数控制策略层面，不依赖</text><text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="860" y="301">编码同构，对异构任务更友好</text></g>
+
+  
+  <g id="row2">
+    <path fill="#FFF5F5" d="M44,340 H396 A4,4 0 0 1 400,344 V476 A4,4 0 0 1 396,480 H44 A4,4 0 0 1 40,476 V344 A4,4 0 0 1 44,340 Z" />
+    
+  <g transform="translate(60.0, 360.0) scale(1.3333333333333333)" fill="none" stroke="#CC0000" stroke-width="2">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+    <path d="M12 8v4" />
+    <path d="M12 16h.01" />
+  </g>
+    <text x="220" y="385" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">RL-EA 忽略部署稳定性</text>
+    <text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="60" y="415">现有 RL-EA 研究多关注</text><text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="60" y="433">训练阶段，对测试部署期</text><text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="60" y="451">稳定性考虑不足</text><path fill="#F5F7FA" d="M414,340 H826 A4,4 0 0 1 830,344 V476 A4,4 0 0 1 826,480 H414 A4,4 0 0 1 410,476 V344 A4,4 0 0 1 414,340 Z" />
+    <text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="430" y="375">训练完成后控制器在未见任务</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="430" y="395">上的部署稳定性缺乏保障，</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="430" y="415">遇到未覆盖状态时决策无依据</text><path fill="#F0FFF0" d="M844,340 H1236 A4,4 0 0 1 1240,344 V476 A4,4 0 0 1 1236,480 H844 A4,4 0 0 1 840,476 V344 A4,4 0 0 1 844,340 Z" />
+    
+  <g transform="translate(860.0, 360.0) scale(1.3333333333333333)" fill="none" stroke="#28A745" stroke-width="2">
+    <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3" />
+  </g>
+    <text x="1040" y="385" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">三项部署稳定机制</text>
+    <text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="860" y="415">平衡任务采样 + 未知状态</text><text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="860" y="433">近邻回退 + 脆弱阶段动作</text><text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="860" y="451">约束（本文首次提出）</text></g>
+
+  
+  <g id="row3">
+    <path fill="#FFF5F5" d="M44,490 H396 A4,4 0 0 1 400,494 V626 A4,4 0 0 1 396,630 H44 A4,4 0 0 1 40,626 V494 A4,4 0 0 1 44,490 Z" />
+    
+  <g transform="translate(60.0, 510.0) scale(1.3333333333333333)" fill="none" stroke="#CC0000" stroke-width="2">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+    <path d="M12 8v4" />
+    <path d="M12 16h.01" />
+  </g>
+    <text x="220" y="535" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">状态覆盖不足</text>
+    <text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="60" y="565">表格型 Q-learning 存在</text><text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="60" y="583">状态覆盖不足问题，未见</text><text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="60" y="601">状态决策无依据</text><path fill="#F5F7FA" d="M414,490 H826 A4,4 0 0 1 830,494 V626 A4,4 0 0 1 826,630 H414 A4,4 0 0 1 410,626 V494 A4,4 0 0 1 414,490 Z" />
+    <text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="430" y="525">Q 表离散化导致状态空间</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="430" y="545">稀疏，测试阶段遇到未见</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="430" y="565">状态时贪婪策略退化为</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="430" y="585">无依据选择</text><path fill="#F0FFF0" d="M844,490 H1236 A4,4 0 0 1 1240,494 V626 A4,4 0 0 1 1236,630 H844 A4,4 0 0 1 840,626 V494 A4,4 0 0 1 844,490 Z" />
+    
+  <g transform="translate(860.0, 510.0) scale(1.3333333333333333)" fill="none" stroke="#28A745" stroke-width="2">
+    <path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+    <path d="M21 21l-6 -6" />
+  </g>
+    <text x="1040" y="535" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">近邻回退 + 启发式安全动作</text>
+    <text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="860" y="565">汉明距离筛选 + 加权 Q 值</text><text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="860" y="583">估计，低置信时回退启发式</text><text font-size="13" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="860" y="601">安全动作</text></g>
+
+  
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1" />
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第一章 绪论</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">4 / 25</text>
+</svg>

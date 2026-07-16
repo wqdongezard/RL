@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  <rect x="0" y="0" width="1280" height="70" fill="#003366" />
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000" />
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">综合讨论</text>
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC" />
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC" />
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">四组实验均无统计显著更差任务 → 策略安全性验证</text>
+
+  
+  <g id="summaryTable">
+    <path fill="#003366" d="M44,135 H1236 A4,4 0 0 1 1240,139 V166 A4,4 0 0 1 1236,170 H44 A4,4 0 0 1 40,166 V139 A4,4 0 0 1 44,135 Z" />
+    <text x="200" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">实验组</text>
+    <text x="400" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">改进/退化</text>
+    <text x="550" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">STR</text>
+    <text x="680" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">平均PIR</text>
+    <text x="810" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">显著更优/更差</text>
+    <text x="980" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">RTS</text>
+    <text x="1130" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">证据等级</text>
+
+    <path fill="#F5F7FA" d="M44,175 H1236 A4,4 0 0 1 1240,179 V211 A4,4 0 0 1 1236,215 H44 A4,4 0 0 1 40,211 V179 A4,4 0 0 1 44,175 Z" />
+    <text x="200" y="200" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">CEC2006 共享</text>
+    <text x="400" y="200" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">15/22, 0</text>
+    <text x="550" y="200" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">68.18%</text>
+    <text x="680" y="200" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">9.15%</text>
+    <text x="810" y="200" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">9/0</text>
+    <text x="980" y="200" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">60.693</text>
+    <text x="1130" y="200" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">strong</text>
+
+    <path fill="#FFFFFF" d="M44,220 H1236 A4,4 0 0 1 1240,224 V256 A4,4 0 0 1 1236,260 H44 A4,4 0 0 1 40,256 V224 A4,4 0 0 1 44,220 Z" />
+    <text x="200" y="245" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">CEC2006 拆分</text>
+    <text x="400" y="245" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">4/5, 0</text>
+    <text x="550" y="245" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">80.00%</text>
+    <text x="680" y="245" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">49.90%</text>
+    <text x="810" y="245" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">2/0</text>
+    <text x="980" y="245" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">68.067</text>
+    <text x="1130" y="245" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">strong</text>
+
+    <path fill="#F5F7FA" d="M44,265 H1236 A4,4 0 0 1 1240,269 V301 A4,4 0 0 1 1236,305 H44 A4,4 0 0 1 40,301 V269 A4,4 0 0 1 44,265 Z" />
+    <text x="200" y="290" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">RWCO 共享</text>
+    <text x="400" y="290" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">10/17, 1</text>
+    <text x="550" y="290" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">58.82%</text>
+    <text x="680" y="290" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">14.40%</text>
+    <text x="810" y="290" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">8/0</text>
+    <text x="980" y="290" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">52.548</text>
+    <text x="1130" y="290" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">strong</text>
+
+    <path fill="#FFFFFF" d="M44,310 H1236 A4,4 0 0 1 1240,314 V346 A4,4 0 0 1 1236,350 H44 A4,4 0 0 1 40,346 V314 A4,4 0 0 1 44,310 Z" />
+    <text x="200" y="335" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">RWCO 拆分</text>
+    <text x="400" y="335" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">4/4, 0</text>
+    <text x="550" y="335" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">100.00%</text>
+    <text x="680" y="335" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">5.31%</text>
+    <text x="810" y="335" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">3/0</text>
+    <text x="980" y="335" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">29.059</text>
+    <text x="1130" y="335" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">strong</text>
+  </g>
+
+  
+  <g id="scenarios">
+    <path fill="#F5F7FA" d="M48,370 H612 A8,8 0 0 1 620,378 V492 A8,8 0 0 1 612,500 H48 A8,8 0 0 1 40,492 V378 A8,8 0 0 1 48,370 Z" />
+    <path fill="#28A745" d="M43,370 H43 A3,3 0 0 1 46,373 V497 A3,3 0 0 1 43,500 H43 A3,3 0 0 1 40,497 V373 A3,3 0 0 1 43,370 Z" />
+    <text x="60" y="400" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">场景一：可行性突破型</text>
+    <text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" fill="#333333" x="60" y="430">g05, g15, rwco01, rwco04</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" fill="#333333" x="60" y="450">基线不可行 → RL 找到可行解</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" fill="#333333" x="60" y="470">约束修复优先 + 可行域精修动作组合</text><path fill="#F5F7FA" d="M648,370 H1232 A8,8 0 0 1 1240,378 V492 A8,8 0 0 1 1232,500 H648 A8,8 0 0 1 640,492 V378 A8,8 0 0 1 648,370 Z" />
+    <path fill="#0066CC" d="M643,370 H643 A3,3 0 0 1 646,373 V497 A3,3 0 0 1 643,500 H643 A3,3 0 0 1 640,497 V373 A3,3 0 0 1 643,370 Z" />
+    <text x="660" y="400" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">场景二：可行域内目标改进型</text>
+    <text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" fill="#333333" x="660" y="430">g02, g07, g18, rwco19, rwco23</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" fill="#333333" x="660" y="450">两算法均可行，RL 继续改善目标值</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" fill="#333333" x="660" y="470">不同阶段参数切换带来细粒度收益</text></g>
+
+  
+  <g id="coreJudgment">
+    <path fill="#E8F4FC" stroke="#003366" stroke-width="2" d="M48,515 H1232 A8,8 0 0 1 1240,523 V637 A8,8 0 0 1 1232,645 H48 A8,8 0 0 1 40,637 V523 A8,8 0 0 1 48,515 Z" />
+    <text x="640" y="550" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold">核心判断</text>
+    <text font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="60" y="585">RL 驱动的共享参数控制能够提升多任务约束优化中的总体搜索质量与迁移稳定性</text><text font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="60" y="609">策略级迁移不依赖编码同构，对异构约束任务更友好</text><text font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="60" y="633">但其有效性具有明确任务条件和实验协议边界</text></g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1" />
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第五章 实验与结果分析</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">23 / 25</text>
+</svg>

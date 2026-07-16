@@ -16,56 +16,56 @@ sys.path.insert(0, str(PROJECT_ROOT))
 
 ABLATION_MODES = [
     {
-        'mode': 'baseline_mfea',
-        'display_name': 'Baseline MFEA (No RL)',
-        'description': '纯 MFEA 基线，不使用 RL 控制',
-        'add_config': {'rl': {'ablation': {'mode': 'baseline_mfea'}}},
+        'mode': 'baseline_cde',
+        'display_name': 'Baseline CDE (No RL)',
+        'description': '纯 CDE 基线，不使用 RL 控制',
+        'add_config': {'rl': {'ablation': {'mode': 'baseline_cde'}}},
         'skip_training': True,
     },
     {
-        'mode': 'rl_mfea_full',
-        'display_name': 'RL-MFEA Full',
-        'description': '完整 RL-MFEA 方法（对照组）',
+        'mode': 'rl_cde_full',
+        'display_name': 'RL-CDE Full',
+        'description': '完整 RL-CDE 方法（对照组）',
         'add_config': None,
         'skip_training': False,
         'use_existing': True,
     },
     {
-        'mode': 'rl_mfea_heuristic_only',
+        'mode': 'rl_cde_heuristic_only',
         'display_name': 'Heuristic Only (No Q-Learning)',
         'description': '仅启发式规则，不学习 Q 表',
-        'add_config': {'rl': {'ablation': {'mode': 'rl_mfea_heuristic_only'}}},
+        'add_config': {'rl': {'ablation': {'mode': 'rl_cde_heuristic_only'}}},
         'skip_training': True,
     },
     {
-        'mode': 'rl_mfea_no_violation_reward',
+        'mode': 'rl_cde_no_violation_reward',
         'display_name': 'No Violation Reward',
         'description': '去除约束违反奖励分量，其余保留',
-        'add_config': {'rl': {'ablation': {'mode': 'rl_mfea_no_violation_reward'}}},
+        'add_config': {'rl': {'ablation': {'mode': 'rl_cde_no_violation_reward'}}},
         'skip_training': False,
     },
     {
-        'mode': 'rl_mfea_no_feasibility_reward',
+        'mode': 'rl_cde_no_feasibility_reward',
         'display_name': 'No Feasibility Reward',
         'description': '去除可行性奖励分量，其余保留',
-        'add_config': {'rl': {'ablation': {'mode': 'rl_mfea_no_feasibility_reward'}}},
+        'add_config': {'rl': {'ablation': {'mode': 'rl_cde_no_feasibility_reward'}}},
         'skip_training': False,
     },
     {
-        'mode': 'rl_mfea_no_policy_guidance',
+        'mode': 'rl_cde_no_policy_guidance',
         'display_name': 'No Policy Guidance',
         'description': '去除所有策略安全护栏（fallback/neighbor/phase-safe）',
-        'add_config': {'rl': {'ablation': {'mode': 'rl_mfea_no_policy_guidance'}}},
+        'add_config': {'rl': {'ablation': {'mode': 'rl_cde_no_policy_guidance'}}},
         'skip_training': False,
     },
     {
-        'mode': 'rl_mfea_fixed_action',
+        'mode': 'rl_cde_fixed_action',
         'display_name': 'Fixed Action (stable_refine)',
         'description': '固定使用 stable_refine 动作，验证自适应切换的价值',
         'add_config': {
             'rl': {
                 'ablation': {
-                    'mode': 'rl_mfea_fixed_action',
+                    'mode': 'rl_cde_fixed_action',
                     'fixed_action_label': 'stable_refine',
                 }
             }
@@ -149,7 +149,7 @@ def _save_progress_summary(results: list, summary_dir: Path, ds_key: str) -> Non
 
 
 def copy_existing_result(source: Path, dest_prefix: Path) -> Path | None:
-    """将已有的 rl-mfea-full 结果复制到消融目录结构中。"""
+    """将已有的 rl-cde-full 结果复制到消融目录结构中。"""
     if not source.exists():
         print(f"  [WARN] Existing result not found: {source}")
         return None
@@ -237,7 +237,7 @@ def run_single_experiment(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description='批量运行 RL-MFEA 消融实验')
+    parser = argparse.ArgumentParser(description='批量运行 RL-CDE 消融实验')
     parser.add_argument(
         '--dataset',
         choices=['cec2006', 'cec2020-rwco', 'all'],

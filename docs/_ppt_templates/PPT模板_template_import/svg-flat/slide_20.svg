@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><defs><linearGradient id="ggrad1" x1="1" y1="0.5" x2="0" y2="0.5"><stop offset="0" stop-color="#1F74AD"/><stop offset="1" stop-color="#F2F2F2"/><stop offset="0.75" stop-color="#6096E6"/><stop offset="0.75" stop-color="#F2F2F2"/></linearGradient><linearGradient id="ggrad2" x1="0" y1="0.5" x2="1" y2="0.5"><stop offset="0" stop-color="#EC5F74"/><stop offset="0.5" stop-color="#EC5F74"/><stop offset="1" stop-color="#F2F2F2"/><stop offset="0.5" stop-color="#F2F2F2"/></linearGradient><linearGradient id="ggrad3" x1="0" y1="0.5" x2="1" y2="0.5"><stop offset="0" stop-color="#EC5F74"/><stop offset="0.75" stop-color="#EC5F74"/><stop offset="1" stop-color="#F2F2F2"/><stop offset="0.75" stop-color="#F2F2F2"/></linearGradient><linearGradient id="ggrad4" x1="1" y1="0.5" x2="0" y2="0.5"><stop offset="0" stop-color="#1F74AD"/><stop offset="1" stop-color="#F2F2F2"/><stop offset="0.5" stop-color="#6096E6"/><stop offset="0.5" stop-color="#F2F2F2"/></linearGradient></defs><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="layout-shape-4" data-name="图片 6">
+<image href="../assets/image5.png" x="0" y="39.33" width="1280" height="79.67" preserveAspectRatio="none"/>
+</g>
+<g id="layout-shape-5" data-name="矩形 4">
+<rect x="1068" y="52.67" width="200" height="53" fill="#B39B77" stroke="none" stroke-width="1"/>
+</g>
+<g id="layout-shape-6" data-name="图片 8">
+<image href="../assets/image6.png" x="1073.5" y="56.83" width="189" height="43" preserveAspectRatio="none"/>
+</g>
+<g id="shape-29697" data-name="标题 2" data-ph-type="title">
+<rect x="63.83" y="40.33" width="721.67" height="74.17" fill="none"/>
+</g>
+<g id="shape-76" data-name="矩形: 圆角 124">
+<rect x="694.67" y="481.83" width="361.17" height="21.5" rx="10.75" ry="10.75" fill="#F2F2F2" stroke="none" stroke-width="1"/>
+</g>
+<g id="shape-75" data-name="矩形: 圆角 124">
+<rect x="694.67" y="388.83" width="361.17" height="21.67" rx="10.83" ry="10.83" fill="#F2F2F2" stroke="none" stroke-width="1"/>
+</g>
+<g id="shape-74" data-name="矩形: 圆角 113">
+<rect x="224.17" y="482" width="361.33" height="21.67" rx="10.83" ry="10.83" fill="#F2F2F2" stroke="none" stroke-width="1"/>
+</g>
+<g id="shape-49" data-name="矩形: 圆角 113">
+<rect x="224.17" y="483.67" width="361.33" height="20" rx="10" ry="10" fill="url(#ggrad1)" stroke="none" stroke-width="1"/>
+</g>
+<g id="shape-50" data-name="矩形: 圆角 124">
+<rect x="694.67" y="483.33" width="361.17" height="20" rx="10" ry="10" fill="url(#ggrad2)" stroke="none" stroke-width="1"/>
+</g>
+<g id="shape-51" data-name="椭圆 50">
+<ellipse cx="752.67" cy="246" rx="58" ry="58" fill="#EC5F74" stroke="none" stroke-width="1"/>
+</g>
+<g id="shape-52" data-name="椭圆 51">
+<ellipse cx="527.5" cy="246" rx="58" ry="58" fill="#1F74AD" stroke="none" stroke-width="1"/>
+</g>
+<g id="shape-53" data-name="文本框 52">
+<rect x="210.33" y="554.5" width="859.33" height="33.5" fill="none"/>
+<text x="641" y="574.9" text-anchor="middle" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#808080"><tspan fill="#808080" font-size="24">点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述</tspan><tspan x="641" dy="28.8" fill="#808080" font-size="24">观点。</tspan></text>
+</g>
+<g id="shape-29706" data-name="排球_001">
+<path d="M 540.81 244.1 C 543.55 256.74 537.82 269.77 526.49 276.26 L 524.66 277.32 L 525.05 278 C 521.01 277.68 517.18 276.63 513.69 274.97 C 518.24 272.1 522.08 268.19 524.85 263.58 L 525.31 263.69 L 525.78 261.91 C 528.12 257.43 529.44 252.47 529.63 247.39 C 533.14 245.55 536.94 244.45 540.81 244.1 Z M 545.11 244.02 C 549.76 244.25 554.38 245.57 558.54 247.96 L 559.5 248.51 C 558.39 263.63 546.73 275.82 531.84 277.81 C 542.37 270.07 547.57 256.92 545.11 244.02 Z M 497.9 234 C 499.35 246.98 508.17 258.04 520.6 262.36 C 518.07 266.26 514.62 269.59 510.47 272 L 509.5 272.54 C 501.05 266.79 495.5 257.11 495.5 246.14 C 495.5 241.84 496.36 237.74 497.9 234 Z M 536.05 228.13 C 542.21 227.47 548.58 228.71 554.24 231.98 L 556.07 233.03 L 556.46 232.34 C 558.13 235.82 559.19 239.65 559.5 243.67 C 554.74 241.17 549.42 239.82 544.04 239.74 L 543.91 239.28 L 542.13 239.77 C 537.06 239.98 532.1 241.32 527.59 243.7 C 524.24 241.58 521.38 238.84 519.14 235.69 C 523.94 231.35 529.89 228.79 536.05 228.13 Z M 509.43 219.76 C 509.65 225.13 511.12 230.39 513.76 235.08 L 513.41 235.42 L 514.73 236.72 C 517.44 240.99 521.1 244.61 525.41 247.31 C 525.25 251.26 524.3 255.09 522.67 258.6 C 510.34 254.65 501.88 243.2 501.91 230.16 L 501.91 228.05 L 501.12 228.05 C 503.36 224.8 506.18 222 509.43 219.76 Z M 527.54 214.17 C 537.86 214.17 547.03 219.04 552.9 226.58 C 540.91 221.35 526.89 223.44 516.93 232.03 C 514.8 227.89 513.64 223.24 513.63 218.46 L 513.63 217.33 C 517.84 215.3 522.56 214.17 527.54 214.17 Z" fill="#FFFFFF" stroke="none"/>
+</g>
+<g id="shape-29707" data-name="橄榄球_001">
+<path d="M 721.58 251.95 C 731.16 259.28 739.44 267.53 746.79 277.09 C 743.33 277.76 740.08 278 737.25 278 C 729.83 278 724.56 276.4 724.02 276.22 C 723.3 276.01 722.7 275.45 722.46 274.7 C 722.37 274.43 720.3 267.98 720.72 259.01 C 720.85 256.61 721.13 254.25 721.58 251.95 Z M 753.96 231.7 C 753.71 231.82 753.71 232.08 753.82 232.3 C 754.14 232.92 754.52 233.52 754.91 234.1 C 755.92 235.59 757.07 236.98 758.3 238.29 C 758.16 238.41 758.01 238.55 757.85 238.67 C 756.41 239.84 755.02 241.07 753.67 242.34 C 753.31 242.67 752.96 242.98 752.62 243.32 C 752.52 243.41 752.43 243.51 752.34 243.6 C 752.27 243.66 752.26 243.61 752.2 243.56 C 752.16 243.52 752.12 243.48 752.07 243.44 C 751.91 243.29 751.73 243.14 751.56 242.98 C 750.87 242.39 750.16 241.82 749.44 241.27 C 748.79 240.8 748.13 240.34 747.44 239.94 C 747.16 239.77 746.89 239.62 746.6 239.48 C 746.36 239.35 746.03 239.42 745.97 239.73 C 745.95 239.94 746.12 240.16 746.21 240.33 C 746.37 240.64 746.56 240.93 746.74 241.24 C 747.19 241.94 747.69 242.63 748.19 243.29 C 748.77 244.04 749.36 244.75 749.98 245.44 C 750.04 245.49 750.09 245.56 750.15 245.61 C 750.19 245.67 750.25 245.68 750.18 245.73 C 750.11 245.82 750.02 245.91 749.94 245.99 C 749.79 246.15 749.62 246.32 749.47 246.48 C 749.14 246.83 748.81 247.17 748.49 247.52 C 747.24 248.87 746.02 250.26 744.85 251.68 C 743.57 250.49 742.19 249.36 740.74 248.36 C 740.15 247.97 739.54 247.58 738.9 247.25 C 738.67 247.14 738.38 247.09 738.24 247.38 C 738.14 247.59 738.28 247.78 738.38 247.97 C 739.15 249.41 740.14 250.72 741.17 251.98 C 741.47 252.33 741.78 252.69 742.08 253.04 C 742.25 253.22 742.41 253.41 742.58 253.58 C 742.66 253.67 742.73 253.74 742.82 253.83 C 742.85 253.88 742.9 253.92 742.93 253.95 C 742.99 254.02 743.03 254.02 742.97 254.08 C 742.46 254.79 741.95 255.5 741.48 256.22 C 741.32 256.47 741.15 256.73 741 256.98 C 740.89 257.16 740.8 257.35 740.9 257.57 C 741.03 257.84 741.37 257.94 741.63 257.79 C 741.79 257.7 741.94 257.6 742.08 257.51 C 742.79 257.07 743.47 256.59 744.14 256.11 C 744.33 255.98 744.51 255.85 744.69 255.71 C 744.85 255.87 745.03 256.02 745.19 256.18 C 745.54 256.5 745.89 256.8 746.24 257.1 C 747.57 258.23 748.97 259.28 750.49 260.14 C 750.68 260.25 750.89 260.4 751.11 260.46 C 751.41 260.56 751.67 260.23 751.53 259.95 C 751.23 259.32 750.85 258.73 750.47 258.15 C 749.46 256.64 748.29 255.21 747.05 253.88 C 747.08 253.84 747.13 253.81 747.17 253.78 C 748.6 252.62 750 251.39 751.36 250.14 C 751.7 249.81 752.05 249.48 752.39 249.15 C 752.58 248.99 752.75 248.81 752.93 248.64 C 752.97 248.59 753.02 248.56 753.06 248.52 C 753.11 248.56 753.14 248.59 753.18 248.64 C 753.27 248.72 753.36 248.79 753.45 248.87 C 754.14 249.48 754.85 250.07 755.6 250.62 C 756.28 251.15 756.99 251.64 757.73 252.09 C 758.04 252.28 758.36 252.46 758.68 252.63 C 758.88 252.74 759.16 252.81 759.3 252.55 C 759.41 252.34 759.27 252.13 759.17 251.96 C 758.99 251.62 758.8 251.28 758.59 250.95 C 758.13 250.22 757.62 249.51 757.09 248.82 C 756.54 248.09 755.95 247.39 755.34 246.71 C 755.29 246.65 755.24 246.6 755.19 246.55 C 755.14 246.49 755.09 246.48 755.16 246.42 C 755.24 246.34 755.31 246.26 755.39 246.17 C 755.56 246.01 755.72 245.84 755.87 245.68 C 756.2 245.33 756.52 244.99 756.85 244.64 C 758.1 243.28 759.31 241.89 760.48 240.45 C 761.57 241.47 762.71 242.41 763.92 243.29 C 764.48 243.7 765.06 244.08 765.65 244.44 C 765.91 244.58 766.16 244.73 766.42 244.87 C 766.56 244.95 766.73 245.03 766.91 244.96 C 767.3 244.76 767 244.32 766.86 244.07 C 766.6 243.59 766.31 243.12 766 242.66 C 765.31 241.64 764.55 240.65 763.76 239.71 C 763.47 239.36 763.16 239.02 762.85 238.68 C 762.69 238.5 762.51 238.32 762.35 238.14 C 762.29 238.07 762.32 238.07 762.37 238.01 C 762.4 237.97 762.43 237.93 762.47 237.89 C 762.53 237.8 762.59 237.71 762.65 237.64 C 763.14 236.96 763.61 236.28 764.06 235.58 C 764.17 235.4 764.27 235.23 764.38 235.05 C 764.52 234.81 764.43 234.48 764.16 234.36 C 763.96 234.28 763.8 234.36 763.63 234.46 C 763.39 234.61 763.15 234.77 762.91 234.92 C 762.18 235.39 761.47 235.88 760.76 236.4 C 760.68 236.46 760.68 236.47 760.59 236.39 C 760.55 236.35 760.51 236.31 760.47 236.28 C 760.39 236.2 760.3 236.11 760.22 236.05 C 760.06 235.89 759.9 235.74 759.72 235.59 C 759.38 235.28 759.03 234.98 758.68 234.69 C 757.41 233.65 756.07 232.65 754.63 231.86 C 754.43 231.76 754.19 231.59 753.96 231.7 Z M 754.59 216.03 C 762.73 226.84 771.96 236.06 782.8 244.17 C 782.41 245.56 781.95 246.93 781.42 248.27 C 779.1 254.16 775.54 259.53 770.85 264.21 C 764.35 270.69 757.29 274.26 750.75 276.13 C 742.61 265.32 733.38 256.1 722.54 247.99 C 722.93 246.61 723.38 245.25 723.91 243.93 C 726.23 238.01 729.79 232.64 734.49 227.95 C 741 221.46 748.05 217.9 754.59 216.03 Z M 768.09 214.17 C 775.8 214.17 781.14 215.88 781.36 215.95 C 782.09 216.18 782.65 216.75 782.88 217.47 C 782.97 217.74 785.05 224.25 784.6 233.21 C 784.49 235.59 784.21 237.94 783.76 240.22 C 774.18 232.88 765.91 224.63 758.56 215.08 C 762.02 214.41 765.26 214.17 768.09 214.17 Z" fill="#FFFFFF" stroke="none"/>
+</g>
+<g id="shape-29708" data-name="文本框 57">
+<rect x="223.67" y="207.17" width="236.67" height="40" fill="none" stroke="none"/>
+<text x="452.33" y="233.83" text-anchor="end" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="26.67" fill="#404040" font-weight="bold"><tspan fill="#404040" font-size="26.67" font-weight="bold">添加标题</tspan></text>
+</g>
+<g id="shape-59" data-name="文本框 58">
+<rect x="223.67" y="251.83" width="236.67" height="33.17" fill="none"/>
+<text x="451.67" y="269.97" text-anchor="end" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.33" fill="#808080" letter-spacing="2"><tspan fill="#808080" font-size="21.33" letter-spacing="2">补充详细说明</tspan></text>
+</g>
+<g id="shape-29710" data-name="文本框 59">
+<rect x="819.33" y="207.17" width="236.67" height="40" fill="none" stroke="none"/>
+<text x="830" y="233.83" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="26.67" fill="#404040" font-weight="bold"><tspan fill="#404040" font-size="26.67" font-weight="bold">添加标题</tspan></text>
+</g>
+<g id="shape-61" data-name="文本框 60">
+<rect x="819.33" y="251.83" width="236.67" height="33.17" fill="none"/>
+<text x="830" y="269.97" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.33" fill="#808080" letter-spacing="2"><tspan fill="#808080" font-size="21.33" letter-spacing="2">补充详细说明</tspan></text>
+</g>
+<g id="shape-29712" data-name="文本框 61">
+<rect x="598.33" y="212.17" width="83.33" height="67.83" fill="none" stroke="none"/>
+<text x="607.93" y="257.77" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="48" fill="#808080" font-weight="bold"><tspan fill="#808080" font-size="48" font-weight="bold">VS</tspan></text>
+</g>
+<g id="shape-63" data-name="矩形: 圆角 113">
+<rect x="224.17" y="388.83" width="361.33" height="21.67" rx="10.83" ry="10.83" fill="#F2F2F2" stroke="none" stroke-width="1"/>
+</g>
+<g id="shape-64" data-name="文本框 63">
+<rect x="348.67" y="349.17" width="236.83" height="33.17" fill="none"/>
+<text x="576.83" y="367.3" text-anchor="end" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.33" fill="#808080" letter-spacing="2"><tspan fill="#808080" font-size="21.33" letter-spacing="2">补充详细说明</tspan></text>
+</g>
+<g id="shape-29715" data-name="Rectangle 97">
+<rect x="103.17" y="367.67" width="120.5" height="55.33" fill="none" stroke="none"/>
+<text x="163.42" y="404.67" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="37.33" fill="#808080" font-weight="bold"><tspan fill="#808080" font-size="37.33" font-weight="bold">50%</tspan></text>
+</g>
+<g id="shape-66" data-name="文本框 65">
+<rect x="348.67" y="442.33" width="236.83" height="33.17" fill="none"/>
+<text x="576.83" y="460.47" text-anchor="end" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.33" fill="#808080" letter-spacing="2"><tspan fill="#808080" font-size="21.33" letter-spacing="2">补充详细说明</tspan></text>
+</g>
+<g id="shape-29717" data-name="Rectangle 97">
+<rect x="103.17" y="460.67" width="120.5" height="55.33" fill="none" stroke="none"/>
+<text x="163.42" y="497.67" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="37.33" fill="#808080" font-weight="bold"><tspan fill="#808080" font-size="37.33" font-weight="bold">75%</tspan></text>
+</g>
+<g id="shape-68" data-name="文本框 67">
+<rect x="694.67" y="349.17" width="236.67" height="33.17" fill="none"/>
+<text x="705.33" y="367.3" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.33" fill="#808080" letter-spacing="2"><tspan fill="#808080" font-size="21.33" letter-spacing="2">补充详细说明</tspan></text>
+</g>
+<g id="shape-69" data-name="矩形: 圆角 124">
+<rect x="694.67" y="390.33" width="361.17" height="20.17" rx="10.08" ry="10.08" fill="url(#ggrad3)" stroke="none" stroke-width="1"/>
+</g>
+<g id="shape-29720" data-name="Rectangle 97">
+<rect x="1056" y="365.5" width="122.67" height="57.5" fill="none" stroke="none"/>
+<text x="1117.33" y="403.58" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="37.33" fill="#808080" font-weight="bold"><tspan fill="#808080" font-size="37.33" font-weight="bold">75%</tspan></text>
+</g>
+<g id="shape-71" data-name="文本框 70">
+<rect x="694.67" y="442.17" width="236.67" height="33.33" fill="none"/>
+<text x="705.33" y="460.3" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.33" fill="#808080" letter-spacing="2"><tspan fill="#808080" font-size="21.33" letter-spacing="2">补充详细说明</tspan></text>
+</g>
+<g id="shape-29722" data-name="Rectangle 97">
+<rect x="1056" y="458.33" width="122.83" height="57.67" fill="none" stroke="none"/>
+<text x="1117.42" y="496.5" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="37.33" fill="#808080" font-weight="bold"><tspan fill="#808080" font-size="37.33" font-weight="bold">50%</tspan></text>
+</g>
+<g id="shape-73" data-name="矩形: 圆角 113">
+<rect x="223.67" y="390.33" width="361.33" height="20.17" rx="10.08" ry="10.08" fill="url(#ggrad4)" stroke="none" stroke-width="1"/>
+</g>
+<g id="shape-6" data-name="日期占位符 5" data-ph-type="dt">
+<rect x="92.33" y="666.67" width="283.5" height="33.17" fill="none"/>
+<text x="101.93" y="691.87" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">2026/5/24</tspan></text>
+</g>
+<g id="shape-9" data-name="页脚占位符 8" data-ph-type="ftr">
+<rect x="432.17" y="666.67" width="415.67" height="33.17" fill="none"/>
+</g>
+<g id="shape-18" data-name="灯片编号占位符 17" data-ph-type="sldNum">
+<rect x="904" y="666.67" width="283.5" height="33.17" fill="none"/>
+<text x="913.6" y="691.87" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">20</tspan></text>
+</g></svg>

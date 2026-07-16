@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><g id="shape-12289" data-name="标题 2" data-ph-type="title">
+<rect x="63.83" y="40.33" width="721.67" height="74.17" fill="none"/>
+<text x="73.43" y="65.53" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">单击此处添加标题</tspan></text>
+</g>
+<g id="shape-2" data-name="内容占位符 1">
+<rect x="63.83" y="156.5" width="1151.67" height="499.67" fill="none"/>
+<text x="73.43" y="181.7" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">单击此处添加正文</tspan></text>
+</g>
+<g id="shape-6" data-name="日期占位符 5" data-ph-type="dt">
+<rect x="92.33" y="666.67" width="283.5" height="33.17" fill="none"/>
+<text x="101.93" y="691.87" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">2026/5/24</tspan></text>
+</g>
+<g id="shape-10" data-name="页脚占位符 9" data-ph-type="ftr">
+<rect x="432.17" y="666.67" width="415.67" height="33.17" fill="none"/>
+</g>
+<g id="shape-11" data-name="灯片编号占位符 10" data-ph-type="sldNum">
+<rect x="904" y="666.67" width="283.5" height="33.17" fill="none"/>
+<text x="913.6" y="691.87" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">4</tspan></text>
+</g>
+<g id="shape-12" data-name="文本框 11">
+<rect x="123.33" y="298.33" width="1033.33" height="227.67" fill="none"/>
+<text x="132.93" y="342.57" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="24" fill="#404040" letter-spacing="2"><tspan fill="#404040" font-size="24" letter-spacing="2">点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。点击此处</tspan><tspan x="132.93" dy="36" fill="#404040" font-size="24" letter-spacing="2">添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。点击此处添加正文</tspan><tspan x="132.93" dy="36" fill="#404040" font-size="24" letter-spacing="2">，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意</tspan><tspan x="132.93" dy="36" fill="#404040" font-size="24" letter-spacing="2">赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述</tspan><tspan x="132.93" dy="36" fill="#404040" font-size="24" letter-spacing="2">观点。点击此处添加正文，言简意赅的阐述观点。</tspan></text>
+</g></svg>

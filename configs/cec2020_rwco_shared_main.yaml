@@ -1,5 +1,5 @@
 experiment:
-  name: rl_mfea_cec2020_rwco_shared_main
+  name: rl_cde_cec2020_rwco_shared_main
   output_dir: outputs/cec2020_rwco_shared_main
   # 共享任务协议：使用当前已实现的连续型、无外部数据依赖 RWCO 任务池
   #task_names: [rwco01, rwco02, rwco03, rwco04, rwco05, rwco06, rwco07, rwco15, rwco17, rwco19, rwco20, rwco21, rwco23, rwco24, rwco25, rwco29, rwco31, rwco32]

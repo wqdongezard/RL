@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">总结与展望</text>
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">五项工作 + 核心结论 + 局限性 + 五个未来方向</text>
+
+  <!-- 左侧：工作总结 -->
+  <g id="summary">
+    <rect x="40" y="135" width="580" height="515" fill="#F5F7FA" rx="8"/>
+    <rect x="40" y="135" width="580" height="45" fill="#003366" rx="8"/>
+    <rect x="40" y="160" width="580" height="20" fill="#003366"/>
+    <text x="330" y="167" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold">工作总结</text>
+
+    <text x="330" y="215" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">五项主要工作</text>
+
+    <text x="70" y="250" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="70" dy="0" font-weight="bold" fill="#003366">1.</tspan>
+      <tspan x="90" dy="0">构建统一约束优化实验平台</tspan>
+      <tspan x="70" dy="22" font-weight="bold" fill="#003366">2.</tspan>
+      <tspan x="90" dy="0">设计固定参数 CDE 基线搜索内核</tspan>
+      <tspan x="70" dy="22" font-weight="bold" fill="#003366">3.</tspan>
+      <tspan x="90" dy="0">完成 RL 参数控制器的建模与实现</tspan>
+      <tspan x="70" dy="22" font-weight="bold" fill="#003366">4.</tspan>
+      <tspan x="90" dy="0">构建部署稳定性增强机制（首次提出）</tspan>
+      <tspan x="70" dy="22" font-weight="bold" fill="#003366">5.</tspan>
+      <tspan x="90" dy="0">建立完整实验评价体系</tspan>
+    </text>
+
+    <line x1="60" y1="380" x2="600" y2="380" stroke="#D0D7E0" stroke-width="1"/>
+    <text x="330" y="410" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">核心结论</text>
+
+    <text x="70" y="440" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="70" dy="0">· 共享任务设置下，RL-CDE 表现出明显正迁移</tspan>
+      <tspan x="70" dy="22">· 显式拆分条件下，仍能在未见任务上取得正迁移</tspan>
+      <tspan x="70" dy="22">· 困难约束任务上带来实质收益</tspan>
+      <tspan x="70" dy="22">· 四组实验均无统计显著更差任务</tspan>
+    </text>
+
+    <line x1="60" y1="530" x2="600" y2="530" stroke="#D0D7E0" stroke-width="1"/>
+    <text x="330" y="555" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">局限性</text>
+    <text x="70" y="580" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">
+      <tspan x="70" dy="0">· 测试任务规模有限</tspan>
+      <tspan x="70" dy="18">· 状态编码对任务结构差异表达不足</tspan>
+      <tspan x="70" dy="18">· 无外部强基线对比</tspan>
+    </text>
+  </g>
+
+  <!-- 右侧：未来展望 -->
+  <g id="outlook">
+    <rect x="640" y="135" width="600" height="515" fill="#F5F7FA" rx="8"/>
+    <rect x="640" y="135" width="600" height="45" fill="#0066CC" rx="8"/>
+    <rect x="640" y="160" width="600" height="20" fill="#0066CC"/>
+    <text x="940" y="167" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold">未来展望</text>
+
+    <text x="940" y="215" text-anchor="middle" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">五个研究方向</text>
+
+    <!-- 方向1 -->
+    <rect x="660" y="235" width="560" height="70" fill="#FFFFFF" rx="6" stroke="#D0D7E0" stroke-width="1"/>
+    <use data-icon="tabler-outline/target" x="670" y="248" width="28" height="28" fill="#003366"/>
+    <text x="710" y="260" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">更强泛化协议</text>
+    <text x="710" y="282" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">多组独立拆分、交叉验证式任务划分、更多基准集</text>
+
+    <!-- 方向2 -->
+    <rect x="660" y="312" width="560" height="70" fill="#FFFFFF" rx="6" stroke="#D0D7E0" stroke-width="1"/>
+    <use data-icon="tabler-outline/brain" x="670" y="325" width="28" height="28" fill="#003366"/>
+    <text x="710" y="337" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">增强状态表示</text>
+    <text x="710" y="359" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">任务元特征、函数逼近型 RL 缓解状态稀疏</text>
+
+    <!-- 方向3 -->
+    <rect x="660" y="389" width="560" height="70" fill="#FFFFFF" rx="6" stroke="#D0D7E0" stroke-width="1"/>
+    <use data-icon="tabler-outline/settings" x="670" y="402" width="28" height="28" fill="#003366"/>
+    <text x="710" y="414" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">连续动作空间</text>
+    <text x="710" y="436" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">分层控制、连续参数空间、更多外部强基线对比</text>
+
+    <!-- 方向4 -->
+    <rect x="660" y="466" width="560" height="70" fill="#FFFFFF" rx="6" stroke="#D0D7E0" stroke-width="1"/>
+    <use data-icon="tabler-outline/chart-bar" x="670" y="479" width="28" height="28" fill="#003366"/>
+    <text x="710" y="491" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">理论分析与解释性</text>
+    <text x="710" y="513" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">参数控制稳定性、奖励设计合理性、策略共享条件</text>
+
+    <!-- 方向5 -->
+    <rect x="660" y="543" width="560" height="70" fill="#FFFFFF" rx="6" stroke="#D0D7E0" stroke-width="1"/>
+    <use data-icon="tabler-outline/code" x="670" y="556" width="28" height="28" fill="#003366"/>
+    <text x="710" y="568" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">工程应用验证</text>
+    <text x="710" y="590" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">实际工程场景应用、多智能体参数控制架构</text>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第六章 总结与展望</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">24 / 25</text>
+</svg>

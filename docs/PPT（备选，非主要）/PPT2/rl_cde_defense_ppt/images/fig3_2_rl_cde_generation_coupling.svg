@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<svg width="1500" height="780" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="blueGrad" x1="0" x2="1" y1="0" y2="0">
+   <stop offset="0%" stop-color="#075BB9"/>
+   <stop offset="100%" stop-color="#1267CF"/>
+  </linearGradient>
+ </defs>
+ <g class="layer">
+  <title>Layer 1</title>
+  <text dominant-baseline="middle" fill="#113A77" font-family="Microsoft YaHei" font-size="34" font-weight="700" id="svg_1" text-anchor="middle" transform="matrix(1 0 0 1 0 0) matrix(1 0 0 1 0 0)" x="750" y="38">RL 与 CDE 的代际耦合机制</text>
+  <rect fill="url(#blueGrad)" height="46" id="svg_2" rx="5" ry="5" width="1410" x="45" y="80"/>
+  <text dominant-baseline="middle" fill="white" font-family="Microsoft YaHei" font-size="24" font-weight="700" id="svg_3" text-anchor="middle" x="750" y="103">一代一次决策：强化学习负责参数调度，CDE 负责连续空间群体搜索</text>
+  <rect fill="white" height="95" id="svg_4" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="250" x="95" y="205"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="23.97" font-weight="400" id="svg_5" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="220.06" y="226.7">群体统计</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="22.67" font-weight="400" id="svg_6" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="216" y="252.91">Pt / 严格档案</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="22.8" font-weight="400" id="svg_7" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="223.5" y="279.03">epsilon-level</text>
+  <rect fill="white" height="128" id="svg_8" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" transform="matrix(1 0 0 1 0 0)" width="270" x="426" y="161"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="29.57" font-weight="400" id="svg_9" text-anchor="middle" x="565" y="193.39">状态编码 st</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="25.32" font-weight="400" id="svg_10" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="557.5" y="234.8">进度 / 可行率 / 改进</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="24.65" font-weight="400" id="svg_11" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="552.47" y="274.14">违约严重度 / 元信息</text>
+  <rect fill="#EAF6E4" height="128" id="svg_12" rx="10" ry="10" stroke="#4D8E45" stroke-width="2" width="255" x="780" y="165"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="26.38" font-weight="400" id="svg_13" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="903.5" y="191.63">RL 控制器</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="24.9" font-weight="400" id="svg_14" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="908" y="234.15">共享 Q 表 Q(s,a)</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="21.87" font-weight="400" id="svg_15" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="908.49" y="268.94">epsilon-greedy / greedy</text>
+  <rect fill="white" height="95" id="svg_16" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="255" x="1130" y="205"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="25.21" font-weight="400" id="svg_17" text-anchor="middle" x="1252.5" y="226.13">参数动作 at</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="21" font-weight="400" id="svg_18" text-anchor="middle" x="1257.5" y="252.5">F, CR, p_ls, sigma</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="21" font-weight="400" id="svg_19" text-anchor="middle" x="1257.5" y="277.28">p_repair, n_repair</text>
+  <rect fill="white" height="115" id="svg_20" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="285" x="1030" y="440"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="23.24" font-weight="400" id="svg_21" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1177.5" y="467.7">MEFA 单代搜索 G(.)</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="22.82" font-weight="400" id="svg_22" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1162.5" y="503.52">变异、交叉、扰动、修复</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="24.67" font-weight="400" id="svg_23" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1162.5" y="534.99">可行优先替换</text>
+  <rect fill="white" height="100" id="svg_24" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" transform="matrix(1 0 0 1 0 0)" width="285" x="610" y="455"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="25.95" font-weight="400" id="svg_25" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="745.53" y="477.92">代际反馈</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="22.35" font-weight="400" id="svg_26" text-anchor="middle" x="750.49" y="509.01">Pt+1、Et+1、best-so-far</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="26.5" font-weight="400" id="svg_27" text-anchor="middle" x="747.5" y="536.95">轨迹统计</text>
+  <rect fill="white" height="100" id="svg_28" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="260" x="250" y="455"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="22.13" font-weight="400" id="svg_29" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="384" y="476.2">阶段感知奖励 rt</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="24.32" font-weight="400" id="svg_30" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="376.5" y="505.61">目标改进 + 违约下降</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="23.4" font-weight="400" id="svg_31" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="377" y="536.28">可行率 + 档案改进</text>
+  <line id="svg_32" stroke="#1A1A1A" stroke-width="2.4" x1="345" x2="420" y1="252" y2="230"/>
+  <polygon fill="#1A1A1A" id="svg_33" points="420,230 413.0972566918276,237.23547751164233 410.28252101232056,227.63978769514088"/>
+  <line id="svg_34" stroke="#1A1A1A" stroke-width="2.4" x1="690" x2="780" y1="230" y2="230"/>
+  <polygon fill="#1A1A1A" id="svg_35" points="780,230 771.3397459621556,235.0 771.3397459621556,225.0"/>
+  <line id="svg_36" stroke="#1A1A1A" stroke-width="2.4" x1="1035" x2="1130" y1="230" y2="252"/>
+  <polygon fill="#1A1A1A" id="svg_37" points="1130,252 1120.4349820300492,254.91726434087147 1122.6910659862756,245.17508362080378"/>
+  <line id="svg_38" stroke="#1A1A1A" stroke-width="2.4" x1="1258" x2="1175" y1="300" y2="440"/>
+  <polygon fill="#1A1A1A" id="svg_39" points="1175,440 1175.115518125882,430.0006672441311 1183.7174352504173,435.100375253677"/>
+  <line id="svg_40" stroke="#1A1A1A" stroke-width="2.4" x1="1030" x2="895" y1="498" y2="505"/>
+  <polygon fill="#1A1A1A" id="svg_41" points="895,505 903.389723982262,499.55826025048447 903.9075468549951,509.5448442246207"/>
+  <line id="svg_42" stroke="#1A1A1A" stroke-width="2.4" x1="610" x2="510" y1="505" y2="505"/>
+  <polygon fill="#1A1A1A" id="svg_43" points="510,505 518.6602540378444,500.0 518.6602540378444,510.0"/>
+  <line id="svg_44" stroke="#1A1A1A" stroke-width="2.4" x1="250" x2="150" y1="505" y2="505"/>
+  <polygon fill="#1A1A1A" id="svg_45" points="150,505 158.6602540378444,500.0 158.6602540378444,510.0"/>
+  <line id="svg_46" stroke="#1D5FBF" stroke-dasharray="8 8" stroke-width="2.2" x1="150" x2="75" y1="505" y2="505"/>
+  <line id="svg_47" stroke="#1D5FBF" stroke-dasharray="8 8" stroke-width="2.2" x1="75" x2="75" y1="505" y2="252"/>
+  <line id="svg_48" stroke="#1D5FBF" stroke-dasharray="8 8" stroke-width="2.2" x1="75" x2="95" y1="252" y2="252"/>
+  <line id="svg_49" stroke="#1D5FBF" stroke-dasharray="8 8" stroke-width="2.2" x1="75" x2="95" y1="252" y2="252"/>
+  <polygon fill="#1D5FBF" id="svg_50" points="95,252 86.33974596215562,257.0 86.33974596215562,247.0"/>
+  <line id="svg_51" stroke="#1D5FBF" stroke-dasharray="8 8" stroke-width="2.2" x1="380" x2="380" y1="455" y2="365"/>
+  <line id="svg_52" stroke="#1D5FBF" stroke-dasharray="8 8" stroke-width="2.2" x1="380" x2="910" y1="365" y2="365"/>
+  <line id="svg_53" stroke="#1D5FBF" stroke-dasharray="8 8" stroke-width="2.2" x1="910" x2="910" y1="365" y2="293"/>
+  <line id="svg_54" stroke="#1D5FBF" stroke-dasharray="8 8" stroke-width="2.2" x1="910" x2="910" y1="365" y2="293"/>
+  <polygon fill="#1D5FBF" id="svg_55" points="910,293 915.0,301.66025403784437 905.0,301.66025403784437"/>
+  <text dominant-baseline="middle" fill="#113A77" font-family="Microsoft YaHei" font-size="24.55" font-weight="700" id="svg_56" text-anchor="middle" x="664.5" y="333.07">窗口化 Q-learning 更新</text>
+  <rect fill="#F8FBFF" height="82" id="svg_57" rx="10" ry="10" stroke="#9AA7B7" stroke-width="1.8" width="1290" x="105" y="625"/>
+  <text dominant-baseline="middle" fill="#113A77" font-family="Microsoft YaHei" font-size="20.3" font-weight="700" id="svg_58" text-anchor="middle" x="716.5" y="659.03">控制粒度是“代”而不是“个体”：同一代所有个体共享动作参数，下一代再根据新状态重新决策；</text>
+  <text dominant-baseline="middle" fill="#113A77" font-family="Microsoft YaHei" font-size="20.43" font-weight="700" id="svg_59" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="744.5" y="692.26">跨任务迁移发生在共享 Q 表中。</text>
+ </g>
+</svg>

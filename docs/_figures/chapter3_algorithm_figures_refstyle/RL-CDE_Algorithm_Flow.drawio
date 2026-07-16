@@ -1,0 +1,685 @@
+<mxfile host="app.diagrams.net" agent="draw.io" pages="4">
+  <diagram name="1-RL-CDE总体框架" id="page1">
+    <mxGraphModel dx="1058" dy="564" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=16;fontStyle=1;fontColor=#1A3A5C;" value="RL-CDE 算法总体框架" vertex="1">
+          <mxGeometry height="24" width="340" x="280" y="6" as="geometry" />
+        </mxCell>
+        <mxCell id="task_set" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6E4F0;strokeColor=#2B5EA7;strokeWidth=2;fontSize=9;arcSize=8;" value="&lt;b&gt;任务集合&lt;/b&gt; T={T₁,...,T&lt;sub&gt;K&lt;/sub&gt;} (CEC2006 / CEC2020 RWCO)" vertex="1">
+          <mxGeometry height="30" width="380" x="260" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="task_set" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=6;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="78" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sampling" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4A90D9;strokeWidth=2;fontSize=9;arcSize=8;" value="&lt;b&gt;任务采样&lt;/b&gt;: balanced / random / difficulty_weighted" vertex="1">
+          <mxGeometry height="26" width="390" x="255" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="sampling" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=6;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="116" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="train_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F8FF;strokeColor=#2B5EA7;strokeWidth=2;dashed=1;dashPattern=6 3;arcSize=4;" value="" vertex="1">
+          <mxGeometry height="370" width="840" x="30" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="train_label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;fontStyle=1;fontColor=#2B5EA7;" value="&lt;b&gt;训练阶段&lt;/b&gt; — E 个 episode, 多任务共享 Q 表" vertex="1">
+          <mxGeometry height="16" width="240" x="330" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="init" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B5EA7;strokeWidth=2;fontSize=8;arcSize=6;" value="&lt;b&gt;初始化&lt;/b&gt;: P₀~U(l,u), 评估, 估计ε₀, 编码s₀" vertex="1">
+          <mxGeometry height="24" width="220" x="340" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="init" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=6;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="176" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFBFC;strokeColor=#85B3E0;strokeWidth=1.5;dashed=1;dashPattern=4 2;arcSize=3;" value="" vertex="1">
+          <mxGeometry height="290" width="800" x="50" y="176" as="geometry" />
+        </mxCell>
+        <mxCell id="gen_label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=8;fontStyle=1;fontColor=#4A90D9;" value="&lt;b&gt;for&lt;/b&gt; t=1..G" vertex="1">
+          <mxGeometry height="12" width="70" x="58" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B5EA7;strokeWidth=2;fontSize=8;arcSize=6;" value="&lt;b&gt;① 动作选择&lt;/b&gt; 训练:ε-greedy | 部署:安全选择器" vertex="1">
+          <mxGeometry height="22" width="340" x="280" y="196" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1" edge="1" parent="1" source="s1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.8;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="224" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#F9A825;strokeWidth=1.5;fontSize=8;arcSize=6;" value="&lt;b&gt;② 约束阈值&lt;/b&gt; εₜ=ε₀·(1−t/Tₐ)ᵝ" vertex="1">
+          <mxGeometry height="20" width="240" x="330" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2" edge="1" parent="1" source="s2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.8;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F0FE;strokeColor=#2B5EA7;strokeWidth=2;fontSize=8;arcSize=6;" value="&lt;b&gt;③ CDE 单代进化&lt;/b&gt; 精英→变异→交叉→局部搜索→修复→替换" vertex="1">
+          <mxGeometry height="22" width="380" x="260" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s3" edge="1" parent="1" source="s3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.8;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="278" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#34A853;strokeWidth=2;fontSize=7;arcSize=6;" value="&lt;b&gt;④ 阶段感知奖励&lt;/b&gt; rₜ=α₁w₁Δˢ+α₂w₂Δᶠ+α₃w₃Δᵛ+w₄Δᵃ+事件项→clip(±3)&lt;br&gt;&lt;b&gt;⑤ 编码下一状态&lt;/b&gt; sₜ₊₁=encode(p,φ,Δˢ,zᵛ,meta,...)" vertex="1">
+          <mxGeometry height="30" width="440" x="230" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s45" edge="1" parent="1" source="s45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.8;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="314" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#34A853;strokeWidth=2;fontSize=8;arcSize=6;" value="&lt;b&gt;⑥ 延迟 Q 更新&lt;/b&gt; (窗口k) Q(s,a)+=α[r̄+γ·maxQ(s&#39;,a&#39;)−Q(s,a)]" vertex="1">
+          <mxGeometry height="22" width="390" x="255" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="loop" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E53935;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;dashed=1;dashPattern=6 3;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="325" />
+              <mxPoint x="720" y="207" />
+            </Array>
+            <mxPoint x="645" y="325" as="sourcePoint" />
+            <mxPoint x="620" y="207" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="loop_lbl" parent="1" style="text;html=1;strokeColor=#E53935;fillColor=#FFFFFF;align=center;fontSize=8;fontColor=#E53935;fontStyle=1;strokeWidth=1;" value="sₜ←sₜ₊₁, t←t+1" vertex="1">
+          <mxGeometry height="16" width="70" x="708" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="state_p" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#E65100;strokeWidth=1.5;dashed=1;arcSize=4;" value="" vertex="1">
+          <mxGeometry height="255" width="195" x="60" y="196" as="geometry" />
+        </mxCell>
+        <mxCell id="state_pt" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=8;fontStyle=1;fontColor=#E65100;" value="&lt;b&gt;状态空间&lt;/b&gt;" vertex="1">
+          <mxGeometry height="12" width="155" x="80" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="state_pc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=7;fontColor=#5D4037;spacingLeft=4;" value="• pₜ (搜索进度)&lt;br&gt;• φₜ (种群可行率)&lt;br&gt;• Δˢ (评分改进幅度)&lt;br&gt;• zᵛ=log₁₀(Vₘᵢₙ) (违约)&lt;br&gt;• 任务元信息 (维度/约束比)&lt;br&gt;• 动作成功率/种群多样性&lt;br&gt;• 档案改进/松弛阈值比例&lt;br&gt;&lt;br&gt;所有连续量分箱离散化&lt;br&gt;CEC2006约46k个离散状态" vertex="1">
+          <mxGeometry height="230" width="189" x="63" y="214" as="geometry" />
+        </mxCell>
+        <mxCell id="action_p" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#7B1FA2;strokeWidth=1.5;dashed=1;arcSize=4;" value="" vertex="1">
+          <mxGeometry height="255" width="185" x="655" y="196" as="geometry" />
+        </mxCell>
+        <mxCell id="action_pt" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=8;fontStyle=1;fontColor=#7B1FA2;" value="&lt;b&gt;动作空间&lt;/b&gt; (|A|=6)" vertex="1">
+          <mxGeometry height="12" width="145" x="675" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="action_pc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=7;fontColor=#4A148C;spacingLeft=4;" value="a₁ baseline (基准)&lt;br&gt;a₂ large_step_explore (大歩探索)&lt;br&gt;a₃ balanced_search (均衡搜索)&lt;br&gt;a₄ feasible_region_refine (精修)&lt;br&gt;a₅ constraint_repair_first (修复)&lt;br&gt;a₆ stable_refine (稳定精修)&lt;br&gt;&lt;br&gt;每组: (F,CR,pₗₛ,σₗₛ,&lt;br&gt; p_repair,n_repair,σ_repair,β_repair)" vertex="1">
+          <mxGeometry height="230" width="179" x="658" y="214" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=6;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="466" as="sourcePoint" />
+            <mxPoint x="450" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eps" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#F9A825;strokeWidth=1.5;fontSize=8;arcSize=6;" value="&lt;b&gt;ε 衰减&lt;/b&gt; (每 episode 后) ε←max(εₘᵢₙ, ε·η)" vertex="1">
+          <mxGeometry height="22" width="230" x="335" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=6;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="511" as="sourcePoint" />
+            <mxPoint x="160" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="val" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4A90D9;strokeWidth=2;fontSize=8;arcSize=6;" value="&lt;b&gt;验证选模&lt;/b&gt;: 验证集上周期评估 Q 表, 按 robust_transfer_score 选择最佳 checkpoint" vertex="1">
+          <mxGeometry height="24" width="370" x="30" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=6;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="552" as="sourcePoint" />
+            <mxPoint x="400" y="578" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="deploy" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F0FE;strokeColor=#2B5EA7;strokeWidth=2;fontSize=8;arcSize=6;" value="&lt;b&gt;测试部署&lt;/b&gt;: 冻结 Q 表, 安全选择器 (近邻估计 + 启发式回退 + 阶段掩码 + 迁移保护)" vertex="1">
+          <mxGeometry height="24" width="480" x="160" y="578" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=6;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="602" as="sourcePoint" />
+            <mxPoint x="450" y="622" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="out" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6E4F0;strokeColor=#2B5EA7;strokeWidth=2;fontSize=8;arcSize=8;" value="&lt;b&gt;输出&lt;/b&gt;: 最优档案解, 收敛曲线, 可行率, PIR/STR/NTR/RTS 迁移指标" vertex="1">
+          <mxGeometry height="24" width="440" x="230" y="622" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="2-RL-CDE代际耦合" id="page2">
+    <mxGraphModel dx="1058" dy="564" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t2" value="RL 控制器与 CDE 搜索内核的代际耦合机制" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=14;fontStyle=1;fontColor=#1A3A5C;" vertex="1" parent="1">
+          <mxGeometry x="240" y="4" width="420" height="20" as="geometry" />
+        </mxCell>
+        <!-- LEFT: RL Controller -->
+        <mxCell id="rl_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#E65100;strokeWidth=2;dashed=1;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="20" y="32" width="340" height="410" as="geometry" />
+        </mxCell>
+        <mxCell id="rl_t" value="&lt;b&gt;RL 控制器&lt;/b&gt; (Q-learning)" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;fontStyle=1;fontColor=#E65100;" vertex="1" parent="1">
+          <mxGeometry x="100" y="34" width="180" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="rl_s" value="&lt;b&gt;状态 sₜ&lt;/b&gt;  pₜ|φₜ|Δˢ|zᵛ|meta" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E65100;strokeWidth=2;fontSize=8;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="60" y="58" width="260" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="er1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E65100;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="rl_s">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rl_pi" value="&lt;b&gt;策略 π(sₜ)&lt;/b&gt;  ε-greedy(训练) / 安全选择器(部署)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E65100;strokeWidth=2;fontSize=8;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="55" y="90" width="270" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="er2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E65100;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="rl_pi">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="122" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rl_a" value="&lt;b&gt;动作 aₜ&lt;/b&gt; = argmaxₐ Q(sₜ,a) → (F,CR,pₗₛ,σₗₛ,p_repair,...)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#34A853;strokeWidth=2;fontSize=8;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="45" y="122" width="290" height="22" as="geometry" />
+        </mxCell>
+        <!-- Arrow RL → CDE (thick, prominent) -->
+        <mxCell id="e_rl_cde" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=8;" edge="1" parent="1" source="rl_a">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="133" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_rl_cde_l" value="aₜ 控制搜索行为" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;fontSize=7;fontColor=#1565C0;fontStyle=1;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="355" y="116" width="65" height="14" as="geometry" />
+        </mxCell>
+        <!-- RIGHT: CDE Kernel -->
+        <mxCell id="cde_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F0FE;strokeColor=#2B5EA7;strokeWidth=2;dashed=1;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="415" y="32" width="465" height="410" as="geometry" />
+        </mxCell>
+        <mxCell id="cde_t" value="&lt;b&gt;CDE 搜索内核&lt;/b&gt; (单代)" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;fontStyle=1;fontColor=#2B5EA7;" vertex="1" parent="1">
+          <mxGeometry x="560" y="34" width="175" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" value="&lt;b&gt;种群 Pₜ&lt;/b&gt; (N×D), 评估值 Eₜ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B5EA7;strokeWidth=2;fontSize=8;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="515" y="58" width="265" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ec1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.8;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="c1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="648" y="86" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c2" value="&lt;b&gt;精英选择&lt;/b&gt;  按ε-可行优先取前⌊ρN⌋个" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#F9A825;strokeWidth=1.5;fontSize=8;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="515" y="86" width="265" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ec2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.8;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="c2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="648" y="114" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c3" value="&lt;b&gt;差分变异&lt;/b&gt;  vᵢ=xᵣ₁+F(xᵣ₂−xᵣ₃)+0.15(xₑ−xᵢ)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B5EA7;strokeWidth=2;fontSize=8;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="515" y="114" width="265" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ec3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.8;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="c3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="648" y="142" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c4" value="&lt;b&gt;二项式交叉&lt;/b&gt;  uᵢ,ⱼ=vᵢ,ⱼ(rand&lt;CR或j=j_rand),否则xᵢ,ⱼ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B5EA7;strokeWidth=2;fontSize=8;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="515" y="142" width="265" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ec4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.8;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="c4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="648" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c5" value="&lt;b&gt;高斯局部搜索&lt;/b&gt; (概率pₗₛ)  uᵢ+=N(0,((u−l)·σₗₛ)²)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B5EA7;strokeWidth=1.5;fontSize=8;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="510" y="170" width="275" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ec5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.8;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="c5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="648" y="196" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c6" value="&lt;b&gt;边界截断&lt;/b&gt;  uᵢ=clip(uᵢ,l,u)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B5EA7;strokeWidth=1.5;fontSize=8;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="555" y="196" width="185" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ec6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.8;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="c6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="648" y="222" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c7" value="&lt;b&gt;约束修复&lt;/b&gt; (概率p_repair) ①方向性:有限差分Jacobi→LSQ违约下降 ②随机:精英混合+衰减高斯扰动" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE4EC;strokeColor=#C62828;strokeWidth=2;fontSize=7;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="480" y="222" width="380" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ec7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.8;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="c7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="648" y="252" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c8" value="&lt;b&gt;ε-可行优先替换&lt;/b&gt;  xᵢₜ₊₁=uᵢ(若uᵢ≻εxᵢ)否则保留xᵢ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B5EA7;strokeWidth=2;fontSize=8;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="515" y="252" width="265" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ec8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.8;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="c8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="648" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c9" value="&lt;b&gt;严格档案更新&lt;/b&gt; (零容差)  维护best-so-far严格可行解" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6E4F0;strokeColor=#2B5EA7;strokeWidth=2;fontSize=8;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="515" y="280" width="265" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ec9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.8;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="c9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="648" y="308" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c10" value="&lt;b&gt;下一代种群 Pₜ₊₁&lt;/b&gt;, Eₜ₊₁" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B5EA7;strokeWidth=2;fontSize=8;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="555" y="308" width="185" height="20" as="geometry" />
+        </mxCell>
+        <!-- Feedback arrow CDE → RL (thick, prominent) -->
+        <mxCell id="efb" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E7D32;strokeWidth=3;endArrow=block;endFill=1;endSize=8;" edge="1" parent="1" source="c10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="318" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="380" y="318" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="efb_l" value="rₜ, sₜ₊₁" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;fontSize=8;fontColor=#2E7D32;fontStyle=1;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="306" width="45" height="14" as="geometry" />
+        </mxCell>
+        <!-- RL bottom section -->
+        <mxCell id="rl_r" value="&lt;b&gt;阶段感知奖励&lt;/b&gt;  rₜ=α₁w₁Δˢ+α₂w₂Δᶠ+α₃w₃Δᵛ+w₄Δᵃ+事件→clip(±3)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#34A853;strokeWidth=2;fontSize=7;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="38" y="340" width="305" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="er3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#34A853;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="rl_r">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="368" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rl_enc" value="&lt;b&gt;状态编码&lt;/b&gt;  sₜ₊₁=encode(p,φ,Δˢ,zᵛ,meta,diversity,archive,tol)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#E65100;strokeWidth=2;fontSize=7;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="38" y="368" width="305" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="er4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#34A853;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="rl_enc">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="394" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rl_upd" value="&lt;b&gt;延迟 Q 更新&lt;/b&gt; (窗口k) Q(s,a)+=α[r̄+γ·maxQ(s&#39;,a&#39;)−Q(s,a)], 窗口聚合后批量执行" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#34A853;strokeWidth=2;fontSize=7;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="28" y="394" width="325" height="18" as="geometry" />
+        </mxCell>
+        <!-- Core Equations -->
+        <mxCell id="eqbox" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#757575;strokeWidth=1.5;dashed=1;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="20" y="460" width="860" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="eqt" value="&lt;b&gt;核心耦合方程&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=9;fontStyle=1;fontColor=#1A3A5C;" vertex="1" parent="1">
+          <mxGeometry x="30" y="464" width="110" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="eqc" value="&lt;b&gt;aₜ = π(sₜ)&lt;/b&gt;  // RL 根据当前状态选择参数动作&lt;br&gt;&lt;b&gt;(Pₜ₊₁, Eₜ₊₁) = G(Pₜ, Eₜ; aₜ, εₜ)&lt;/b&gt;  // CDE 在动作控制下执行单代进化&lt;br&gt;&lt;b&gt;sₜ₊₁ = Encode(Pₜ₊₁, Eₜ₊₁)&lt;/b&gt;  // 从新种群提取状态特征并离散化&lt;br&gt;&lt;b&gt;rₜ = R(sₜ, aₜ, sₜ₊₁)&lt;/b&gt;  // 根据状态变化计算阶段感知奖励&lt;br&gt;&lt;br&gt;同一代中所有个体共享同一组参数；跨任务共享发生在控制器层面（共享 Q 表），不同任务维持各自独立的种群和评价函数。" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=8;fontColor=#333333;spacingLeft=4;" vertex="1" parent="1">
+          <mxGeometry x="28" y="482" width="845" height="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="3-部署期安全动作选择" id="page3">
+    <mxGraphModel dx="1058" dy="564" grid="1" gridSize="6" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="680" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t3" value="部署期安全动作选择流程" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=14;fontStyle=1;fontColor=#1A3A5C;" vertex="1" parent="1">
+          <mxGeometry x="280" y="3" width="290" height="18" as="geometry" />
+        </mxCell>
+        <!-- Start -->
+        <mxCell id="start" value="&lt;b&gt;输入&lt;/b&gt;: 状态 s, 进度 p, 可行率 φ, 最小违约 v, Q 表" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6E4F0;strokeColor=#2B5EA7;strokeWidth=2;fontSize=8;arcSize=14;" vertex="1" parent="1">
+          <mxGeometry x="285" y="30" width="280" height="24" as="geometry" />
+        </mxCell>
+        <!-- D1: Ablation -->
+        <mxCell id="e31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="start">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="66" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d1" value="&lt;b&gt;消融模式?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#F9A825;strokeWidth=2;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="355" y="66" width="140" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="d1_y" value="是" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#F9A825;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="430" y="90" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="e31y" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F9A825;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="d1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="126" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="abl" value="返回固定/启发式动作 (baseline / fixed_action / heuristic_only)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#F9A825;strokeWidth=1.5;fontSize=7;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="275" y="126" width="300" height="18" as="geometry" />
+        </mxCell>
+        <!-- D2: Phase-Safe -->
+        <mxCell id="d1_n" value="否" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#2B5EA7;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="112" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="e32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="d1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="158" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d2" value="&lt;b&gt;脆弱阶段&lt;br&gt;掩码启用?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#7B1FA2;strokeWidth=2;fontSize=7;" vertex="1" parent="1">
+          <mxGeometry x="350" y="158" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="d2_y" value="是" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#7B1FA2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="430" y="168" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="e32y" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7B1FA2;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="d2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="226" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="phase_d" value="&lt;b&gt;评估阶段安全条件&lt;/b&gt;: 已可行+高FR→{baseline,refine,stable_refine} | 不可行+低违约+早期→强制baseline | 其他→通过" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#7B1FA2;strokeWidth=1.5;fontSize=7;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="225" y="226" width="400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e32yy" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7B1FA2;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="phase_d">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="258" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d2b" value="&lt;b&gt;触发限制?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#7B1FA2;strokeWidth=2;fontSize=7;" vertex="1" parent="1">
+          <mxGeometry x="372" y="258" width="106" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="d2b_y" value="是" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#7B1FA2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="430" y="268" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="e32by" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7B1FA2;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="d2b">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="312" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="phase_r" value="返回阶段安全动作: 从限制子集中按 Q 值择优, 可选 min_q_gap 保护" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#7B1FA2;strokeWidth=2;fontSize=7;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="275" y="312" width="300" height="18" as="geometry" />
+        </mxCell>
+        <!-- D3: State Known? -->
+        <mxCell id="d2b_n" value="否" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#2B5EA7;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="295" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="e33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="d2b">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="346" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d3" value="&lt;b&gt;状态 s 在&lt;br&gt;Q 表中?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#E8F0FE;strokeColor=#2B5EA7;strokeWidth=2;fontSize=7;" vertex="1" parent="1">
+          <mxGeometry x="350" y="346" width="150" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="d3_y" value="是" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#2B5EA7;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="505" y="360" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="d3_n" value="否" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#E65100;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="345" y="390" width="20" height="10" as="geometry" />
+        </mxCell>
+        <!-- Unknown → neighbor estimate -->
+        <mxCell id="e33n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E65100;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="d3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="368" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="210" y="368" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="neighbor" value="&lt;b&gt;近邻状态估计 Q 值&lt;/b&gt;&lt;br&gt;按 token 匹配+邻近度评分, 加权混合 top_k 近邻" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;fontSize=7;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="65" y="354" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="e33na" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E65100;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="neighbor">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="398" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d3n" value="&lt;b&gt;近邻估计&lt;br&gt;可用?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;fontSize=7;" vertex="1" parent="1">
+          <mxGeometry x="100" y="398" width="160" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="d3n_y" value="是" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#E65100;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="412" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="d3n_n" value="否" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#C62828;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="175" y="438" width="20" height="10" as="geometry" />
+        </mxCell>
+        <!-- Not available → fallback -->
+        <mxCell id="e33nb" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C62828;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="d3n">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="458" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fallback" value="&lt;b&gt;未知状态安全回退&lt;/b&gt;  π_safe(p,φ,v): 完全不可行→repair | 已可行→baseline/stable_refine" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#C62828;strokeWidth=2;fontSize=7;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="458" width="280" height="20" as="geometry" />
+        </mxCell>
+        <!-- Available → use neighbor Q -->
+        <mxCell id="e33nc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E65100;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="d3n">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="419" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n_ok" value="使用近邻估计 Q 值" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=1.5;fontSize=7;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="285" y="410" width="180" height="18" as="geometry" />
+        </mxCell>
+        <!-- Known → use exact Q -->
+        <mxCell id="e33y" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="d3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="419" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="560" y="368" />
+              <mxPoint x="560" y="419" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k_ok" value="使用 Q 表精确值" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F0FE;strokeColor=#2B5EA7;strokeWidth=1.5;fontSize=7;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="530" y="410" width="160" height="18" as="geometry" />
+        </mxCell>
+        <!-- D4: Q-gap -->
+        <mxCell id="e33yd" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="k_ok">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="448" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="n_ok">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="448" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d4" value="&lt;b&gt;Q₁−Q₂ ≥ τ ?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#34A853;strokeWidth=2;fontSize=7;" vertex="1" parent="1">
+          <mxGeometry x="352" y="448" width="146" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="d4_y" value="是" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#34A853;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="462" width="20" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="d4_n" value="否" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#C62828;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="490" width="20" height="10" as="geometry" />
+        </mxCell>
+        <!-- Low confidence -->
+        <mxCell id="e34n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C62828;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="d4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="low" value="&lt;b&gt;低置信/迁移保护&lt;/b&gt;  negative_transfer_guard→保守回退; 否则→启发式安全动作" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#C62828;strokeWidth=2;fontSize=7;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="270" y="510" width="310" height="20" as="geometry" />
+        </mxCell>
+        <!-- Greedy -->
+        <mxCell id="e34y" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#34A853;strokeWidth=2;endArrow=block;endFill=1;endSize=5;" edge="1" parent="1" source="d4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="greedy" value="&lt;b&gt;返回贪婪动作&lt;/b&gt;  a = argmaxₐ Q(s, a)  [source: q_policy]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#34A853;strokeWidth=2;fontSize=7;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="530" y="461" width="250" height="18" as="geometry" />
+        </mxCell>
+        <!-- Legend -->
+        <mxCell id="leg3" value="图例:  ■ 阶段安全  ■ 近邻估计  ■ 低置信保护  ■ Q-策略    菱形分支标注 是/否" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=7;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="250" y="548" width="370" height="10" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="4-CDE单代进化子流程" id="page4">
+    <mxGraphModel dx="1534" dy="818" grid="1" gridSize="6" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="620" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=14;fontStyle=1;fontColor=#1A3A5C;" value="CDE 单代进化子流程 — evolve_one_generation" vertex="1">
+          <mxGeometry height="18" width="390" x="230" y="3" as="geometry" />
+        </mxCell>
+        <mxCell id="in" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6E4F0;strokeColor=#2B5EA7;strokeWidth=2;fontSize=8;arcSize=8;" value="&lt;b&gt;输入&lt;/b&gt;: Pₜ, Eₜ, a=(F,CR,pₗₛ,σₗₛ,p_repair,n_repair,σ_repair,β_repair), ρ, rng, εₜ" vertex="1">
+          <mxGeometry height="22" width="570" x="140" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ei0" edge="1" parent="1" source="in" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B5EA7;strokeWidth=2;fontSize=8;arcSize=6;" value="&lt;b&gt;Step 1: 精英选择&lt;/b&gt;  按 ε-可行优先取前 ⌊ρN⌋ 个个体" vertex="1">
+          <mxGeometry height="22" width="370" x="240" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ei1" edge="1" parent="1" source="s1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="94" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="loop_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFBFC;strokeColor=#85B3E0;strokeWidth=1.5;dashed=1;dashPattern=6 3;arcSize=3;" value="" vertex="1">
+          <mxGeometry height="350" width="790" x="30" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="loop_l" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=8;fontStyle=1;fontColor=#4A90D9;" value="&lt;b&gt;for&lt;/b&gt; each individual i = 1..N" vertex="1">
+          <mxGeometry height="12" width="170" x="40" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="ia" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4A90D9;strokeWidth=1.5;fontSize=7;arcSize=6;" value="&lt;b&gt;随机父代&lt;/b&gt;  xᵣ₁,xᵣ₂,xᵣ₃≠xᵢ,  xₑ∈Eₜ" vertex="1">
+          <mxGeometry height="18" width="220" x="60" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="eia" edge="1" parent="1" source="ia" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.5;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ib" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B5EA7;strokeWidth=2;fontSize=7;arcSize=6;" value="&lt;b&gt;变异&lt;/b&gt;  vᵢ=xᵣ₁+F(xᵣ₂−xᵣ₃)+0.15(xₑ−xᵢ)" vertex="1">
+          <mxGeometry height="18" width="220" x="60" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="eib" edge="1" parent="1" source="ib" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.5;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="164" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ic" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B5EA7;strokeWidth=2;fontSize=7;arcSize=6;" value="&lt;b&gt;二项式交叉&lt;/b&gt;  uᵢ,ⱼ=vᵢ,ⱼ(rand&lt;CR或j=j_rand)否则xᵢ,ⱼ" vertex="1">
+          <mxGeometry height="18" width="230" x="55" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="eic" edge="1" parent="1" source="ic" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.5;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dls" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#F9A825;strokeWidth=1.5;fontSize=7;" value="&lt;b&gt;rand &lt; pₗₛ?&lt;/b&gt;" vertex="1">
+          <mxGeometry height="36" width="130" x="105" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="dls_y" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#F9A825;fontStyle=1;" value="是" vertex="1">
+          <mxGeometry height="10" width="20" x="170" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="dls_n" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#888888;fontStyle=1;" value="否" vertex="1">
+          <mxGeometry height="10" width="20" x="240" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="eid" edge="1" parent="1" source="dls" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F9A825;strokeWidth=1.5;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="236" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="id_ls" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#F9A825;strokeWidth=1.5;fontSize=7;arcSize=6;" value="&lt;b&gt;高斯局部搜索&lt;/b&gt;  uᵢ+=N(0,((u−l)·σₗₛ)²)" vertex="1">
+          <mxGeometry height="17" width="220" x="60" y="236" as="geometry" />
+        </mxCell>
+        <mxCell id="els_skip" edge="1" parent="1" source="dls" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#BDBDBD;strokeWidth=1.2;endArrow=block;endFill=1;endSize=4;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="208" />
+              <mxPoint x="280" y="244" />
+            </Array>
+            <mxPoint x="170" y="236" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eie" edge="1" parent="1" source="id_ls" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.5;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ie" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4A90D9;strokeWidth=1.5;fontSize=7;arcSize=6;" value="&lt;b&gt;边界截断&lt;/b&gt;  uᵢ=clip(uᵢ,l,u)" vertex="1">
+          <mxGeometry height="16" width="160" x="90" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="eif" edge="1" parent="1" source="ie" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.5;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="284" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="drp" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FCE4EC;strokeColor=#C62828;strokeWidth=2;fontSize=7;" value="&lt;b&gt;rand &lt; p_repair&lt;br&gt;&amp;&amp; 不可行?&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="160" x="90" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="drp_y" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#C62828;fontStyle=1;" value="是" vertex="1">
+          <mxGeometry height="10" width="20" x="255" y="296" as="geometry" />
+        </mxCell>
+        <mxCell id="drp_n" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#888888;fontStyle=1;" value="否" vertex="1">
+          <mxGeometry height="10" width="20" x="170" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="erp_y" edge="1" parent="1" source="drp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C62828;strokeWidth=1.5;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="304" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rp_d" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE4EC;strokeColor=#C62828;strokeWidth=2;fontSize=7;arcSize=6;" value="&lt;b&gt;约束修复&lt;/b&gt;: ①方向性:有限差分Jacobian→LSQ δ降低违约,加10%精英引导,步长{1,0.5,0.25}择优&lt;br&gt;②随机:精英混合中心+衰减高斯扰动,最多n_repair次  |  择优:严格可行优先→归一化违约下降" vertex="1">
+          <mxGeometry height="28" width="450" x="348" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="erp_skip" edge="1" parent="1" source="drp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#BDBDBD;strokeWidth=1.2;endArrow=block;endFill=1;endSize=4;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="70" y="304" />
+              <mxPoint x="70" y="334" />
+            </Array>
+            <mxPoint x="170" y="334" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eig" edge="1" parent="1" source="drp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=1.5;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="334" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dsel" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#34A853;strokeWidth=2;fontSize=7;" value="&lt;b&gt;uᵢ ≻εₜ xᵢ?&lt;/b&gt;" vertex="1">
+          <mxGeometry height="36" width="130" x="105" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="dsel_y" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#34A853;fontStyle=1;" value="是" vertex="1">
+          <mxGeometry height="10" width="20" x="170" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="dsel_n" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=7;fontColor=#888888;fontStyle=1;" value="否" vertex="1">
+          <mxGeometry height="10" width="20" x="240" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="esel_y" edge="1" parent="1" source="dsel" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#34A853;strokeWidth=2;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="repl_y" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#34A853;strokeWidth=2;fontSize=7;arcSize=6;" value="&lt;b&gt;xᵢₜ₊₁ = uᵢ&lt;/b&gt;,  stats.accepted++" vertex="1">
+          <mxGeometry height="16" width="170" x="85" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="esel_n" edge="1" parent="1" source="dsel" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#BDBDBD;strokeWidth=1.2;endArrow=block;endFill=1;endSize=4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="352" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="repl_n" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEEEEE;strokeColor=#9E9E9E;strokeWidth=1.5;fontSize=7;arcSize=6;" value="&lt;b&gt;xᵢₜ₊₁ = xᵢ&lt;/b&gt; (保留父代)" vertex="1">
+          <mxGeometry height="16" width="160" x="380" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="efin" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2B5EA7;strokeWidth=2;endArrow=block;endFill=1;endSize=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="396" as="sourcePoint" />
+            <mxPoint x="425" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6E4F0;strokeColor=#2B5EA7;strokeWidth=2;fontSize=8;arcSize=6;" value="&lt;b&gt;Step 3: 更新严格档案&lt;/b&gt;  archive=best-by-zero-tolerance(archive, Pₜ₊₁)  始终零容差可行优先, 不被ε-放松解覆盖" vertex="1">
+          <mxGeometry height="20" width="570" x="140" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="stp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#34A853;strokeWidth=1.5;dashed=1;arcSize=4;" value="" vertex="1">
+          <mxGeometry height="155" width="200" x="610" y="336" as="geometry" />
+        </mxCell>
+        <mxCell id="stpt" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=8;fontStyle=1;fontColor=#1B5E20;" value="&lt;b&gt;EvolutionStats&lt;/b&gt;" vertex="1">
+          <mxGeometry height="12" width="160" x="630" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="stpc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=7;fontColor=#1B5E20;spacingLeft=4;" value="• population_size: N&lt;br&gt;• accepted / accepted_rate&lt;br&gt;• repair_attempts&lt;br&gt;• repair_successes&lt;br&gt;• repair_attempt_rate&lt;br&gt;• repair_success_rate&lt;br&gt;&lt;br&gt;用途: RL状态编码,&lt;br&gt;诊断输出, 奖励辅助" vertex="1">
+          <mxGeometry height="130" width="192" x="614" y="354" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

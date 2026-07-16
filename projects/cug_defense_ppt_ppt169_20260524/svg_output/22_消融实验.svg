@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+<rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="header"><rect x="0" y="0" width="1280" height="80" fill="url(#hg13)"/><defs><linearGradient id="hg13" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#006DB8"/><stop offset="100%" stop-color="#6096E6"/></linearGradient></defs><text x="64" y="50" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF">消融实验</text></g>
+<g id="ablation-image">
+<image href="../images/image13.png" x="64" y="95" width="560" height="260" preserveAspectRatio="xMidYMid meet"/>
+</g>
+<g id="ablation-table" transform="translate(64, 370)">
+<rect x="0" y="0" width="1152" height="280" rx="8" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<rect x="0" y="0" width="1152" height="40" rx="8" fill="#006DB8"/>
+<text x="100" y="27" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">变体</text>
+<text x="350" y="27" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">STR</text>
+<text x="550" y="27" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">NTR</text>
+<text x="750" y="27" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">平均 PIR</text>
+<text x="950" y="27" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">RTS</text>
+<text x="100" y="67" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#262626" font-weight="bold">RL-CDE-Full</text>
+<text x="350" y="67" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#56CA95" font-weight="bold">58.82%</text>
+<text x="550" y="67" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#595959">5.88%</text>
+<text x="750" y="67" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#56CA95" font-weight="bold">14.405%</text>
+<text x="950" y="67" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#595959">52.548</text>
+<rect x="0" y="80" width="1152" height="35" fill="#F8FAFC"/>
+<text x="100" y="103" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#262626">Heuristic-Only</text>
+<text x="350" y="103" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#595959">64.71%</text>
+<text x="550" y="103" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#F18870">11.76%</text>
+<text x="750" y="103" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#595959">18.990%</text>
+<text x="950" y="103" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#595959">51.973</text>
+<text x="100" y="138" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#262626">No Violation Reward</text>
+<text x="350" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#595959">52.94%</text>
+<text x="550" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#F18870">11.76%</text>
+<text x="750" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#F18870">6.305%</text>
+<text x="950" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#F18870">-71.744</text>
+<rect x="0" y="150" width="1152" height="35" fill="#F8FAFC"/>
+<text x="100" y="173" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#262626">No Feasibility Reward</text>
+<text x="350" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#595959">52.94%</text>
+<text x="550" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#F18870">11.76%</text>
+<text x="750" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#F18870">6.671%</text>
+<text x="950" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#595959">27.030</text>
+<text x="100" y="208" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#262626">No Policy Guidance</text>
+<text x="350" y="208" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#595959">70.59%</text>
+<text x="550" y="208" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#56CA95">0.00%</text>
+<text x="750" y="208" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#595959">15.773%</text>
+<text x="950" y="208" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#595959">46.046</text>
+<rect x="0" y="220" width="1152" height="35" fill="#F8FAFC"/>
+<text x="100" y="243" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#F18870" font-weight="bold">Fixed Action</text>
+<text x="350" y="243" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#F18870" font-weight="bold">23.53%</text>
+<text x="550" y="243" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#F18870" font-weight="bold">52.94%</text>
+<text x="750" y="243" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#F18870" font-weight="bold">-17.848%</text>
+<text x="950" y="243" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#F18870" font-weight="bold">-6.218e6</text>
+</g>
+<g id="footer"><line x1="64" y1="660" x2="1216" y2="660" stroke="#E8E8E8" stroke-width="1"/><text x="64" y="690" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="12" fill="#8C8C8C">2026年5月</text><text x="1216" y="690" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#8C8C8C">22</text></g>
+</svg>

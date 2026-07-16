@@ -1,8 +1,0 @@
-Pos 44908: <w:tab w:val="left" w:pos="312"/></w:tabs><w:spacing w:line="400" w:lineRule="exact"/><w:ind w:firstLine="420"/><w:rPr><w:rFonts w:ascii="Times New Roman" w:eastAsia="宋体" w:hAnsi="Times New Roman"/><w
-
-Pos 1230698: [1] Ong Y S, Gupta A. Evolutionary multitasking: A computer science view of cognitive multitasking[J]. Cognitive Computation, 2016, 8(2): 125-142. DOI: 10.1007/s12559-016-9395-7.
-
-Pos 1231302: [2] Gupta A, Ong Y S, Feng L. Multifactorial evolution: Toward evolutionary multitasking[J]. IEEE Transactions on Evolutionary Computation, 2016, 20(3): 343-357. DOI: 10.1109/TEVC.2015.2458037.
-
-Pos 1235014: [8] Bali K K, Ong Y S, Gupta A, et al. Multifactorial evolutionary algorithm with online transfer parameter estimation: MFEA-II[J]. IEEE Transactions on Evolutionary Computation, 2020, 24(1): 69-83. D
-

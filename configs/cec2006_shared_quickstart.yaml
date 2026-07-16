@@ -1,5 +1,5 @@
 experiment:
-  name: rl_mfea_cec2006_shared_quickstart
+  name: rl_cde_cec2006_shared_quickstart
   output_dir: outputs/cec2006_shared_quickstart
   task_names: [g01, g04, g06, g10, g17, g24]
   seeds: [0, 1, 2]

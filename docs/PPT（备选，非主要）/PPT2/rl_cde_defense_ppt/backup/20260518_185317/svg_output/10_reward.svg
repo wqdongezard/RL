@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">阶段感知奖励函数</text>
+
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">四组件奖励 + 两级阶段权重切换 + 事件型奖惩 + 延迟信用分配</text>
+
+  <!-- 左侧：奖励机制图 -->
+  <g id="rewardDiagram">
+    <image href="../sources/基于强化学习的多任务约束优化算法研究_files/image_003.png" x="40" y="135" width="520" height="280" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <!-- 右侧：四组件奖励 -->
+  <g id="rewardComponents">
+    <rect x="580" y="135" width="660" height="280" fill="#F5F7FA" rx="8"/>
+    <text x="600" y="165" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold">四组件复合奖励</text>
+
+    <!-- 组件1 -->
+    <rect x="600" y="180" width="300" height="50" fill="#FFFFFF" rx="4" stroke="#003366" stroke-width="1"/>
+    <use data-icon="tabler-outline/trending-up" x="610" y="190" width="28" height="28" fill="#003366"/>
+    <text x="650" y="200" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">目标改进</text>
+    <text x="650" y="218" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="11">评分函数变化量</text>
+
+    <!-- 组件2 -->
+    <rect x="920" y="180" width="300" height="50" fill="#FFFFFF" rx="4" stroke="#CC0000" stroke-width="1"/>
+    <use data-icon="tabler-outline/alert-circle" x="930" y="190" width="28" height="28" fill="#CC0000"/>
+    <text x="970" y="200" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">违约下降</text>
+    <text x="970" y="218" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="11">归一化违约变化量</text>
+
+    <!-- 组件3 -->
+    <rect x="600" y="240" width="300" height="50" fill="#FFFFFF" rx="4" stroke="#0066CC" stroke-width="1"/>
+    <use data-icon="tabler-outline/check" x="610" y="250" width="28" height="28" fill="#0066CC"/>
+    <text x="650" y="260" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">可行率提升</text>
+    <text x="650" y="278" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="11">种群可行率变化</text>
+
+    <!-- 组件4 -->
+    <rect x="920" y="240" width="300" height="50" fill="#FFFFFF" rx="4" stroke="#28A745" stroke-width="1"/>
+    <use data-icon="tabler-outline/star" x="930" y="250" width="28" height="28" fill="#28A745"/>
+    <text x="970" y="260" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">档案改进</text>
+    <text x="970" y="278" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="11">严格 best-so-far 变化</text>
+
+    <!-- 公式 -->
+    <text x="600" y="320" fill="#333333" font-family="Consolas, Courier New, monospace" font-size="12">r = α1·Δscore + α2·Δviolation + α3·Δfeasibility + α4·Δarchive</text>
+  </g>
+
+  <!-- 下方：阶段切换 + 事件奖励 -->
+  <g id="phaseAndEvents">
+    <!-- 阶段切换 -->
+    <rect x="40" y="430" width="600" height="215" fill="#F5F7FA" rx="8"/>
+    <rect x="40" y="430" width="6" height="215" fill="#CC0000" rx="3"/>
+    <text x="60" y="460" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">两级阶段权重切换</text>
+
+    <rect x="60" y="475" width="560" height="40" fill="#FFF5F5" rx="4"/>
+    <text x="80" y="500" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">第一阶段：档案不可行</text>
+    <text x="350" y="500" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">→ 最强调约束修复信号</text>
+
+    <rect x="60" y="525" width="560" height="40" fill="#FFF5F5" rx="4"/>
+    <text x="80" y="550" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">第二阶段：种群完全不可行</text>
+    <text x="350" y="550" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">→ 适当恢复目标改进权重</text>
+
+    <text x="60" y="600" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">避免控制器在尚未接近可行域时过早偏向目标值精修</text>
+
+    <!-- 事件奖励 -->
+    <rect x="660" y="430" width="580" height="215" fill="#F5F7FA" rx="8"/>
+    <rect x="660" y="430" width="6" height="215" fill="#0066CC" rx="3"/>
+    <text x="680" y="460" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">事件型奖励与惩罚</text>
+
+    <text x="680" y="490" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">+0.50 首次进入可行域</text>
+    <text x="680" y="515" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">+0.50 最优违约首次降至阈值内</text>
+    <text x="680" y="540" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">+0.30 档案首次可行</text>
+    <text x="680" y="565" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">-0.50 从有可行解退回完全不可行</text>
+
+    <text x="680" y="600" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">延迟信用分配：reward_update_interval 窗口化</text>
+    <text x="680" y="620" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">窗口内每个转移使用至窗口末尾的奖励均值（n-step return 平滑）</text>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第三章 RL-CDE 算法</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">10 / 25</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+<rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="header">
+<rect x="0" y="0" width="1280" height="80" fill="url(#hg8)"/>
+<defs><linearGradient id="hg8" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#006DB8"/><stop offset="100%" stop-color="#6096E6"/></linearGradient></defs>
+<text x="64" y="50" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF">部署稳定机制</text>
+</g>
+<g id="deploy-image">
+<image href="../images/image03.png" x="64" y="100" width="560" height="480" preserveAspectRatio="xMidYMid meet"/>
+</g>
+<g id="deploy-text" transform="translate(660, 100)">
+<text x="0" y="20" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="20" font-weight="bold" fill="#262626">平衡任务采样</text>
+<line x1="0" y1="32" x2="200" y2="32" stroke="#56CA95" stroke-width="2"/>
+<text x="0" y="65" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="15" fill="#595959">
+<tspan x="0" dy="0">difficulty_weighted</tspan>
+<tspan x="0" dy="26">策略，优先采样</tspan>
+<tspan x="0" dy="26">困难任务</tspan>
+</text>
+<text x="0" y="160" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="20" font-weight="bold" fill="#262626">近邻回退</text>
+<line x1="0" y1="172" x2="200" y2="172" stroke="#6096E6" stroke-width="2"/>
+<text x="0" y="205" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="15" fill="#595959">
+<tspan x="0" dy="0">Q 表近邻检索 +</tspan>
+<tspan x="0" dy="26">启发式安全动作</tspan>
+<tspan x="0" dy="26">应对未知状态</tspan>
+</text>
+<text x="0" y="310" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="20" font-weight="bold" fill="#262626">低置信保护</text>
+<line x1="0" y1="322" x2="200" y2="322" stroke="#FFBA55" stroke-width="2"/>
+<text x="0" y="355" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="15" fill="#595959">
+<tspan x="0" dy="0">Q 值差异过小时</tspan>
+<tspan x="0" dy="26">回退到安全动作</tspan>
+</text>
+<text x="0" y="430" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="20" font-weight="bold" fill="#262626">脆弱阶段约束</text>
+<line x1="0" y1="442" x2="200" y2="442" stroke="#F18870" stroke-width="2"/>
+<text x="0" y="475" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="15" fill="#595959">
+<tspan x="0" dy="0">约束动作掩码</tspan>
+<tspan x="0" dy="26">避免危险操作</tspan>
+</text>
+</g>
+<g id="footer">
+<line x1="64" y1="660" x2="1216" y2="660" stroke="#E8E8E8" stroke-width="1"/>
+<text x="64" y="690" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="12" fill="#8C8C8C">2026年5月</text>
+<text x="1216" y="690" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#8C8C8C">15</text>
+</g>
+</svg>

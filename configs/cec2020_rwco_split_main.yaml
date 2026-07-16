@@ -1,5 +1,5 @@
 experiment:
-  name: rl_mfea_cec2020_rwco_split_main
+  name: rl_cde_cec2020_rwco_split_main
   output_dir: outputs/cec2020_rwco_split_main
   task_names: []
   # 显式拆分：训练集学习共享控制规律，验证集做模型选择，测试集评估未见任务迁移

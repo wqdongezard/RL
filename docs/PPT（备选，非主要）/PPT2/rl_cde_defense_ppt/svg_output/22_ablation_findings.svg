@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">消融实验 — 关键发现</text>
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">Heuristic-Only 缺乏"何时转向精修"的时机判断，完整 RL-CDE 实现质变</text>
+
+  <!-- 左侧：Heuristic-Only 动作分布 -->
+  <g id="leftPanel">
+    <rect x="40" y="135" width="600" height="280" fill="#F5F7FA" rx="8"/>
+    <rect x="40" y="135" width="600" height="40" fill="#FFA500" rx="8"/>
+    <rect x="40" y="155" width="600" height="20" fill="#FFA500"/>
+    <text x="340" y="163" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">Heuristic-Only 动作分布</text>
+
+    <text x="340" y="210" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="60" dy="0">repair_first: 42.0%（极度集中）</tspan>
+      <tspan x="60" dy="25">baseline: 18.5%</tspan>
+      <tspan x="60" dy="25">large_step_explore: 15.2%</tspan>
+      <tspan x="60" dy="25">stable_refine: 12.8%</tspan>
+      <tspan x="60" dy="25">feasible_region_refine: 0%（从未使用）</tspan>
+      <tspan x="60" dy="25">balanced_search: 0%（从未使用）</tspan>
+    </text>
+
+    <rect x="60" y="390" width="560" height="15" fill="#D0D7E0" rx="4"/>
+    <rect x="60" y="390" width="235" height="15" fill="#FFA500" rx="4"/>
+    <text x="60" y="425" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">启发式规则在不可行阶段频繁触发修复，但缺了"何时停止修复、转向精修"的时机判断</text>
+  </g>
+
+  <!-- 右侧：质变能力对比 -->
+  <g id="rightPanel">
+    <rect x="660" y="135" width="580" height="280" fill="#F5F7FA" rx="8"/>
+    <rect x="660" y="135" width="580" height="40" fill="#003366" rx="8"/>
+    <rect x="660" y="155" width="580" height="20" fill="#003366"/>
+    <text x="950" y="163" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">质变能力对比（rwco03）</text>
+
+    <rect x="680" y="195" width="250" height="80" fill="#FFFFFF" rx="6" stroke="#003366" stroke-width="1"/>
+    <text x="805" y="220" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">RL-CDE Full</text>
+    <text x="805" y="255" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold">760.89%</text>
+
+    <rect x="960" y="195" width="250" height="80" fill="#FFFFFF" rx="6" stroke="#FFA500" stroke-width="1"/>
+    <text x="1085" y="220" text-anchor="middle" fill="#FFA500" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">Heuristic-Only</text>
+    <text x="1085" y="255" text-anchor="middle" fill="#FFA500" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold">99.97%</text>
+
+    <text x="950" y="310" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="680" dy="0">完整 RL-CDE 在关键困难任务上实现了</tspan>
+      <tspan x="680" dy="22">Heuristic-Only 达不到的质变</tspan>
+    </text>
+
+    <rect x="680" y="350" width="540" height="50" fill="#E8F4FC" rx="4"/>
+    <text x="950" y="380" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">Q-learning 的核心价值：学习"何时切换搜索模式"</text>
+  </g>
+
+  <!-- 下方：关键结论 -->
+  <g id="conclusions">
+    <rect x="40" y="430" width="380" height="215" fill="#FFF5F5" rx="8" stroke="#CC0000" stroke-width="1"/>
+    <text x="230" y="460" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">违约奖励缺失</text>
+    <text x="230" y="490" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">
+      <tspan x="60" dy="0">rwco25 PIR=-306.79%</tspan>
+      <tspan x="60" dy="20">搜索方向跑偏</tspan>
+      <tspan x="60" dy="20">RTS=-71.744</tspan>
+    </text>
+
+    <rect x="440" y="430" width="380" height="215" fill="#F0FFF0" rx="8" stroke="#28A745" stroke-width="1"/>
+    <text x="630" y="460" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">完整 RL-CDE 优势</text>
+    <text x="630" y="490" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">
+      <tspan x="460" dy="0">四组件奖励完整</tspan>
+      <tspan x="460" dy="20">动态动作选择</tspan>
+      <tspan x="460" dy="20">策略护栏保护</tspan>
+    </text>
+
+    <rect x="840" y="430" width="400" height="215" fill="#F5F7FA" rx="8" stroke="#0066CC" stroke-width="1"/>
+    <text x="1040" y="460" text-anchor="middle" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">结论</text>
+    <text x="1040" y="490" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">
+      <tspan x="860" dy="0">RL 控制器各组件缺一不可</tspan>
+      <tspan x="860" dy="20">动态动作选择是核心机制</tspan>
+      <tspan x="860" dy="20">违约+可行奖励构成互补信号</tspan>
+      <tspan x="860" dy="20">学习策略在适应性上优势明显</tspan>
+    </text>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第五章 实验与结果分析</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">22 / 25</text>
+</svg>

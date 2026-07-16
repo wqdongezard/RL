@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><defs><clipPath id="layout-clip1" clipPathUnits="userSpaceOnUse"><path d="M 0 0 L 648.83 0 L 448.69 719.07 L 0 720 L 0 0 Z"/></clipPath></defs><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="layout-shape-2" data-name="图片 11">
+<image href="../assets/image1.png" x="999.83" y="29" width="249.5" height="57.5" preserveAspectRatio="none"/>
+</g>
+<g id="layout-shape-3" data-name="任意多边形 10">
+<image clip-path="url(#layout-clip1)" href="../assets/image3.jpeg" x="0" y="0" width="648.83" height="720" preserveAspectRatio="none"/>
+<path d="M 0 0 L 648.83 0 L 448.69 719.07 L 0 720 L 0 0 Z" fill="none" stroke="none" stroke-width="1"/>
+</g>
+<g id="layout-shape-4" data-name="图片 2">
+<image href="../assets/image4.png" x="0" y="0" width="665.17" height="720" preserveAspectRatio="none"/>
+</g>
+<g id="shape-6" data-name="日期占位符 5" data-ph-type="dt">
+<rect x="92.33" y="666.67" width="283.5" height="33.17" fill="none"/>
+<text x="101.93" y="691.87" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">2026/5/24</tspan></text>
+</g>
+<g id="shape-10" data-name="页脚占位符 9" data-ph-type="ftr">
+<rect x="432.17" y="666.67" width="415.67" height="33.17" fill="none"/>
+</g>
+<g id="shape-11" data-name="灯片编号占位符 10" data-ph-type="sldNum">
+<rect x="904" y="666.67" width="283.5" height="33.17" fill="none"/>
+<text x="913.6" y="691.87" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">3</tspan></text>
+</g>
+<g id="shape-12" data-name="文本占位符 11" data-ph-type="body">
+<rect x="719.83" y="425.33" width="211.17" height="42.83" fill="none"/>
+<text x="729.43" y="450.53" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">单击此处编辑副标题</tspan></text>
+</g>
+<g id="shape-11269" data-name="文本占位符 7">
+<rect x="719.83" y="475.17" width="211.17" height="42.83" fill="none" stroke="none"/>
+<text x="719.83" y="493.3" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="21.33" fill="#000000"><tspan fill="#000000" font-size="21.33">单击此处编辑副标题</tspan></text>
+</g>
+<g id="shape-11270" data-name="文本占位符 6">
+<rect x="719.83" y="346.5" width="457" height="38.83" fill="none" stroke="none"/>
+<text x="719.83" y="369.17" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="26.67" fill="#000000"><tspan fill="#000000" font-size="26.67">单击此处编辑副标题</tspan></text>
+</g>
+<g id="shape-15" data-name="标题 14" data-ph-type="title">
+<rect x="719" y="202" width="457.83" height="123" fill="none"/>
+<text x="728.6" y="227.2" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">编辑标题</tspan></text>
+</g></svg>

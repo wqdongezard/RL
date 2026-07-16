@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+<rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="header">
+<rect x="0" y="0" width="1280" height="80" fill="url(#hg5)"/>
+<defs><linearGradient id="hg5" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#006DB8"/><stop offset="100%" stop-color="#6096E6"/></linearGradient></defs>
+<text x="64" y="50" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF">状态空间设计</text>
+</g>
+<g id="card-1" transform="translate(64, 120)">
+<rect x="0" y="0" width="360" height="480" rx="12" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<rect x="0" y="0" width="360" height="6" rx="3" fill="#6096E6"/>
+<use data-icon="tabler-outline/eye" x="150" y="40" width="60" height="60" fill="#6096E6"/>
+<text x="180" y="130" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="22" font-weight="bold" fill="#262626">核心特征</text>
+<text x="30" y="170" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" fill="#595959">
+<tspan x="30" dy="0">搜索进度：</tspan>
+<tspan x="30" dy="26">当前代数 / 总代数</tspan>
+<tspan x="30" dy="26">可行率：</tspan>
+<tspan x="30" dy="26">可行个体占比</tspan>
+<tspan x="30" dy="26">改进幅度：</tspan>
+<tspan x="30" dy="26">目标函数改善程度</tspan>
+<tspan x="30" dy="26">违约信号：</tspan>
+<tspan x="30" dy="26">约束违反程度变化</tspan>
+</text>
+</g>
+<g id="card-2" transform="translate(460, 120)">
+<rect x="0" y="0" width="360" height="480" rx="12" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<rect x="0" y="0" width="360" height="6" rx="3" fill="#58B6E5"/>
+<use data-icon="tabler-outline/settings" x="150" y="40" width="60" height="60" fill="#58B6E5"/>
+<text x="180" y="130" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="22" font-weight="bold" fill="#262626">离散化分箱</text>
+<text x="30" y="170" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" fill="#595959">
+<tspan x="30" dy="0">连续状态 → 离散区间</tspan>
+<tspan x="30" dy="30">每个特征 3-5 个分箱</tspan>
+<tspan x="30" dy="26">组合后状态空间可控</tspan>
+<tspan x="30" dy="30">适配表格型 Q-learning</tspan>
+<tspan x="30" dy="26">保证充分探索</tspan>
+</text>
+</g>
+<g id="card-3" transform="translate(856, 120)">
+<rect x="0" y="0" width="360" height="480" rx="12" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<rect x="0" y="0" width="360" height="6" rx="3" fill="#56CA95"/>
+<use data-icon="tabler-outline/chart-bar" x="150" y="40" width="60" height="60" fill="#56CA95"/>
+<text x="180" y="130" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="22" font-weight="bold" fill="#262626">扩展特征</text>
+<text x="30" y="170" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" fill="#595959">
+<tspan x="30" dy="0">等式约束比例</tspan>
+<tspan x="30" dy="26">变量尺度信息</tspan>
+<tspan x="30" dy="26">动作接受率</tspan>
+<tspan x="30" dy="26">种群多样性指标</tspan>
+<tspan x="30" dy="30">增强状态表达力</tspan>
+<tspan x="30" dy="26">提升决策精度</tspan>
+</text>
+</g>
+<g id="footer">
+<line x1="64" y1="660" x2="1216" y2="660" stroke="#E8E8E8" stroke-width="1"/>
+<text x="64" y="690" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="12" fill="#8C8C8C">2026年5月</text>
+<text x="1216" y="690" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#8C8C8C">12</text>
+</g>
+</svg>

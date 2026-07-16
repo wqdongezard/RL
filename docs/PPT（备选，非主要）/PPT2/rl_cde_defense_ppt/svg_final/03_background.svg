@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <rect x="0" y="0" width="1280" height="70" fill="#003366" />
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000" />
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">研究背景与挑战</text>
+
+  
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC" />
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC" />
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">进化多任务优化中，固定参数调度策略难以在探索、约束修复与精修阶段间自适应切换</text>
+
+  
+  
+  <g id="card1">
+    <path fill="#F5F7FA" d="M48,145 H412 A8,8 0 0 1 420,153 V597 A8,8 0 0 1 412,605 H48 A8,8 0 0 1 40,597 V153 A8,8 0 0 1 48,145 Z" />
+    <path fill="#003366" d="M43,145 H417 A3,3 0 0 1 420,148 V148 A3,3 0 0 1 417,151 H43 A3,3 0 0 1 40,148 V148 A3,3 0 0 1 43,145 Z" />
+    
+  <g transform="translate(190.0, 175.0) scale(2.0)" fill="none" stroke="#003366" stroke-width="2">
+    <path d="M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+    <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+    <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" />
+  </g>
+    <text x="230" y="250" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold">多任务并存</text>
+    <text font-size="16" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="70" y="290">工程优化问题常涉及多个</text><text font-size="16" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="70" y="314">相关优化任务同时求解</text><rect x="60" y="320" width="340" height="1" fill="#D0D7E0" />
+    <text x="230" y="355" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">核心挑战</text>
+    <text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="70" y="385">传统单任务优化独立建模</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="70" y="407">跨任务知识共享可减少</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="70" y="429">重复搜索成本</text><rect x="60" y="440" width="340" height="1" fill="#D0D7E0" />
+    <text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#0066CC" x="70" y="470">进化多任务优化(EMTO)在</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#0066CC" x="70" y="492">统一框架内处理多任务，</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#0066CC" x="70" y="514">靠知识共享提升效率</text></g>
+
+  
+  <g id="card2">
+    <path fill="#F5F7FA" d="M458,145 H822 A8,8 0 0 1 830,153 V597 A8,8 0 0 1 822,605 H458 A8,8 0 0 1 450,597 V153 A8,8 0 0 1 458,145 Z" />
+    <path fill="#CC0000" d="M453,145 H827 A3,3 0 0 1 830,148 V148 A3,3 0 0 1 827,151 H453 A3,3 0 0 1 450,148 V148 A3,3 0 0 1 453,145 Z" />
+    
+  <g transform="translate(600.0, 175.0) scale(2.0)" fill="none" stroke="#CC0000" stroke-width="2">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+    <path d="M12 8v4" />
+    <path d="M12 16h.01" />
+  </g>
+    <text x="640" y="250" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold">约束耦合</text>
+    <text font-size="16" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="480" y="290">不同任务可行域差异大，</text><text font-size="16" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="480" y="314">约束结构异质性强</text><rect x="470" y="320" width="340" height="1" fill="#D0D7E0" />
+    <text x="640" y="355" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">核心挑战</text>
+    <text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="480" y="385">直接共享候选解易引发</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="480" y="407">负迁移，不同任务可行域</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="480" y="429">可能不相交</text><rect x="470" y="440" width="340" height="1" fill="#D0D7E0" />
+    <text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#0066CC" x="480" y="470">约束处理机制决定可行域</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#0066CC" x="480" y="492">的发现速度和最终解质量</text></g>
+
+  
+  <g id="card3">
+    <path fill="#F5F7FA" d="M868,145 H1232 A8,8 0 0 1 1240,153 V597 A8,8 0 0 1 1232,605 H868 A8,8 0 0 1 860,597 V153 A8,8 0 0 1 868,145 Z" />
+    <path fill="#0066CC" d="M863,145 H1237 A3,3 0 0 1 1240,148 V148 A3,3 0 0 1 1237,151 H863 A3,3 0 0 1 860,148 V148 A3,3 0 0 1 863,145 Z" />
+    
+  <g transform="translate(1010.0, 175.0) scale(2.0)" fill="none" stroke="#0066CC" stroke-width="2">
+    <path d="M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065" />
+    <path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+  </g>
+    <text x="1050" y="250" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold">参数敏感</text>
+    <text font-size="16" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="890" y="290">DE/CDE 参数随搜索阶段</text><text font-size="16" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="890" y="314">变化明显</text><rect x="880" y="320" width="340" height="1" fill="#D0D7E0" />
+    <text x="1050" y="355" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">核心挑战</text>
+    <text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="890" y="385">固定参数难以在全局探索、</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="890" y="407">约束修复和局部开发之间</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#666666" x="890" y="429">持续保持平衡</text><rect x="880" y="440" width="340" height="1" fill="#D0D7E0" />
+    <text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#0066CC" x="890" y="470">Eiben 等将参数控制分为</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#0066CC" x="890" y="492">确定性、适应性和自适应</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#0066CC" x="890" y="514">三类</text></g>
+
+  
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1" />
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第一章 绪论</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">3 / 25</text>
+</svg>

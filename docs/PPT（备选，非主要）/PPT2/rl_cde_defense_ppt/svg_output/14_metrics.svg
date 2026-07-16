@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">评价指标体系</text>
+
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">四类指标覆盖可行性、解质量、迁移效果、统计显著性</text>
+
+  <!-- 四类指标卡片 -->
+  <g id="metricCards">
+    <!-- 可行性指标 -->
+    <rect x="40" y="140" width="285" height="505" fill="#F5F7FA" rx="8" stroke="#003366" stroke-width="1"/>
+    <rect x="40" y="140" width="285" height="45" fill="#003366" rx="8"/>
+    <rect x="40" y="165" width="285" height="20" fill="#003366"/>
+    <text x="182" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">可行性指标</text>
+    <text x="182" y="215" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="60" dy="0" font-weight="bold">FR（可行率）</tspan>
+      <tspan x="60" dy="20">独立重复运行获得可行</tspan>
+      <tspan x="60" dy="16">最终最优解的概率</tspan>
+      <tspan x="60" dy="25" font-weight="bold">末代种群可行率</tspan>
+      <tspan x="60" dy="20">最终群体中已进入可行</tspan>
+      <tspan x="60" dy="16">域的个体比例</tspan>
+      <tspan x="60" dy="25" font-weight="bold">平均最优违约度</tspan>
+      <tspan x="60" dy="20">最终最优个体距离可行</tspan>
+      <tspan x="60" dy="16">域的平均程度</tspan>
+    </text>
+    <text x="182" y="430" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">优势方向：FR↑ 可行率↑ 违约↓</text>
+
+    <!-- 解质量指标 -->
+    <rect x="340" y="140" width="285" height="505" fill="#F5F7FA" rx="8" stroke="#0066CC" stroke-width="1"/>
+    <rect x="340" y="140" width="285" height="45" fill="#0066CC" rx="8"/>
+    <rect x="340" y="165" width="285" height="20" fill="#0066CC"/>
+    <text x="482" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">解质量指标</text>
+    <text x="482" y="215" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="360" dy="0" font-weight="bold">平均最终评分</tspan>
+      <tspan x="360" dy="20">统一评分函数，联合比较</tspan>
+      <tspan x="360" dy="16">可行与违约两类情形</tspan>
+      <tspan x="360" dy="25" font-weight="bold">相对误差 (RE)</tspan>
+      <tspan x="360" dy="20">最终可行解与参考最优值</tspan>
+      <tspan x="360" dy="16">之间的差距</tspan>
+      <tspan x="360" dy="25" font-weight="bold">收敛曲线</tspan>
+      <tspan x="360" dy="20">当代最优 + 历史累计最优</tspan>
+      <tspan x="360" dy="16">双视角收敛分析</tspan>
+    </text>
+    <text x="482" y="430" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">优势方向：评分↓ RE↓</text>
+
+    <!-- 迁移效果指标 -->
+    <rect x="640" y="140" width="285" height="505" fill="#F5F7FA" rx="8" stroke="#CC0000" stroke-width="1"/>
+    <rect x="640" y="140" width="285" height="45" fill="#CC0000" rx="8"/>
+    <rect x="640" y="165" width="285" height="20" fill="#CC0000"/>
+    <text x="782" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">迁移效果指标</text>
+    <text x="782" y="215" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="660" dy="0" font-weight="bold">PIR（性能提升率）</tspan>
+      <tspan x="660" dy="20">RL-CDE 相对 CDE 的</tspan>
+      <tspan x="660" dy="16">任务级相对收益</tspan>
+      <tspan x="660" dy="25" font-weight="bold">STR（成功迁移率）</tspan>
+      <tspan x="660" dy="20">正向迁移任务比例</tspan>
+      <tspan x="660" dy="25" font-weight="bold">NTR（负迁移率）</tspan>
+      <tspan x="660" dy="20">退化任务比例</tspan>
+      <tspan x="660" dy="25" font-weight="bold">RTS（稳健迁移分数）</tspan>
+      <tspan x="660" dy="20">综合正迁移广度、幅度</tspan>
+      <tspan x="660" dy="16">和安全性</tspan>
+    </text>
+    <text x="782" y="430" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">优势方向：PIR↑ STR↑ NTR↓ RTS↑</text>
+
+    <!-- 统计显著性指标 -->
+    <rect x="940" y="140" width="300" height="505" fill="#F5F7FA" rx="8" stroke="#28A745" stroke-width="1"/>
+    <rect x="940" y="140" width="300" height="45" fill="#28A745" rx="8"/>
+    <rect x="940" y="165" width="300" height="20" fill="#28A745"/>
+    <text x="1090" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">统计显著性</text>
+    <text x="1090" y="215" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="960" dy="0" font-weight="bold">Wilcoxon signed-rank</tspan>
+      <tspan x="960" dy="20">配对非参数检验</tspan>
+      <tspan x="960" dy="16">p &lt; 0.05 判为显著</tspan>
+      <tspan x="960" dy="25" font-weight="bold">rank-biserial 效应量</tspan>
+      <tspan x="960" dy="20">取值 [-1, +1]，正负号</tspan>
+      <tspan x="960" dy="16">反映优势方向</tspan>
+      <tspan x="960" dy="25" font-weight="bold">bootstrap 置信区间</tspan>
+      <tspan x="960" dy="20">重采样估计指标稳定性</tspan>
+    </text>
+    <text x="1090" y="430" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">p↓ 效应量↑</text>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第四章 实验评估指标与基准测试设计</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">14 / 25</text>
+</svg>

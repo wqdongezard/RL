@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">实验设计：测试集与协议</text>
+
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">CEC2006（22题）+ CEC2020 RWCO（17题）；共享任务 vs 显式 train/val/test 拆分</text>
+
+  <!-- 四组实验配置表 -->
+  <g id="configTable">
+    <!-- 表头 -->
+    <rect x="40" y="140" width="1200" height="45" fill="#003366" rx="4"/>
+    <text x="160" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">实验组</text>
+    <text x="400" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">协议与任务划分</text>
+    <text x="640" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">训练与状态</text>
+    <text x="880" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">验证与预算</text>
+    <text x="1120" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">测试任务</text>
+
+    <!-- 行1: CEC2006 共享 -->
+    <rect x="40" y="190" width="1200" height="75" fill="#F5F7FA" rx="4"/>
+    <text x="160" y="220" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">CEC2006</text>
+    <text x="160" y="240" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">共享任务</text>
+    <text x="400" y="225" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">共享任务；训练/验证/测试 = 22/22/22</text>
+    <text x="640" y="225" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">训练 640 回合；访问状态 492 个</text>
+    <text x="880" y="225" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">最佳验证回合 480</text>
+    <text x="1120" y="225" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">g01-g24 (22题)</text>
+
+    <!-- 行2: CEC2006 拆分 -->
+    <rect x="40" y="270" width="1200" height="75" fill="#FFFFFF" rx="4"/>
+    <text x="160" y="300" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">CEC2006</text>
+    <text x="160" y="320" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">显式拆分</text>
+    <text x="400" y="305" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">显式拆分；训练/验证/测试 = 12/5/5</text>
+    <text x="640" y="305" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">训练 800 回合；访问状态 330 个</text>
+    <text x="880" y="305" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">最佳验证回合 640</text>
+    <text x="1120" y="305" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="bold">g05,g15,g22,g23,g24</text>
+
+    <!-- 行3: RWCO 共享 -->
+    <rect x="40" y="350" width="1200" height="75" fill="#F5F7FA" rx="4"/>
+    <text x="160" y="380" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">CEC2020 RWCO</text>
+    <text x="160" y="400" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">共享任务</text>
+    <text x="400" y="385" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">共享任务；训练/验证/测试 = 17/17/17</text>
+    <text x="640" y="385" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">训练 640 回合；访问状态 291 个</text>
+    <text x="880" y="385" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">最佳验证回合 160</text>
+    <text x="1120" y="385" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">rwco01-rwco25 (17题)</text>
+
+    <!-- 行4: RWCO 拆分 -->
+    <rect x="40" y="430" width="1200" height="75" fill="#FFFFFF" rx="4"/>
+    <text x="160" y="460" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">CEC2020 RWCO</text>
+    <text x="160" y="480" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">显式拆分</text>
+    <text x="400" y="465" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">显式拆分；训练/验证/测试 = 8/4/4</text>
+    <text x="640" y="465" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">训练 800 回合；访问状态 233 个</text>
+    <text x="880" y="465" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">最佳验证回合 800</text>
+    <text x="1120" y="465" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="bold">rwco07,19,23,25</text>
+  </g>
+
+  <!-- 底部说明 -->
+  <g id="notes">
+    <rect x="40" y="525" width="580" height="120" fill="#E8F4FC" rx="6"/>
+    <text x="60" y="555" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">共享任务协议</text>
+    <text x="60" y="580" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">训练=验证=测试，验证策略级共享收益上限</text>
+    <text x="60" y="605" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">同一任务集内部复用参数控制经验的能力</text>
+
+    <rect x="640" y="525" width="600" height="120" fill="#E8F4FC" rx="6"/>
+    <text x="660" y="555" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold">显式拆分协议</text>
+    <text x="660" y="580" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">训练/验证/测试互不重叠，验证未见任务泛化能力</text>
+    <text x="660" y="605" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">更接近真实部署场景，证据含义更强</text>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第四章 实验评估指标与基准测试设计</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">13 / 25</text>
+</svg>

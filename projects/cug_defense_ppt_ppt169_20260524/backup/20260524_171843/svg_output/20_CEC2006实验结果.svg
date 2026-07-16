@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+<rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="header"><rect x="0" y="0" width="1280" height="80" fill="url(#hg11)"/><defs><linearGradient id="hg11" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#006DB8"/><stop offset="100%" stop-color="#6096E6"/></linearGradient></defs><text x="64" y="50" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF">CEC2006 实验结果</text></g>
+<g id="kpi-shared" transform="translate(64, 100)">
+<rect x="0" y="0" width="270" height="130" rx="10" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<text x="135" y="30" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#595959">共享任务 改进/总</text>
+<text x="135" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#56CA95">15/22</text>
+<text x="135" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" fill="#595959">0 退化</text>
+</g>
+<g id="kpi-str1" transform="translate(360, 100)">
+<rect x="0" y="0" width="270" height="130" rx="10" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<text x="135" y="30" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#595959">共享 STR</text>
+<text x="135" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#006DB8">68.18%</text>
+<text x="135" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" fill="#595959">成功迁移率</text>
+</g>
+<g id="kpi-split" transform="translate(656, 100)">
+<rect x="0" y="0" width="270" height="130" rx="10" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<text x="135" y="30" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#595959">拆分 STR</text>
+<text x="135" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#006DB8">80%</text>
+<text x="135" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" fill="#595959">4/5 未见任务改进</text>
+</g>
+<g id="kpi-pir" transform="translate(952, 100)">
+<rect x="0" y="0" width="270" height="130" rx="10" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<text x="135" y="30" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="13" fill="#595959">拆分 平均 PIR</text>
+<text x="135" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#56CA95">49.90%</text>
+<text x="135" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" fill="#595959">性能提升率</text>
+</g>
+<g id="case-g05" transform="translate(64, 260)">
+<text x="0" y="15" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#262626">g05: FR 0→100%, PIR=99.48%</text>
+<image href="../images/convergence_g05.png" x="0" y="25" width="560" height="350" preserveAspectRatio="xMidYMid meet"/>
+</g>
+<g id="case-g15" transform="translate(656, 260)">
+<text x="0" y="15" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#262626">g15: FR 0→87.5%</text>
+<image href="../images/convergence_g15.png" x="0" y="25" width="560" height="350" preserveAspectRatio="xMidYMid meet"/>
+</g>
+<g id="footer"><line x1="64" y1="660" x2="1216" y2="660" stroke="#E8E8E8" stroke-width="1"/><text x="64" y="690" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="12" fill="#8C8C8C">2026年5月</text><text x="1216" y="690" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#8C8C8C">20</text></g>
+</svg>

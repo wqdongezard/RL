@@ -16,13 +16,13 @@ DATASET_LABELS = {
 }
 
 MODE_LABELS_ZH = {
-    'baseline_mfea': '纯 MFEA 基线',
-    'rl_mfea_full': '完整 RL-MFEA',
-    'rl_mfea_heuristic_only': '仅启发式规则',
-    'rl_mfea_no_violation_reward': '去除违约奖励',
-    'rl_mfea_no_feasibility_reward': '去除可行性奖励',
-    'rl_mfea_no_policy_guidance': '去除策略引导',
-    'rl_mfea_fixed_action': '固定动作 (stable_refine)',
+    'baseline_cde': '纯 CDE 基线',
+    'rl_cde_full': '完整 RL-CDE',
+    'rl_cde_heuristic_only': '仅启发式规则',
+    'rl_cde_no_violation_reward': '去除违约奖励',
+    'rl_cde_no_feasibility_reward': '去除可行性奖励',
+    'rl_cde_no_policy_guidance': '去除策略引导',
+    'rl_cde_fixed_action': '固定动作 (stable_refine)',
 }
 
 
@@ -230,7 +230,7 @@ def generate_report(
 
 def _build_report_en(ds_label, output_dirs, comparison, reward_rows, action_rows, phase_rows, guard_rows):
     lines = [
-        f"# RL-MFEA Ablation Study — {ds_label}",
+        f"# RL-CDE Ablation Study — {ds_label}",
         "",
         f"> Generated: {datetime.now():%Y-%m-%d %H:%M:%S}",
         "",
@@ -314,7 +314,7 @@ def _build_report_en(ds_label, output_dirs, comparison, reward_rows, action_rows
 
 def _build_report_zh(ds_label, output_dirs, comparison, reward_rows, action_rows, phase_rows, guard_rows):
     lines = [
-        f"# RL-MFEA 消融实验报告 — {ds_label}",
+        f"# RL-CDE 消融实验报告 — {ds_label}",
         "",
         f"> 生成时间：{datetime.now():%Y-%m-%d %H:%M:%S}",
         "",

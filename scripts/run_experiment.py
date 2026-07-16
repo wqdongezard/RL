@@ -13,7 +13,7 @@ from src.utils.config import load_config, load_json, resolve_config_path
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description='运行 MFEA 与 RL-MFEA 多任务对比实验')
+    parser = argparse.ArgumentParser(description='运行 CDE 与 RL-CDE 多任务对比实验')
     parser.add_argument(
         '--config',
         default='configs/cec2006_split_main.yaml',

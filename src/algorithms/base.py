@@ -9,7 +9,7 @@ from src.core.types import Evaluation, GenerationSnapshot, OptimizationResult
 
 
 @dataclass
-class MFEAAction:
+class CDEAction:
     """一次进化动作（参数组合）。"""
 
     label: str

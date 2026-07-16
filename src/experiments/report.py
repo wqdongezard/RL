@@ -48,7 +48,7 @@ def _localize_conclusion(value: str, language: str) -> str:
 
 REPORT_TEXT = {
     'en': {
-        'title': 'RL-MFEA vs MFEA Experiment Report',
+        'title': 'RL-CDE vs CDE Experiment Report',
         'setup': 'Setup',
         'config_file': 'Config file',
         'resolved_config': 'Resolved config',
@@ -97,8 +97,8 @@ REPORT_TEXT = {
         'significant_better_tasks': 'Significant better tasks',
         'significant_worse_tasks': 'Significant worse tasks',
         'mean_rank_biserial': 'Mean rank-biserial',
-        'mps_mfea': 'MPS (MFEA)',
-        'mps_rl': 'MPS (RL-MFEA)',
+        'mps_cde': 'MPS (CDE)',
+        'mps_rl': 'MPS (RL-CDE)',
         'mps_gain': 'MPS gain',
         'evidence_level': 'Evidence level',
         'paper_position': 'Paper position',
@@ -109,26 +109,26 @@ REPORT_TEXT = {
         'notes': 'Notes',
         'figures': 'Figures',
         'task': 'Task',
-        'mfea_score': 'MFEA score',
+        'cde_score': 'CDE score',
         'rl_score': 'RL score',
         'pir_pct': 'PIR (%)',
-        'mfea_fr': 'MFEA FR',
+        'cde_fr': 'CDE FR',
         'rl_fr': 'RL FR',
-        'mfea_violation': 'MFEA violation',
+        'cde_violation': 'CDE violation',
         'rl_violation': 'RL violation',
-        'mfea_re': 'MFEA RE',
+        'cde_re': 'CDE RE',
         'rl_re': 'RL RE',
         'sign_p': 'Sign p',
         'rank_biserial': 'Rank-biserial',
         'wilcoxon_p': 'Wilcoxon p',
-        'mean_score_diff': 'Mean score diff (MFEA-RL)',
+        'mean_score_diff': 'Mean score diff (CDE-RL)',
         'ci_score_diff': '95% CI score diff',
         'ci_pir': '95% CI PIR',
-        'mfea_score_cv': 'MFEA score CV',
+        'cde_score_cv': 'CDE score CV',
         'rl_score_cv': 'RL score CV',
-        'mfea_final_fr': 'MFEA final FR',
+        'cde_final_fr': 'CDE final FR',
         'rl_final_fr': 'RL final FR',
-        'mfea_time': 'MFEA time (s)',
+        'cde_time': 'CDE time (s)',
         'rl_time': 'RL time (s)',
         'fes': 'FEs',
         'note_1': 'FR is the feasible run rate across paired seeds.',
@@ -139,7 +139,7 @@ REPORT_TEXT = {
         'none': 'none',
     },
     'zh': {
-        'title': 'RL-MFEA 与 MFEA 实验报告',
+        'title': 'RL-CDE 与 CDE 实验报告',
         'setup': '实验设置',
         'config_file': '配置文件',
         'resolved_config': '解析后配置',
@@ -188,8 +188,8 @@ REPORT_TEXT = {
         'significant_better_tasks': '显著更优任务数',
         'significant_worse_tasks': '显著更差任务数',
         'mean_rank_biserial': '平均 rank-biserial',
-        'mps_mfea': 'MPS（MFEA）',
-        'mps_rl': 'MPS（RL-MFEA）',
+        'mps_cde': 'MPS（CDE）',
+        'mps_rl': 'MPS（RL-CDE）',
         'mps_gain': 'MPS 增益',
         'evidence_level': '证据等级',
         'paper_position': '论文定位',
@@ -200,26 +200,26 @@ REPORT_TEXT = {
         'notes': '说明',
         'figures': '图表',
         'task': '任务',
-        'mfea_score': 'MFEA 分数',
+        'cde_score': 'CDE 分数',
         'rl_score': 'RL 分数',
         'pir_pct': 'PIR（%）',
-        'mfea_fr': 'MFEA FR',
+        'cde_fr': 'CDE FR',
         'rl_fr': 'RL FR',
-        'mfea_violation': 'MFEA 违约',
+        'cde_violation': 'CDE 违约',
         'rl_violation': 'RL 违约',
-        'mfea_re': 'MFEA RE',
+        'cde_re': 'CDE RE',
         'rl_re': 'RL RE',
         'sign_p': 'Sign p',
         'rank_biserial': 'Rank-biserial',
         'wilcoxon_p': 'Wilcoxon p',
-        'mean_score_diff': '平均分差（MFEA-RL）',
+        'mean_score_diff': '平均分差（CDE-RL）',
         'ci_score_diff': '95% CI 分差',
         'ci_pir': '95% CI PIR',
-        'mfea_score_cv': 'MFEA 分数 CV',
+        'cde_score_cv': 'CDE 分数 CV',
         'rl_score_cv': 'RL 分数 CV',
-        'mfea_final_fr': 'MFEA 末代 FR',
+        'cde_final_fr': 'CDE 末代 FR',
         'rl_final_fr': 'RL 末代 FR',
-        'mfea_time': 'MFEA 时间（s）',
+        'cde_time': 'CDE 时间（s）',
         'rl_time': 'RL 时间（s）',
         'fes': '函数评估次数',
         'note_1': 'FR 表示按配对种子统计的可行运行率。',
@@ -491,8 +491,8 @@ def plot_improvement_bars(
     tasks = sorted(task_stats.keys())
     improvements = []
     for task in tasks:
-        baseline = float(task_stats[task]['MFEA'].mean_score)
-        challenger = float(task_stats[task]['RL-MFEA'].mean_score)
+        baseline = float(task_stats[task]['CDE'].mean_score)
+        challenger = float(task_stats[task]['RL-CDE'].mean_score)
         improvements.append(performance_improvement_rate(baseline, challenger))
 
     fig, ax = plt.subplots()
@@ -525,8 +525,8 @@ def plot_significance(
     width = 0.36
 
     fig, ax = plt.subplots()
-    ax.bar(x - width / 2, wins, width=width, label='RL-MFEA Wins', color='#1d3557')
-    ax.bar(x + width / 2, losses, width=width, label='MFEA Wins', color='#d62828')
+    ax.bar(x - width / 2, wins, width=width, label='RL-CDE Wins', color='#1d3557')
+    ax.bar(x + width / 2, losses, width=width, label='CDE Wins', color='#d62828')
     ax.set_xticks(x)
     ax.set_xticklabels(tasks)
     ax.set_ylabel('Paired Runs')
@@ -553,7 +553,7 @@ def _build_markdown_report(
     training_wall_clock_time_sec: float = 0.0,
     evaluation_wall_clock_time_sec: float = 0.0,
     task_splits: dict | None = None,
-    ablation_mode: str = 'rl_mfea_full',
+    ablation_mode: str = 'rl_cde_full',
     validation_selection: dict | None = None,
     resolved_config_path: str | None = None,
     config_snapshot_path: str | None = None,
@@ -653,8 +653,8 @@ def _build_markdown_report(
     lines.append(f"- {text['significant_better_tasks']}: `{rl_effect.get('significant_better_tasks', 0)}`")
     lines.append(f"- {text['significant_worse_tasks']}: `{rl_effect.get('significant_worse_tasks', 0)}`")
     lines.append(f"- {text['mean_rank_biserial']}: `{rl_effect.get('mean_rank_biserial', 0.0):.3f}`")
-    lines.append(f"- {text['mps_mfea']}: `{rl_effect.get('multitask_performance_score', {}).get('MFEA', 0.0):.6f}`")
-    lines.append(f"- {text['mps_rl']}: `{rl_effect.get('multitask_performance_score', {}).get('RL-MFEA', 0.0):.6f}`")
+    lines.append(f"- {text['mps_cde']}: `{rl_effect.get('multitask_performance_score', {}).get('CDE', 0.0):.6f}`")
+    lines.append(f"- {text['mps_rl']}: `{rl_effect.get('multitask_performance_score', {}).get('RL-CDE', 0.0):.6f}`")
     lines.append(f"- {text['mps_gain']}: `{rl_effect.get('multitask_performance_score_gain', 0.0):.6f}`")
     if 'evidence_level' in rl_effect:
         lines.append(f"- {text['evidence_level']}: `{rl_effect.get('evidence_level')}`")
@@ -670,14 +670,14 @@ def _build_markdown_report(
         '| '
         + ' | '.join([
             text['task'],
-            text['mfea_score'],
+            text['cde_score'],
             text['rl_score'],
             text['pir_pct'],
-            text['mfea_fr'],
+            text['cde_fr'],
             text['rl_fr'],
-            text['mfea_violation'],
+            text['cde_violation'],
             text['rl_violation'],
-            text['mfea_re'],
+            text['cde_re'],
             text['rl_re'],
             text['sign_p'],
             text['rank_biserial'],
@@ -687,8 +687,8 @@ def _build_markdown_report(
     lines.append('|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|')
 
     for task in sorted(task_stats.keys()):
-        baseline = task_stats[task]['MFEA']
-        challenger = task_stats[task]['RL-MFEA']
+        baseline = task_stats[task]['CDE']
+        challenger = task_stats[task]['RL-CDE']
         sig = significance_map[task]
         improvement = performance_improvement_rate(baseline.mean_score, challenger.mean_score)
         lines.append(
@@ -742,11 +742,11 @@ def _build_markdown_report(
         '| '
         + ' | '.join([
             text['task'],
-            text['mfea_score_cv'],
+            text['cde_score_cv'],
             text['rl_score_cv'],
-            text['mfea_final_fr'],
+            text['cde_final_fr'],
             text['rl_final_fr'],
-            text['mfea_time'],
+            text['cde_time'],
             text['rl_time'],
             text['fes'],
         ])
@@ -755,8 +755,8 @@ def _build_markdown_report(
     lines.append('|---|---:|---:|---:|---:|---:|---:|---:|')
 
     for task in sorted(task_stats.keys()):
-        baseline = task_stats[task]['MFEA']
-        challenger = task_stats[task]['RL-MFEA']
+        baseline = task_stats[task]['CDE']
+        challenger = task_stats[task]['RL-CDE']
         fes = challenger.mean_function_evaluations if isfinite(challenger.mean_function_evaluations) else baseline.mean_function_evaluations
         lines.append(
             '| '
@@ -804,7 +804,7 @@ def write_markdown_report(
     training_wall_clock_time_sec: float = 0.0,
     evaluation_wall_clock_time_sec: float = 0.0,
     task_splits: dict | None = None,
-    ablation_mode: str = 'rl_mfea_full',
+    ablation_mode: str = 'rl_cde_full',
     validation_selection: dict | None = None,
     resolved_config_path: str | None = None,
     config_snapshot_path: str | None = None,
@@ -848,7 +848,7 @@ def write_dual_markdown_reports(
     training_wall_clock_time_sec: float = 0.0,
     evaluation_wall_clock_time_sec: float = 0.0,
     task_splits: dict | None = None,
-    ablation_mode: str = 'rl_mfea_full',
+    ablation_mode: str = 'rl_cde_full',
     validation_selection: dict | None = None,
     resolved_config_path: str | None = None,
     config_snapshot_path: str | None = None,

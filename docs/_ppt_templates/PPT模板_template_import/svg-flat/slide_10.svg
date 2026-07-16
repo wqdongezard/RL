@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="marrow1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="5" markerHeight="5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F74AD"/></marker><marker id="marrow2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="5" markerHeight="5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3498DB"/></marker><marker id="marrow3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="5" markerHeight="5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1AA3AA"/></marker><marker id="marrow4" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="5" markerHeight="5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#69A35B"/></marker></defs><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="layout-shape-4" data-name="图片 6">
+<image href="../assets/image5.png" x="0" y="39.33" width="1280" height="79.67" preserveAspectRatio="none"/>
+</g>
+<g id="layout-shape-5" data-name="矩形 4">
+<rect x="1068" y="52.67" width="200" height="53" fill="#B39B77" stroke="none" stroke-width="1"/>
+</g>
+<g id="layout-shape-6" data-name="图片 8">
+<image href="../assets/image6.png" x="1073.5" y="56.83" width="189" height="43" preserveAspectRatio="none"/>
+</g>
+<g id="shape-18433" data-name="标题 2" data-ph-type="title">
+<rect x="63.83" y="40.33" width="721.67" height="74.17" fill="none"/>
+</g>
+<g id="shape-51" data-name="任意多边形 2">
+<path d="M 500.67 542.17 L 802 542.17 L 770.73 479.17 L 532.29 479.17 L 500.67 542.17 Z" fill="#69A35B" stroke-width="1.333" stroke="none" stroke-dasharray="3 3"/>
+<text x="651.33" y="505.97" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="24" fill="#FFFFFF" font-weight="bold"><tspan fill="#FFFFFF" font-size="24" font-weight="bold">D</tspan></text>
+</g>
+<g id="shape-18435" data-name="任意多边形 3">
+<path d="M 538.6 466.82 L 535.67 472.17 L 766.83 472.17 L 764.07 466.82 L 735.56 409.5 L 567.11 409.5 L 538.6 466.82 Z" fill="#1AA3AA" stroke="none"/>
+<text x="651.25" y="436.3" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="24" fill="#FFFFFF" font-weight="bold"><tspan fill="#FFFFFF" font-size="24" font-weight="bold">C</tspan></text>
+</g>
+<g id="shape-54" data-name="任意多边形 6">
+<path d="M 651.42 241.5 L 605.67 332.67 L 697 332.67 L 651.42 241.5 Z" fill="#1F74AD" stroke-width="1.333" stroke="none" stroke-dasharray="3 3"/>
+<text x="651.33" y="275.1" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="32" fill="#FFFFFF" font-weight="bold"><tspan x="651.33" dy="48"></tspan><tspan x="651.33" dy="48" fill="#FFFFFF" font-size="32" font-weight="bold">A</tspan></text>
+</g>
+<g id="shape-18437" data-name="任意多边形 7">
+<path d="M 602.27 339.67 L 570.83 402.5 L 732.17 402.5 L 700.56 339.67 L 602.27 339.67 Z" fill="#3498DB" stroke="none"/>
+<text x="651.5" y="366.47" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="24" fill="#FFFFFF" font-weight="bold"><tspan fill="#FFFFFF" font-size="24" font-weight="bold">B</tspan></text>
+</g>
+<g id="shape-62" data-name="直接箭头连接符 61">
+<line x1="656.83" y1="276.5" x2="940.33" y2="276.5" marker-end="url(#marrow1)" fill="#1F74AD" stroke="#1F74AD" stroke-width="1"/>
+</g>
+<g id="shape-63" data-name="直接箭头连接符 62" transform="translate(469.83 353.83) scale(-1 1) translate(-469.83 -353.83)">
+<line x1="342.17" y1="353.83" x2="597.5" y2="353.83" stroke="#3498DB" marker-end="url(#marrow2)" fill="#1F74AD" stroke-width="1"/>
+</g>
+<g id="shape-64" data-name="直接箭头连接符 63">
+<line x1="717.33" y1="433.33" x2="940.33" y2="434.83" stroke="#1AA3AA" marker-end="url(#marrow3)" fill="#1F74AD" stroke-width="1"/>
+</g>
+<g id="shape-65" data-name="直接箭头连接符 64" transform="translate(469.83 512) scale(-1 1) translate(-469.83 -512)">
+<line x1="342.17" y1="512" x2="597.5" y2="512" stroke="#69A35B" marker-end="url(#marrow4)" fill="#1F74AD" stroke-width="1"/>
+</g>
+<g id="shape-30" data-name="文本框 29">
+<rect x="119.76" y="225.82" width="162.91" height="48.2" fill="none"/>
+<text x="201.21" y="255.25" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="26.67" fill="#3498DB" font-weight="bold" letter-spacing="4"><tspan fill="#3498DB" font-size="26.67" font-weight="bold" letter-spacing="4">添加标题</tspan></text>
+</g>
+<g id="shape-31" data-name="直接连接符 30">
+<line x1="80.5" y1="220.33" x2="314" y2="220.33" stroke-width="6" stroke="#3498DB" fill="#1F74AD"/>
+</g>
+<g id="shape-32" data-name="直接连接符 31">
+<line x1="80.5" y1="275.17" x2="314" y2="275.17" stroke-width="1.333" stroke="#3498DB" stroke-dasharray="3 3" fill="#1F74AD"/>
+</g>
+<g id="shape-33" data-name="文本框 32">
+<rect x="118.92" y="406.35" width="162.91" height="48.2" fill="none"/>
+<text x="200.37" y="435.79" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="26.67" fill="#69A35B" font-weight="bold" letter-spacing="4"><tspan fill="#69A35B" font-size="26.67" font-weight="bold" letter-spacing="4">添加标题</tspan></text>
+</g>
+<g id="shape-34" data-name="直接连接符 33">
+<line x1="79.67" y1="400.83" x2="313.33" y2="400.83" stroke-width="6" stroke="#69A35B" fill="#1F74AD"/>
+</g>
+<g id="shape-35" data-name="直接连接符 34">
+<line x1="79.67" y1="455.67" x2="313.33" y2="455.67" stroke-width="1.333" stroke="#69A35B" stroke-dasharray="3 3" fill="#1F74AD"/>
+</g>
+<g id="shape-36" data-name="文本框 35">
+<rect x="119.75" y="279.48" width="162.99" height="92.01" fill="none"/>
+<text x="201.25" y="295.35" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="18.67" fill="#000000" letter-spacing="2"><tspan fill="#000000" font-size="18.67" letter-spacing="2">单击此处添加文本具体内容</tspan></text>
+</g>
+<g id="shape-37" data-name="文本框 36">
+<rect x="119.75" y="459.09" width="162.99" height="98.21" fill="none"/>
+<text x="201.25" y="474.96" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="18.67" fill="#000000" letter-spacing="2"><tspan fill="#000000" font-size="18.67" letter-spacing="2">单击此处添加文本具体内容</tspan></text>
+</g>
+<g id="shape-18450" data-name="任意多边形 28">
+<path d="M 101 411.67 C 90.63 411.67 82.17 420.09 82.17 430.42 C 82.17 440.75 90.63 449.17 101 449.17 C 111.37 449.17 119.83 440.75 119.83 430.42 C 119.83 420.09 111.37 411.67 101 411.67 Z M 101.96 420.56 C 102.76 419.61 104.03 418.98 105.15 418.98 C 105.15 420.25 104.67 421.52 104.03 422.31 C 103.23 423.27 101.96 424.06 100.84 423.9 C 100.52 422.63 101.16 421.36 101.96 420.56 Z M 108.02 437.73 C 107.22 439 106.27 440.27 104.83 440.43 C 103.39 440.43 102.92 439.47 101.16 439.47 C 99.56 439.47 99.08 440.27 97.65 440.43 C 96.21 440.43 95.25 439 94.3 437.73 C 92.38 435.02 90.94 430.1 92.86 426.92 C 93.82 425.17 95.57 424.22 97.33 424.22 C 98.77 424.22 100.04 425.17 101 425.17 C 101.8 425.17 103.39 423.9 104.99 424.22 C 105.79 424.22 107.7 424.38 108.98 426.29 C 108.82 426.29 106.59 427.56 106.75 430.42 C 106.75 433.59 109.46 434.71 109.62 434.71 C 109.46 434.71 109.14 436.3 108.02 437.73 Z" fill="#69A35B" stroke="none"/>
+</g>
+<g id="shape-18451" data-name="任意多边形 31">
+<path d="M 99.86 234.31 C 99.3 234.17 98.73 234.17 98.17 234.17 C 93.22 234.17 88.7 236.43 85.74 239.82 C 91.1 249 91.1 249 91.1 249 L 99.86 234.31 Z M 84.32 241.51 C 82.49 244.19 81.5 247.44 81.5 250.83 C 81.5 252.53 81.78 254.22 82.21 255.78 C 92.94 255.78 92.94 255.78 92.94 255.78 L 84.32 241.51 Z M 113.28 243.77 C 111.16 239.25 106.92 235.72 101.98 234.59 C 96.47 243.77 96.47 243.77 96.47 243.77 L 113.28 243.77 Z M 99.86 257.75 C 83.05 257.75 83.05 257.75 83.05 257.75 C 85.17 262.56 89.69 266.23 95.06 267.22 C 94.64 266.94 94.64 266.94 94.64 266.94 L 99.86 257.75 Z M 113.99 245.75 C 103.39 245.75 103.39 245.75 103.39 245.75 C 111.87 260.44 111.87 260.44 111.87 260.44 C 113.7 257.75 114.83 254.36 114.83 250.83 C 114.83 249.14 114.55 247.44 113.99 245.75 Z M 96.75 267.5 C 97.18 267.5 97.74 267.5 98.17 267.5 C 102.97 267.5 107.35 265.38 110.45 262.13 C 105.09 252.81 105.09 252.81 105.09 252.81 L 96.75 267.5 Z" fill="#3498DB" stroke="none"/>
+</g>
+<g id="shape-40" data-name="文本框 39">
+<rect x="1006.48" y="225.82" width="162.91" height="48.2" fill="none"/>
+<text x="1087.93" y="255.25" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="26.67" fill="#1F74AD" font-weight="bold" letter-spacing="4"><tspan fill="#1F74AD" font-size="26.67" font-weight="bold" letter-spacing="4">添加标题</tspan></text>
+</g>
+<g id="shape-41" data-name="直接连接符 40">
+<line x1="968.83" y1="220.33" x2="1200.17" y2="220.33" stroke-width="6" stroke="#1F74AD" fill="#1F74AD"/>
+</g>
+<g id="shape-42" data-name="直接连接符 41">
+<line x1="968.83" y1="275.17" x2="1200.17" y2="275.17" stroke-width="1.333" stroke="#1F74AD" stroke-dasharray="3 3" fill="#1F74AD"/>
+</g>
+<g id="shape-43" data-name="文本框 42">
+<rect x="1006.34" y="279.08" width="162.99" height="93.01" fill="none"/>
+<text x="1087.84" y="294.94" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="18.67" fill="#000000" letter-spacing="2"><tspan fill="#000000" font-size="18.67" letter-spacing="2">单击此处添加文本具体内容</tspan></text>
+</g>
+<g id="shape-44" data-name="文本框 43">
+<rect x="1006.34" y="458.34" width="162.99" height="98.96" fill="none"/>
+<text x="1087.84" y="474.2" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="18.67" fill="#000000" letter-spacing="2"><tspan fill="#000000" font-size="18.67" letter-spacing="2">单击此处添加文本具体内容</tspan></text>
+</g>
+<g id="shape-18457" data-name="任意多边形 25">
+<path d="M 1003.38 246.25 C 999.16 245.48 999.16 245.48 999.16 245.48 C 998.85 244.56 998.54 243.79 998.07 243.03 C 1000.57 239.34 1000.57 239.34 1000.57 239.34 C 1000.88 239.04 1000.73 238.57 1000.57 238.27 C 997.44 235.35 997.44 235.35 997.44 235.35 C 997.13 235.04 996.66 234.89 996.35 235.2 C 992.75 237.65 992.75 237.65 992.75 237.65 C 991.81 237.19 991.03 236.89 990.09 236.58 C 989.31 232.43 989.31 232.43 989.31 232.43 C 989.31 231.97 988.84 231.67 988.37 231.67 C 984.14 231.67 984.14 231.67 984.14 231.67 C 983.67 231.67 983.36 231.97 983.2 232.43 C 982.42 236.58 982.42 236.58 982.42 236.58 C 981.48 236.89 980.7 237.19 979.92 237.65 C 976.32 235.2 976.32 235.2 976.32 235.2 C 976.01 235.04 975.54 235.04 975.23 235.35 C 972.1 238.27 972.1 238.27 972.1 238.27 C 971.94 238.57 971.79 239.19 972.1 239.5 C 974.6 243.03 974.6 243.03 974.6 243.03 C 974.13 243.79 973.82 244.56 973.51 245.48 C 969.28 246.25 969.28 246.25 969.28 246.25 C 968.81 246.25 968.5 246.71 968.5 247.02 C 968.5 251.32 968.5 251.32 968.5 251.32 C 968.5 251.78 968.81 252.08 969.28 252.24 C 973.51 253 973.51 253 973.51 253 C 973.82 253.77 974.13 254.69 974.6 255.46 C 972.1 258.99 972.1 258.99 972.1 258.99 C 971.94 259.3 971.94 259.76 972.25 260.07 C 975.23 262.98 975.23 262.98 975.23 262.98 C 975.54 263.29 976.01 263.44 976.48 263.14 C 979.92 260.68 979.92 260.68 979.92 260.68 C 980.7 261.14 981.64 261.45 982.42 261.75 C 983.2 265.9 983.2 265.9 983.2 265.9 C 983.36 266.36 983.67 266.67 984.14 266.67 C 988.37 266.67 988.37 266.67 988.37 266.67 C 988.84 266.67 989.31 266.36 989.31 265.9 C 990.09 261.75 990.09 261.75 990.09 261.75 C 991.03 261.45 991.81 261.14 992.59 260.83 C 996.19 263.14 996.19 263.14 996.19 263.14 C 996.66 263.44 997.13 263.44 997.44 263.14 C 1000.41 260.07 1000.41 260.07 1000.41 260.07 C 1000.73 259.76 1000.73 259.3 1000.57 258.99 C 998.07 255.46 998.07 255.46 998.07 255.46 C 998.54 254.69 998.85 253.77 999.16 253 C 1003.38 252.24 1003.38 252.24 1003.38 252.24 C 1003.85 252.08 1004.17 251.78 1004.17 251.32 C 1004.17 247.02 1004.17 247.02 1004.17 247.02 C 1004.17 246.71 1003.85 246.25 1003.38 246.25 Z M 986.33 254.54 C 983.36 254.54 980.86 252.08 980.86 249.17 C 980.86 246.25 983.36 243.79 986.33 243.79 C 989.31 243.79 991.81 246.25 991.81 249.17 C 991.81 252.08 989.31 254.54 986.33 254.54 Z" fill="#1F74AD" stroke="none"/>
+</g>
+<g id="shape-46" data-name="文本框 45">
+<rect x="1006.87" y="406.35" width="162.91" height="48.2" fill="none"/>
+<text x="1088.32" y="435.79" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="26.67" fill="#1AA3AA" font-weight="bold" letter-spacing="4"><tspan fill="#1AA3AA" font-size="26.67" font-weight="bold" letter-spacing="4">添加标题</tspan></text>
+</g>
+<g id="shape-47" data-name="直接连接符 46">
+<line x1="967.83" y1="400.83" x2="1200.17" y2="400.83" stroke-width="6" stroke="#1AA3AA" fill="#1F74AD"/>
+</g>
+<g id="shape-48" data-name="直接连接符 47">
+<line x1="967.83" y1="455.67" x2="1200.17" y2="455.67" stroke-width="1.333" stroke="#1AA3AA" stroke-dasharray="3 3" fill="#1F74AD"/>
+</g>
+<g id="shape-18461" data-name="任意多边形 30">
+<path d="M 985.67 414.5 C 976.12 414.5 968.33 422.32 968.33 431.92 C 968.33 441.51 976.12 449.33 985.67 449.33 C 995.21 449.33 1003 441.51 1003 431.92 C 1003 422.32 995.21 414.5 985.67 414.5 Z M 983.9 439.74 C 976.27 438.56 976.27 438.56 976.27 438.56 C 976.27 432.36 976.27 432.36 976.27 432.36 C 983.9 432.36 983.9 432.36 983.9 432.36 L 983.9 439.74 Z M 983.9 431.33 C 976.27 431.33 976.27 431.33 976.27 431.33 C 976.27 425.13 976.27 425.13 976.27 425.13 C 983.9 423.95 983.9 423.95 983.9 423.95 L 983.9 431.33 Z M 995.07 441.36 C 984.93 439.89 984.93 439.89 984.93 439.89 C 984.93 432.36 984.93 432.36 984.93 432.36 C 995.07 432.36 995.07 432.36 995.07 432.36 L 995.07 441.36 Z M 995.07 431.33 C 984.93 431.33 984.93 431.33 984.93 431.33 C 984.93 423.8 984.93 423.8 984.93 423.8 C 995.07 422.32 995.07 422.32 995.07 422.32 L 995.07 431.33 Z" fill="#1AA3AA" stroke="none"/>
+</g>
+<g id="shape-4" data-name="日期占位符 3" data-ph-type="dt">
+<rect x="92.33" y="666.67" width="283.5" height="33.17" fill="none"/>
+<text x="101.93" y="691.87" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">2026/5/24</tspan></text>
+</g>
+<g id="shape-9" data-name="页脚占位符 8" data-ph-type="ftr">
+<rect x="432.17" y="666.67" width="415.67" height="33.17" fill="none"/>
+</g>
+<g id="shape-18" data-name="灯片编号占位符 17" data-ph-type="sldNum">
+<rect x="904" y="666.67" width="283.5" height="33.17" fill="none"/>
+<text x="913.6" y="691.87" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">10</tspan></text>
+</g></svg>

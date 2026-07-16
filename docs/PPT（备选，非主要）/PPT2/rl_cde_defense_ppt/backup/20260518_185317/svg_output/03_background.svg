@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- 页眉 -->
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">研究背景与挑战</text>
+
+  <!-- 核心观点条 -->
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">进化多任务优化中，固定参数调度策略难以在探索、约束修复与精修阶段间自适应切换</text>
+
+  <!-- ==================== 三列卡片 ==================== -->
+  <!-- 卡片1: 多任务并存 -->
+  <g id="card1">
+    <rect x="40" y="145" width="380" height="460" fill="#F5F7FA" rx="8"/>
+    <rect x="40" y="145" width="380" height="6" fill="#003366" rx="3"/>
+    <use data-icon="tabler-outline/users" x="190" y="175" width="48" height="48" fill="#003366"/>
+    <text x="230" y="250" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold">多任务并存</text>
+    <text x="230" y="290" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16">
+      <tspan x="70" dy="0">工程优化问题常涉及多个</tspan>
+      <tspan x="70" dy="24">相关优化任务同时求解</tspan>
+    </text>
+    <rect x="60" y="320" width="340" height="1" fill="#D0D7E0"/>
+    <text x="230" y="355" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">核心挑战</text>
+    <text x="230" y="385" text-anchor="middle" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="70" dy="0">传统单任务优化独立建模</tspan>
+      <tspan x="70" dy="22">跨任务知识共享可减少</tspan>
+      <tspan x="70" dy="22">重复搜索成本</tspan>
+    </text>
+    <rect x="60" y="440" width="340" height="1" fill="#D0D7E0"/>
+    <text x="230" y="470" text-anchor="middle" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="70" dy="0">进化多任务优化(EMTO)在</tspan>
+      <tspan x="70" dy="22">统一框架内处理多任务，</tspan>
+      <tspan x="70" dy="22">靠知识共享提升效率</tspan>
+    </text>
+  </g>
+
+  <!-- 卡片2: 约束耦合 -->
+  <g id="card2">
+    <rect x="450" y="145" width="380" height="460" fill="#F5F7FA" rx="8"/>
+    <rect x="450" y="145" width="380" height="6" fill="#CC0000" rx="3"/>
+    <use data-icon="tabler-outline/alert-circle" x="600" y="175" width="48" height="48" fill="#CC0000"/>
+    <text x="640" y="250" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold">约束耦合</text>
+    <text x="640" y="290" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16">
+      <tspan x="480" dy="0">不同任务可行域差异大，</tspan>
+      <tspan x="480" dy="24">约束结构异质性强</tspan>
+    </text>
+    <rect x="470" y="320" width="340" height="1" fill="#D0D7E0"/>
+    <text x="640" y="355" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">核心挑战</text>
+    <text x="640" y="385" text-anchor="middle" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="480" dy="0">直接共享候选解易引发</tspan>
+      <tspan x="480" dy="22">负迁移，不同任务可行域</tspan>
+      <tspan x="480" dy="22">可能不相交</tspan>
+    </text>
+    <rect x="470" y="440" width="340" height="1" fill="#D0D7E0"/>
+    <text x="640" y="470" text-anchor="middle" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="480" dy="0">约束处理机制决定可行域</tspan>
+      <tspan x="480" dy="22">的发现速度和最终解质量</tspan>
+    </text>
+  </g>
+
+  <!-- 卡片3: 参数敏感 -->
+  <g id="card3">
+    <rect x="860" y="145" width="380" height="460" fill="#F5F7FA" rx="8"/>
+    <rect x="860" y="145" width="380" height="6" fill="#0066CC" rx="3"/>
+    <use data-icon="tabler-outline/settings" x="1010" y="175" width="48" height="48" fill="#0066CC"/>
+    <text x="1050" y="250" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold">参数敏感</text>
+    <text x="1050" y="290" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16">
+      <tspan x="890" dy="0">DE/CDE 参数随搜索阶段</tspan>
+      <tspan x="890" dy="24">变化明显</tspan>
+    </text>
+    <rect x="880" y="320" width="340" height="1" fill="#D0D7E0"/>
+    <text x="1050" y="355" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="bold">核心挑战</text>
+    <text x="1050" y="385" text-anchor="middle" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="890" dy="0">固定参数难以在全局探索、</tspan>
+      <tspan x="890" dy="22">约束修复和局部开发之间</tspan>
+      <tspan x="890" dy="22">持续保持平衡</tspan>
+    </text>
+    <rect x="880" y="440" width="340" height="1" fill="#D0D7E0"/>
+    <text x="1050" y="470" text-anchor="middle" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="890" dy="0">Eiben 等将参数控制分为</tspan>
+      <tspan x="890" dy="22">确定性、适应性和自适应</tspan>
+      <tspan x="890" dy="22">三类</tspan>
+    </text>
+  </g>
+
+  <!-- 页脚 -->
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第一章 绪论</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">3 / 25</text>
+</svg>

@@ -2,8 +2,8 @@ import unittest
 
 import numpy as np
 
-from src.algorithms.base import ConstraintComparator, MFEAAction
-from src.algorithms.mfea import (
+from src.algorithms.base import ConstraintComparator, CDEAction
+from src.algorithms.cde import (
     _repair_candidate,
     estimate_initial_constraint_tolerance,
     scheduled_constraint_tolerance,
@@ -92,7 +92,7 @@ class ConstraintHandlingTest(unittest.TestCase):
         problem = EqualityRepairProblem()
         trial = np.array([0.95, 0.90], dtype=float)
         elite = np.array([0.55, 0.45], dtype=float)
-        action = MFEAAction(
+        action = CDEAction(
             label='repair',
             F=0.5,
             CR=0.9,

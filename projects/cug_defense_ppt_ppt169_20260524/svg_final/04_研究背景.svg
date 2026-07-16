@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+<rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="header">
+<rect x="0" y="0" width="1280" height="80" fill="url(#headerGrad)" />
+<defs><linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#006DB8" /><stop offset="100%" stop-color="#6096E6" /></linearGradient></defs>
+<text x="64" y="50" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF">研究背景</text>
+<text x="1200" y="50" text-anchor="end" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="12" fill="#FFFFFF" fill-opacity="0.7">学士学位论文答辩</text>
+</g>
+<g id="card-1" transform="translate(64, 120)">
+<path fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1" d="M12,0 H348 A12,12 0 0 1 360,12 V468 A12,12 0 0 1 348,480 H12 A12,12 0 0 1 0,468 V12 A12,12 0 0 1 12,0 Z" />
+<path fill="#6096E6" d="M3,0 H357 A3,3 0 0 1 360,3 V3 A3,3 0 0 1 357,6 H3 A3,3 0 0 1 0,3 V3 A3,3 0 0 1 3,0 Z" />
+
+  <g transform="translate(150.0, 40.0) scale(2.5)" fill="none" stroke="#6096E6" stroke-width="2">
+    <path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+    <path d="M7 12a5 5 0 1 0 10 0a5 5 0 1 0 -10 0" />
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+  </g>
+<text x="180" y="130" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="22" font-weight="bold" fill="#262626">工程优化复杂化</text>
+<text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="170">智能制造、能源调度、</text><text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="198">结构设计、路径规划等</text><text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="226">工程问题日益复杂，</text><text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="254">约束条件众多且相互</text><text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="282">耦合，传统方法难以</text><text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="310">高效求解。</text></g>
+<g id="card-2" transform="translate(460, 120)">
+<path fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1" d="M12,0 H348 A12,12 0 0 1 360,12 V468 A12,12 0 0 1 348,480 H12 A12,12 0 0 1 0,468 V12 A12,12 0 0 1 12,0 Z" />
+<path fill="#58B6E5" d="M3,0 H357 A3,3 0 0 1 360,3 V3 A3,3 0 0 1 357,6 H3 A3,3 0 0 1 0,3 V3 A3,3 0 0 1 3,0 Z" />
+
+  <g transform="translate(150.0, 40.0) scale(2.5)" fill="none" stroke="#58B6E5" stroke-width="2">
+    <path d="M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+    <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+    <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" />
+  </g>
+<text x="180" y="130" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="22" font-weight="bold" fill="#262626">进化多任务优化</text>
+<text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="170">跨任务知识共享提升</text><text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="198">搜索效率，通过遗传</text><text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="226">操作将一个任务的有</text><text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="254">效信息迁移到其他任</text><text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="282">务，加速收敛过程。</text></g>
+<g id="card-3" transform="translate(856, 120)">
+<path fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1" d="M12,0 H348 A12,12 0 0 1 360,12 V468 A12,12 0 0 1 348,480 H12 A12,12 0 0 1 0,468 V12 A12,12 0 0 1 12,0 Z" />
+<path fill="#F18870" d="M3,0 H357 A3,3 0 0 1 360,3 V3 A3,3 0 0 1 357,6 H3 A3,3 0 0 1 0,3 V3 A3,3 0 0 1 3,0 Z" />
+
+  <g transform="translate(150.0, 40.0) scale(2.5)" fill="none" stroke="#F18870" stroke-width="2">
+    <path d="M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065" />
+    <path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+  </g>
+<text x="180" y="130" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="22" font-weight="bold" fill="#262626">固定参数局限</text>
+<text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="170">固定参数策略难以在</text><text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="198">探索、约束修复、精</text><text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="226">修之间灵活切换，无</text><text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="254">法适应搜索过程的阶</text><text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="30" y="282">段性变化。</text></g>
+<g id="footer">
+<line x1="64" y1="660" x2="1216" y2="660" stroke="#E8E8E8" stroke-width="1" />
+<text x="64" y="690" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="12" fill="#8C8C8C">2026年5月</text>
+<text x="1216" y="690" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#8C8C8C">4</text>
+</g>
+</svg>

@@ -1,0 +1,560 @@
+[
+  {
+    "index": 1,
+    "filename": "image1.png",
+    "original_filename": "image1.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image1.png",
+    "content_type": "image/png",
+    "display_left_emu": 9464675,
+    "display_top_emu": 185738,
+    "display_width_emu": 2374900,
+    "display_height_emu": 547687,
+    "display_width_in": 2.5972,
+    "display_height_in": 0.599,
+    "display_ratio": 4.336236,
+    "pixel_width": 3508,
+    "pixel_height": 808,
+    "pixel_ratio": 4.341584,
+    "occurrences": [
+      {
+        "slide_index": 1,
+        "shape_name": "图片 1",
+        "display_left_emu": 9464675,
+        "display_top_emu": 185738,
+        "display_width_emu": 2374900,
+        "display_height_emu": 547687,
+        "display_width_in": 2.5972,
+        "display_height_in": 0.599,
+        "display_ratio": 4.336236
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      4.336236
+    ]
+  },
+  {
+    "index": 2,
+    "filename": "image7.png",
+    "original_filename": "image7.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image7.png",
+    "content_type": "image/png",
+    "display_left_emu": 0,
+    "display_top_emu": 911225,
+    "display_width_emu": 12193588,
+    "display_height_emu": 4694238,
+    "display_width_in": 13.3351,
+    "display_height_in": 5.1337,
+    "display_ratio": 2.597565,
+    "pixel_width": 3510,
+    "pixel_height": 1516,
+    "pixel_ratio": 2.315303,
+    "occurrences": [
+      {
+        "slide_index": 1,
+        "shape_name": "图片 4",
+        "display_left_emu": 0,
+        "display_top_emu": 911225,
+        "display_width_emu": 12193588,
+        "display_height_emu": 4694238,
+        "display_width_in": 13.3351,
+        "display_height_in": 5.1337,
+        "display_ratio": 2.597565
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      2.597565
+    ]
+  },
+  {
+    "index": 3,
+    "filename": "image8.png",
+    "original_filename": "image8.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image8.png",
+    "content_type": "image/png",
+    "display_left_emu": 595313,
+    "display_top_emu": 3587750,
+    "display_width_emu": 1063625,
+    "display_height_emu": 477838,
+    "display_width_in": 1.1632,
+    "display_height_in": 0.5226,
+    "display_ratio": 2.225911,
+    "pixel_width": 2400,
+    "pixel_height": 257,
+    "pixel_ratio": 9.338521,
+    "occurrences": [
+      {
+        "slide_index": 1,
+        "shape_name": "图片 28",
+        "display_left_emu": 595313,
+        "display_top_emu": 3587750,
+        "display_width_emu": 1063625,
+        "display_height_emu": 477838,
+        "display_width_in": 1.1632,
+        "display_height_in": 0.5226,
+        "display_ratio": 2.225911
+      },
+      {
+        "slide_index": 1,
+        "shape_name": "图片 29",
+        "display_left_emu": 8240713,
+        "display_top_emu": 6008688,
+        "display_width_emu": 3600450,
+        "display_height_emu": 385762,
+        "display_width_in": 3.9375,
+        "display_height_in": 0.4219,
+        "display_ratio": 9.333345
+      }
+    ],
+    "usage_count": 2,
+    "display_ratio_variants": [
+      2.225911,
+      9.333345
+    ]
+  },
+  {
+    "index": 4,
+    "filename": "image9.jpeg",
+    "original_filename": "image9.jpeg",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".jpg",
+    "source_target": "ppt/media/image9.jpeg",
+    "content_type": "image/jpeg",
+    "display_left_emu": 1068388,
+    "display_top_emu": 1327150,
+    "display_width_emu": 4154487,
+    "display_height_emu": 2330450,
+    "display_width_in": 4.5434,
+    "display_height_in": 2.5486,
+    "display_ratio": 1.782697,
+    "pixel_width": 1190,
+    "pixel_height": 667,
+    "pixel_ratio": 1.784108,
+    "occurrences": [
+      {
+        "slide_index": 15,
+        "shape_name": "图片 1",
+        "display_left_emu": 1068388,
+        "display_top_emu": 1327150,
+        "display_width_emu": 4154487,
+        "display_height_emu": 2330450,
+        "display_width_in": 4.5434,
+        "display_height_in": 2.5486,
+        "display_ratio": 1.782697
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      1.782697
+    ]
+  },
+  {
+    "index": 5,
+    "filename": "image10.jpeg",
+    "original_filename": "image10.jpeg",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".jpg",
+    "source_target": "ppt/media/image10.jpeg",
+    "content_type": "image/jpeg",
+    "display_left_emu": 1068388,
+    "display_top_emu": 3870325,
+    "display_width_emu": 4154487,
+    "display_height_emu": 2330450,
+    "display_width_in": 4.5434,
+    "display_height_in": 2.5486,
+    "display_ratio": 1.782697,
+    "pixel_width": 1190,
+    "pixel_height": 667,
+    "pixel_ratio": 1.784108,
+    "occurrences": [
+      {
+        "slide_index": 15,
+        "shape_name": "图片 2",
+        "display_left_emu": 1068388,
+        "display_top_emu": 3870325,
+        "display_width_emu": 4154487,
+        "display_height_emu": 2330450,
+        "display_width_in": 4.5434,
+        "display_height_in": 2.5486,
+        "display_ratio": 1.782697
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      1.782697
+    ]
+  },
+  {
+    "index": 6,
+    "filename": "image11.jpeg",
+    "original_filename": "image11.jpeg",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".jpg",
+    "source_target": "ppt/media/image11.jpeg",
+    "content_type": "image/jpeg",
+    "display_left_emu": 608013,
+    "display_top_emu": 1579563,
+    "display_width_emu": 5410200,
+    "display_height_emu": 3452812,
+    "display_width_in": 5.9167,
+    "display_height_in": 3.776,
+    "display_ratio": 1.566897,
+    "pixel_width": 1144,
+    "pixel_height": 727,
+    "pixel_ratio": 1.57359,
+    "occurrences": [
+      {
+        "slide_index": 16,
+        "shape_name": "图片 5",
+        "display_left_emu": 608013,
+        "display_top_emu": 1579563,
+        "display_width_emu": 5410200,
+        "display_height_emu": 3452812,
+        "display_width_in": 5.9167,
+        "display_height_in": 3.776,
+        "display_ratio": 1.566897
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      1.566897
+    ]
+  },
+  {
+    "index": 7,
+    "filename": "image12.jpeg",
+    "original_filename": "image12.jpeg",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".jpg",
+    "source_target": "ppt/media/image12.jpeg",
+    "content_type": "image/jpeg",
+    "display_left_emu": 6169025,
+    "display_top_emu": 1579563,
+    "display_width_emu": 5392738,
+    "display_height_emu": 3452812,
+    "display_width_in": 5.8976,
+    "display_height_in": 3.776,
+    "display_ratio": 1.561839,
+    "pixel_width": 1147,
+    "pixel_height": 729,
+    "pixel_ratio": 1.573388,
+    "occurrences": [
+      {
+        "slide_index": 16,
+        "shape_name": "图片 6",
+        "display_left_emu": 6169025,
+        "display_top_emu": 1579563,
+        "display_width_emu": 5392738,
+        "display_height_emu": 3452812,
+        "display_width_in": 5.8976,
+        "display_height_in": 3.776,
+        "display_ratio": 1.561839
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      1.561839
+    ]
+  },
+  {
+    "index": 8,
+    "filename": "image13.jpeg",
+    "original_filename": "image13.jpeg",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".jpg",
+    "source_target": "ppt/media/image13.jpeg",
+    "content_type": "image/jpeg",
+    "display_left_emu": 612775,
+    "display_top_emu": 1849438,
+    "display_width_emu": 5432425,
+    "display_height_emu": 2233612,
+    "display_width_in": 5.941,
+    "display_height_in": 2.4427,
+    "display_ratio": 2.432126,
+    "pixel_width": 1188,
+    "pixel_height": 488,
+    "pixel_ratio": 2.434426,
+    "occurrences": [
+      {
+        "slide_index": 17,
+        "shape_name": "图片 6",
+        "display_left_emu": 612775,
+        "display_top_emu": 1849438,
+        "display_width_emu": 5432425,
+        "display_height_emu": 2233612,
+        "display_width_in": 5.941,
+        "display_height_in": 2.4427,
+        "display_ratio": 2.432126
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      2.432126
+    ]
+  },
+  {
+    "index": 9,
+    "filename": "image14.jpeg",
+    "original_filename": "image14.jpeg",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".jpg",
+    "source_target": "ppt/media/image14.jpeg",
+    "content_type": "image/jpeg",
+    "display_left_emu": 6159500,
+    "display_top_emu": 1849438,
+    "display_width_emu": 2659063,
+    "display_height_emu": 2233612,
+    "display_width_in": 2.908,
+    "display_height_in": 2.4427,
+    "display_ratio": 1.190477,
+    "pixel_width": 582,
+    "pixel_height": 488,
+    "pixel_ratio": 1.192623,
+    "occurrences": [
+      {
+        "slide_index": 17,
+        "shape_name": "图片 8",
+        "display_left_emu": 6159500,
+        "display_top_emu": 1849438,
+        "display_width_emu": 2659063,
+        "display_height_emu": 2233612,
+        "display_width_in": 2.908,
+        "display_height_in": 2.4427,
+        "display_ratio": 1.190477
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      1.190477
+    ]
+  },
+  {
+    "index": 10,
+    "filename": "image15.jpeg",
+    "original_filename": "image15.jpeg",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".jpg",
+    "source_target": "ppt/media/image15.jpeg",
+    "content_type": "image/jpeg",
+    "display_left_emu": 8932863,
+    "display_top_emu": 1849438,
+    "display_width_emu": 2659062,
+    "display_height_emu": 2233612,
+    "display_width_in": 2.908,
+    "display_height_in": 2.4427,
+    "display_ratio": 1.190476,
+    "pixel_width": 582,
+    "pixel_height": 488,
+    "pixel_ratio": 1.192623,
+    "occurrences": [
+      {
+        "slide_index": 17,
+        "shape_name": "图片 12",
+        "display_left_emu": 8932863,
+        "display_top_emu": 1849438,
+        "display_width_emu": 2659062,
+        "display_height_emu": 2233612,
+        "display_width_in": 2.908,
+        "display_height_in": 2.4427,
+        "display_ratio": 1.190476
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      1.190476
+    ]
+  },
+  {
+    "index": 11,
+    "filename": "image16.jpeg",
+    "original_filename": "image16.jpeg",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".jpg",
+    "source_target": "ppt/media/image16.jpeg",
+    "content_type": "image/jpeg",
+    "display_left_emu": 528638,
+    "display_top_emu": 1401763,
+    "display_width_emu": 2247900,
+    "display_height_emu": 3175000,
+    "display_width_in": 2.4583,
+    "display_height_in": 3.4722,
+    "display_ratio": 0.708,
+    "pixel_width": 177,
+    "pixel_height": 250,
+    "pixel_ratio": 0.708,
+    "occurrences": [
+      {
+        "slide_index": 18,
+        "shape_name": "图片 2",
+        "display_left_emu": 528638,
+        "display_top_emu": 1401763,
+        "display_width_emu": 2247900,
+        "display_height_emu": 3175000,
+        "display_width_in": 2.4583,
+        "display_height_in": 3.4722,
+        "display_ratio": 0.708
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      0.708
+    ]
+  },
+  {
+    "index": 12,
+    "filename": "image17.jpeg",
+    "original_filename": "image17.jpeg",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".jpg",
+    "source_target": "ppt/media/image17.jpeg",
+    "content_type": "image/jpeg",
+    "display_left_emu": 2990850,
+    "display_top_emu": 1401763,
+    "display_width_emu": 2247900,
+    "display_height_emu": 3175000,
+    "display_width_in": 2.4583,
+    "display_height_in": 3.4722,
+    "display_ratio": 0.708,
+    "pixel_width": 177,
+    "pixel_height": 250,
+    "pixel_ratio": 0.708,
+    "occurrences": [
+      {
+        "slide_index": 18,
+        "shape_name": "图片 4",
+        "display_left_emu": 2990850,
+        "display_top_emu": 1401763,
+        "display_width_emu": 2247900,
+        "display_height_emu": 3175000,
+        "display_width_in": 2.4583,
+        "display_height_in": 3.4722,
+        "display_ratio": 0.708
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      0.708
+    ]
+  },
+  {
+    "index": 13,
+    "filename": "image18.jpeg",
+    "original_filename": "image18.jpeg",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".jpg",
+    "source_target": "ppt/media/image18.jpeg",
+    "content_type": "image/jpeg",
+    "display_left_emu": 5454650,
+    "display_top_emu": 1401763,
+    "display_width_emu": 2247900,
+    "display_height_emu": 3175000,
+    "display_width_in": 2.4583,
+    "display_height_in": 3.4722,
+    "display_ratio": 0.708,
+    "pixel_width": 177,
+    "pixel_height": 250,
+    "pixel_ratio": 0.708,
+    "occurrences": [
+      {
+        "slide_index": 18,
+        "shape_name": "图片 7",
+        "display_left_emu": 5454650,
+        "display_top_emu": 1401763,
+        "display_width_emu": 2247900,
+        "display_height_emu": 3175000,
+        "display_width_in": 2.4583,
+        "display_height_in": 3.4722,
+        "display_ratio": 0.708
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      0.708
+    ]
+  },
+  {
+    "index": 14,
+    "filename": "image19.png",
+    "original_filename": "image19.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image19.png",
+    "content_type": "image/png",
+    "display_left_emu": 1201738,
+    "display_top_emu": 1444625,
+    "display_width_emu": 9764712,
+    "display_height_emu": 4645025,
+    "display_width_in": 10.6788,
+    "display_height_in": 5.0799,
+    "display_ratio": 2.102187,
+    "pixel_width": 1026,
+    "pixel_height": 488,
+    "pixel_ratio": 2.102459,
+    "occurrences": [
+      {
+        "slide_index": 19,
+        "shape_name": "对象 10",
+        "display_left_emu": 1201738,
+        "display_top_emu": 1444625,
+        "display_width_emu": 9764712,
+        "display_height_emu": 4645025,
+        "display_width_in": 10.6788,
+        "display_height_in": 5.0799,
+        "display_ratio": 2.102187
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      2.102187
+    ]
+  }
+]

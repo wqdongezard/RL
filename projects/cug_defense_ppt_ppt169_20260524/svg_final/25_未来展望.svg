@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+<rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="header"><rect x="0" y="0" width="1280" height="80" fill="url(#hg15)" /><defs><linearGradient id="hg15" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#006DB8" /><stop offset="100%" stop-color="#6096E6" /></linearGradient></defs><text x="64" y="50" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF">未来展望</text></g>
+<g id="future-1" transform="translate(64, 110)">
+<path fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1" d="M12,0 H208 A12,12 0 0 1 220,12 V488 A12,12 0 0 1 208,500 H12 A12,12 0 0 1 0,488 V12 A12,12 0 0 1 12,0 Z" />
+<path fill="#6096E6" d="M3,0 H217 A3,3 0 0 1 220,3 V3 A3,3 0 0 1 217,6 H3 A3,3 0 0 1 0,3 V3 A3,3 0 0 1 3,0 Z" />
+
+  <g transform="translate(80.0, 30.0) scale(2.0833333333333335)" fill="none" stroke="#6096E6" stroke-width="2">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+    <path d="M3.6 9h16.8" />
+    <path d="M3.6 15h16.8" />
+    <path d="M11.5 3a17 17 0 0 0 0 18" />
+    <path d="M12.5 3a17 17 0 0 1 0 18" />
+  </g>
+<text x="110" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#262626">外部泛化</text>
+<text fill="#595959" font-size="14" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="20" y="140">扩展实验协议</text><text fill="#595959" font-size="14" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="20" y="164">验证跨测试集</text><text fill="#595959" font-size="14" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="20" y="188">泛化能力</text></g>
+<g id="future-2" transform="translate(310, 110)">
+<path fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1" d="M12,0 H208 A12,12 0 0 1 220,12 V488 A12,12 0 0 1 208,500 H12 A12,12 0 0 1 0,488 V12 A12,12 0 0 1 12,0 Z" />
+<path fill="#58B6E5" d="M3,0 H217 A3,3 0 0 1 220,3 V3 A3,3 0 0 1 217,6 H3 A3,3 0 0 1 0,3 V3 A3,3 0 0 1 3,0 Z" />
+
+  <g transform="translate(80.0, 30.0) scale(2.0833333333333335)" fill="none" stroke="#58B6E5" stroke-width="2">
+    <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+    <path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6" />
+  </g>
+<text x="110" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#262626">状态增强</text>
+<text fill="#595959" font-size="14" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="20" y="140">增强状态表示</text><text fill="#595959" font-size="14" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="20" y="164">与任务表征</text><text fill="#595959" font-size="14" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="20" y="188">提升决策精度</text></g>
+<g id="future-3" transform="translate(556, 110)">
+<path fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1" d="M12,0 H208 A12,12 0 0 1 220,12 V488 A12,12 0 0 1 208,500 H12 A12,12 0 0 1 0,488 V12 A12,12 0 0 1 12,0 Z" />
+<path fill="#56CA95" d="M3,0 H217 A3,3 0 0 1 220,3 V3 A3,3 0 0 1 217,6 H3 A3,3 0 0 1 0,3 V3 A3,3 0 0 1 3,0 Z" />
+
+  <g transform="translate(80.0, 30.0) scale(2.0833333333333335)" fill="none" stroke="#56CA95" stroke-width="2">
+    <path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6" />
+    <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10" />
+    <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14" />
+    <path d="M4 20h14" />
+  </g>
+<text x="110" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#262626">基线扩展</text>
+<text fill="#595959" font-size="14" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="20" y="140">扩展对比基线</text><text fill="#595959" font-size="14" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="20" y="164">与消融深度</text></g>
+<g id="future-4" transform="translate(802, 110)">
+<path fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1" d="M12,0 H208 A12,12 0 0 1 220,12 V488 A12,12 0 0 1 208,500 H12 A12,12 0 0 1 0,488 V12 A12,12 0 0 1 12,0 Z" />
+<path fill="#FFBA55" d="M3,0 H217 A3,3 0 0 1 220,3 V3 A3,3 0 0 1 217,6 H3 A3,3 0 0 1 0,3 V3 A3,3 0 0 1 3,0 Z" />
+
+  <g transform="translate(80.0, 30.0) scale(2.0833333333333335)" fill="none" stroke="#FFBA55" stroke-width="2">
+    <path d="M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7" />
+    <path d="M9 16a5 5 0 1 1 6 0a3.5 3.5 0 0 0 -1 3a2 2 0 0 1 -4 0a3.5 3.5 0 0 0 -1 -3" />
+    <path d="M9.7 17l4.6 0" />
+  </g>
+<text x="110" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#262626">理论分析</text>
+<text fill="#595959" font-size="14" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="20" y="140">加强理论分析</text><text fill="#595959" font-size="14" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="20" y="164">与可解释性</text></g>
+<g id="future-5" transform="translate(1048, 110)">
+<path fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1" d="M12,0 H156 A12,12 0 0 1 168,12 V488 A12,12 0 0 1 156,500 H12 A12,12 0 0 1 0,488 V12 A12,12 0 0 1 12,0 Z" />
+<path fill="#EC5F74" d="M3,0 H165 A3,3 0 0 1 168,3 V3 A3,3 0 0 1 165,6 H3 A3,3 0 0 1 0,3 V3 A3,3 0 0 1 3,0 Z" />
+
+  <g transform="translate(54.0, 30.0) scale(2.0833333333333335)" fill="none" stroke="#EC5F74" stroke-width="2">
+    <path d="M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+    <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+    <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" />
+  </g>
+<text x="84" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#262626">多智能体</text>
+<text fill="#595959" font-size="14" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="20" y="140">多智能体</text><text fill="#595959" font-size="14" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="20" y="164">参数控制</text><text fill="#595959" font-size="14" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="20" y="188">架构</text></g>
+<g id="footer"><line x1="64" y1="660" x2="1216" y2="660" stroke="#E8E8E8" stroke-width="1" /><text x="64" y="690" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="12" fill="#8C8C8C">2026年5月</text><text x="1216" y="690" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#8C8C8C">25</text></g>
+</svg>

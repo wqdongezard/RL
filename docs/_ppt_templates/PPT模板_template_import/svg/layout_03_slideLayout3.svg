@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><defs><clipPath id="layout-clip1" clipPathUnits="userSpaceOnUse"><path d="M 0 0 L 648.83 0 L 448.69 719.07 L 0 720 L 0 0 Z"/></clipPath></defs><g id="layout-shape-2" data-name="图片 11">
+<image href="../assets/image1.png" x="999.83" y="29" width="249.5" height="57.5" preserveAspectRatio="none"/>
+</g>
+<g id="layout-shape-3" data-name="任意多边形 10">
+<image clip-path="url(#layout-clip1)" href="../assets/image3.jpeg" x="0" y="0" width="648.83" height="720" preserveAspectRatio="none"/>
+<path d="M 0 0 L 648.83 0 L 448.69 719.07 L 0 720 L 0 0 Z" fill="none" stroke="none" stroke-width="1"/>
+</g>
+<g id="layout-shape-4" data-name="图片 2">
+<image href="../assets/image4.png" x="0" y="0" width="665.17" height="720" preserveAspectRatio="none"/>
+</g>
+<g id="layout-shape-9" data-name="文本占位符 8" data-ph-type="body">
+<rect x="719.83" y="425.27" width="211.2" height="42.93" fill="#F8FAFC" fill-opacity="0.18" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1"/><text x="727.83" y="443.27" font-size="12" fill="#64748B">ph body idx=16</text>
+</g>
+<g id="layout-shape-8" data-name="文本占位符 7" data-ph-type="body">
+<rect x="719.83" y="475.13" width="211.2" height="42.93" fill="#F8FAFC" fill-opacity="0.18" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1"/><text x="727.83" y="493.13" font-size="12" fill="#64748B">ph body idx=15</text>
+</g>
+<g id="layout-shape-7" data-name="文本占位符 6" data-ph-type="body">
+<rect x="719.83" y="346.47" width="456.93" height="38.87" fill="#F8FAFC" fill-opacity="0.18" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1"/><text x="727.83" y="364.47" font-size="12" fill="#64748B">ph body idx=14</text>
+</g>
+<g id="layout-shape-10" data-name="标题 9" data-ph-type="title">
+<rect x="719.03" y="201.93" width="457.73" height="123.07" fill="#F8FAFC" fill-opacity="0.18" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1"/><text x="727.03" y="219.93" font-size="12" fill="#64748B">ph title idx=13</text>
+</g>
+<g id="layout-shape-5" data-name="日期占位符 3" data-ph-type="dt">
+<rect x="92.33" y="666.67" width="283.5" height="33.17" fill="#F8FAFC" fill-opacity="0.18" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1"/><text x="100.33" y="684.67" font-size="12" fill="#64748B">ph dt idx=17</text>
+</g>
+<g id="layout-shape-6" data-name="页脚占位符 4" data-ph-type="ftr">
+<rect x="432.17" y="666.67" width="415.67" height="33.17" fill="#F8FAFC" fill-opacity="0.18" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1"/><text x="440.17" y="684.67" font-size="12" fill="#64748B">ph ftr idx=18</text>
+</g>
+<g id="layout-shape-11" data-name="灯片编号占位符 5" data-ph-type="sldNum">
+<rect x="904" y="666.67" width="283.5" height="33.17" fill="#F8FAFC" fill-opacity="0.18" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1"/><text x="912" y="684.67" font-size="12" fill="#64748B">ph sldNum idx=19</text>
+</g></svg>

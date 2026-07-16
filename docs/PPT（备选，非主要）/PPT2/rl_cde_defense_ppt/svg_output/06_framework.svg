@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">RL-CDE 总体框架</text>
+
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">底层 CDE 搜索内核 + 上层 Q-learning 参数控制器 + 多任务共享 Q 表</text>
+
+  <!-- 左侧：架构图（40%） -->
+  <g id="frameworkDiagram">
+    <image href="../sources/基于强化学习的多任务约束优化算法研究_files/image_001.png" x="40" y="135" width="500" height="515" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <!-- 右侧：文字说明（60%） -->
+  <g id="textArea">
+    <!-- 双层架构说明 -->
+    <rect x="560" y="140" width="680" height="150" fill="#F5F7FA" rx="8"/>
+    <rect x="560" y="140" width="6" height="150" fill="#003366" rx="3"/>
+    <use data-icon="tabler-outline/brain" x="580" y="155" width="32" height="32" fill="#003366"/>
+    <text x="625" y="178" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold">双层架构</text>
+    <text x="580" y="210" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15">
+      <tspan x="580" dy="0">底层：固定结构但参数可变的 CDE 求解器</tspan>
+      <tspan x="580" dy="22">上层：跨任务共享的 Q-learning 参数控制器</tspan>
+      <tspan x="580" dy="22">每代由 RL 控制器选择一组进化参数驱动 CDE</tspan>
+    </text>
+
+    <!-- 知识迁移说明 -->
+    <rect x="560" y="305" width="680" height="130" fill="#F5F7FA" rx="8"/>
+    <rect x="560" y="305" width="6" height="130" fill="#0066CC" rx="3"/>
+    <use data-icon="tabler-outline/users" x="580" y="320" width="32" height="32" fill="#0066CC"/>
+    <text x="625" y="343" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold">策略级知识迁移</text>
+    <text x="580" y="375" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15">
+      <tspan x="580" dy="0">迁移载体：参数控制经验（Q 表），非候选解</tspan>
+      <tspan x="580" dy="22">多任务共同更新同一张 Q 表，实现策略共享</tspan>
+      <tspan x="580" dy="22">不依赖编码同构，对异构约束任务更友好</tspan>
+    </text>
+
+    <!-- 关键特点 -->
+    <rect x="560" y="450" width="680" height="195" fill="#F5F7FA" rx="8"/>
+    <rect x="560" y="450" width="6" height="195" fill="#CC0000" rx="3"/>
+    <use data-icon="tabler-outline/bulb" x="580" y="465" width="32" height="32" fill="#CC0000"/>
+    <text x="625" y="488" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold">关键特点</text>
+    <text x="580" y="518" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="580" dy="0">1. 每次优化只处理单个任务，多任务共享控制器</tspan>
+      <tspan x="580" dy="20">2. 迁移载体由个体级知识转化为策略级知识</tspan>
+      <tspan x="580" dy="20">3. 约束信息参与状态编码与奖励构造</tspan>
+      <tspan x="580" dy="20">4. 测试部署时引入安全回退机制</tspan>
+      <tspan x="580" dy="20">5. 结构轻量，不依赖复杂跨任务协同框架</tspan>
+    </text>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第三章 RL-CDE 算法</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">6 / 25</text>
+</svg>

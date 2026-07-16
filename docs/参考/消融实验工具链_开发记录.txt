@@ -1,0 +1,112 @@
+RL-CDE 消融实验工具链 — 开发记录
+======================================
+日期：2026-05-10
+目标：为 RL-CDE 框架构建批量消融实验执行与对比分析工具链
+
+
+一、设计文档
+--------------------------------------
+1. 消融实验设计规格书
+   路径：docs/superpowers/specs/2026-05-10-ablation-experiment-design.md
+   内容：7 种消融模式定义、命名规范（kebab-case）、输出目录结构、技术方案、时间估算（28h）、验收标准
+
+2. 实现计划
+   路径：docs/superpowers/plans/2026-05-10-ablation-experiment-plan.md
+   内容：5 个任务的详细分解，含完整代码和测试步骤
+
+
+二、创建的文件
+--------------------------------------
+
+1. scripts/run_ablation.py（~290 行）
+   功能：批量消融实验执行器
+   - ABLATION_MODES：7 种消融模式元数据（mode / display_name / description / add_config / skip_training）
+   - DATASETS：2 个数据集定义（CEC2006 22 任务，CEC2020 RWCO 17 任务）
+   - generate_ablation_config()：从基础 YAML 配置生成消融配置（deep merge + 绝对路径 output_dir）
+   - copy_existing_result()：复制已有 rl-cde-full 结果到消融目录
+   - run_single_experiment()：通过 subprocess 调用 run_experiment.py，含 4 小时超时
+   - main()：CLI 入口，支持 --dataset / --mode / --resume / --dry-run
+   - 断点续跑：扫描时间戳子目录，匹配 summary.json 中的 ablation_mode 字段
+
+2. scripts/generate_ablation_reports.py（~420 行）
+   功能：消融对比报告生成器
+   - find_ablation_outputs()：扫描输出目录，按 ablation_mode 分组
+   - load_all_summaries() / load_all_diagnostics()：加载所有模式数据（含异常处理）
+   - build_comparison_table()：综合性能对比（STR / NTR / PIR / RTS / Sig）
+   - build_reward_comparison()：奖励信号分解（imp / feas / viol / archive / total）
+   - build_action_distribution_comparison()：Top-3 动作分布
+   - build_phase_comparison()：Late 阶段主导动作
+   - build_guard_analysis()：护栏贡献（fallback / heuristic / phase_safe / archive / diversity）
+   - 支持中英文双版本报告，CLI：--dataset / --output-dir / --input-dir
+
+3. docs/消融实验操作手册.md（~330 行）
+   内容：概述、环境准备、7 种模式说明、快速开始、逐模式手动运行、结果分析、故障排查
+
+4. configs/ablation/（6 个 YAML 文件，自动生成）
+   - cec2006_shared_main-baseline-cde.yaml
+   - cec2006_shared_main-rl-cde-heuristic-only.yaml
+   - cec2006_shared_main-rl-cde-no-violation-reward.yaml
+   - cec2006_shared_main-rl-cde-no-feasibility-reward.yaml
+   - cec2006_shared_main-rl-cde-no-policy-guidance.yaml
+   - cec2006_shared_main-rl-cde-fixed-action.yaml
+   每个配置从基础配置继承，仅增加 rl.ablation 块和绝对路径 output_dir
+
+
+三、关键技术决策
+--------------------------------------
+1. 绝对路径 output_dir：绕过 Runner._resolve_output_dir() 对 configs/ablation/ 深层路径的解析 bug
+2. 断点续跑：通过扫描时间戳子目录 + 读取 summary.json 的 ablation_mode 字段匹配已完成实验
+3. 4 小时 subprocess 超时：防止单次实验卡住阻塞整个批次
+4. 已有结果复用：rl-cde-full 使用 use_existing 标记，从已有输出目录复制，无需重跑
+5. fixed_action 选择 stable_refine：基于 rl-cde-full 模式下 late 阶段该动作占 98.7% 的观察
+
+
+四、7 种消融模式
+--------------------------------------
+| 代码模式                            | 中文名称         | 研究问题                 | 训练 |
+|------------------------------------|-----------------|-------------------------|------|
+| baseline_cde                      | 纯 CDE 基线     | RL 带来多大提升？         | 否   |
+| rl_cde_full                       | 完整 RL-CDE     | 对照组（复用已有结果）     | —    |
+| rl_cde_heuristic_only             | 仅启发式规则     | Q-learning 是否必要？     | 否   |
+| rl_cde_no_violation_reward        | 去除违约奖励     | 违约奖励信号贡献          | 是   |
+| rl_cde_no_feasibility_reward      | 去除可行性奖励   | 可行性奖励信号贡献        | 是   |
+| rl_cde_no_policy_guidance         | 去除策略引导     | 安全护栏贡献             | 是   |
+| rl_cde_fixed_action               | 固定 stable_refine | 自适应切换价值          | 否   |
+
+
+五、使用方法
+--------------------------------------
+# 预览（建议首次使用）
+python scripts/run_ablation.py --dataset cec2006 --dry-run
+
+# 单模式快速验证（约 40 分钟）
+python scripts/run_ablation.py --dataset cec2006 --mode baseline_cde
+
+# 全量运行（约 28 小时）
+python scripts/run_ablation.py
+
+# 断点续跑
+python scripts/run_ablation.py --resume
+
+# 生成对比报告
+python scripts/generate_ablation_reports.py
+
+# 报告位置
+outputs/ablation/reports/<dataset>-ablation-report.md      (英文)
+outputs/ablation/reports/<dataset>-ablation-report-zh.md   (中文)
+
+
+六、未修改的现有文件
+--------------------------------------
+本次开发未修改 src/ 下的任何现有代码，所有功能通过新增脚本和配置文件实现。
+Runner 的消融模式支持（_VALID_ABLATION_MODES、_select_action_info 等）已预先存在。
+
+
+七、Git 提交历史
+--------------------------------------
+77b6dde fix: error handling in load_all_summaries, remove dead code, clarify manual
+2957f54 docs: add ablation experiment operation manual
+4564eb9 feat: add ablation comparison report generator
+3a53271 fix: output directory resolution, resume logic, timeout, cleanup
+ce95d7d feat: add ablation config generation and batch execution
+6a60cfa Initial commit: RL-CDE project baseline

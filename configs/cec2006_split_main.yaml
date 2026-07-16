@@ -1,5 +1,5 @@
 experiment:
-  name: rl_mfea_cec2006_split_main
+  name: rl_cde_cec2006_split_main
   output_dir: outputs/cec2006_split_main
   task_names: []
   # Explicit split for CEC2006. g10/g16 are kept out of the main split to match

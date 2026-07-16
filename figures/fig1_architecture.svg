@@ -1,0 +1,774 @@
+<?xml version="1.0"?>
+<svg width="882.248835" height="489.477447" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>2026-05-12T12:48:09.049612image/svg+xmlMatplotlib v3.10.8, https://matplotlib.org/</metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <defs>
+  <clipPath id="p1f18d3ebdf">
+   <rect height="477.96" id="svg_1" width="864" x="6.63" y="5.76"/>
+  </clipPath>
+ </defs>
+ <g class="layer" display="inline">
+  <title>Layer 1</title>
+  <g id="figure_1" transform="scale(1.00453 1)">
+   <g id="patch_1" transform="matrix(1 0 0 1 0 0)">
+    <path d="m0,489.48l882.25,0l0,-489.48l-882.25,0l0,489.48z" fill="#ffffff" id="svg_2"/>
+   </g>
+   <g id="axes_1">
+    <g id="line2d_1">
+     <path clip-path="url(#p1f18d3ebdf)" d="m182.18,41.61l0,421.43" fill="none" id="svg_3" stroke="#9aa7b7" stroke-dasharray="20,20" stroke-dashoffset="0" stroke-width="2"/>
+    </g>
+    <g id="line2d_2" transform="translate(663.58 42.5439) scale(-0.5 1) translate(-663.58 -42.5439) translate(658.08 42.5439) matrix(-2.25 0 0 0.933873 1504.31 -37.8585)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m666.58,41.61l0,421.43" fill="none" id="svg_4" stroke="#9aa7b7" stroke-dasharray="20,20" stroke-dashoffset="0" stroke-width="2"/>
+    </g>
+    <g id="patch_2">
+     <path clip-path="url(#p1f18d3ebdf)" d="m15.82,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#075bb9" id="svg_5"/>
+    </g>
+    <g id="patch_3">
+     <path clip-path="url(#p1f18d3ebdf)" d="m19.67,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#075bb9" id="svg_6"/>
+    </g>
+    <g id="patch_4">
+     <path clip-path="url(#p1f18d3ebdf)" d="m23.52,42.53l4.07,0l0,22.06l-4.07,0l0,-22.06z" fill="#075bba" id="svg_7"/>
+    </g>
+    <g id="patch_5">
+     <path clip-path="url(#p1f18d3ebdf)" d="m27.36,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#075bba" id="svg_8"/>
+    </g>
+    <g id="patch_6">
+     <path clip-path="url(#p1f18d3ebdf)" d="m31.21,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#085cbb" id="svg_9"/>
+    </g>
+    <g id="patch_7">
+     <path clip-path="url(#p1f18d3ebdf)" d="m35.06,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#085cbb" id="svg_10"/>
+    </g>
+    <g id="patch_8">
+     <path clip-path="url(#p1f18d3ebdf)" d="m38.91,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#085cbc" id="svg_11"/>
+    </g>
+    <g id="patch_9">
+     <path clip-path="url(#p1f18d3ebdf)" d="m42.76,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#085dbc" id="svg_12"/>
+    </g>
+    <g id="patch_10">
+     <path clip-path="url(#p1f18d3ebdf)" d="m46.61,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#095dbd" id="svg_13"/>
+    </g>
+    <g id="patch_11">
+     <path clip-path="url(#p1f18d3ebdf)" d="m50.46,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#095dbe" id="svg_14"/>
+    </g>
+    <g id="patch_12">
+     <path clip-path="url(#p1f18d3ebdf)" d="m54.31,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#095ebe" id="svg_15"/>
+    </g>
+    <g id="patch_13">
+     <path clip-path="url(#p1f18d3ebdf)" d="m58.16,42.53l4.07,0l0,22.06l-4.07,0l0,-22.06z" fill="#0a5ebf" id="svg_16"/>
+    </g>
+    <g id="patch_14">
+     <path clip-path="url(#p1f18d3ebdf)" d="m62.01,42.53l4.07,0l0,22.06l-4.07,0l0,-22.06z" fill="#0a5ebf" id="svg_17"/>
+    </g>
+    <g id="patch_15">
+     <path clip-path="url(#p1f18d3ebdf)" d="m65.85,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0a5fc0" id="svg_18"/>
+    </g>
+    <g id="patch_16">
+     <path clip-path="url(#p1f18d3ebdf)" d="m69.7,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0a5fc0" id="svg_19"/>
+    </g>
+    <g id="patch_17">
+     <path clip-path="url(#p1f18d3ebdf)" d="m73.55,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0b5fc1" id="svg_20"/>
+    </g>
+    <g id="patch_18">
+     <path clip-path="url(#p1f18d3ebdf)" d="m77.4,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0b5fc2" id="svg_21"/>
+    </g>
+    <g id="patch_19">
+     <path clip-path="url(#p1f18d3ebdf)" d="m81.25,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0b60c2" id="svg_22"/>
+    </g>
+    <g id="patch_20">
+     <path clip-path="url(#p1f18d3ebdf)" d="m85.1,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0c60c3" id="svg_23"/>
+    </g>
+    <g id="patch_21">
+     <path clip-path="url(#p1f18d3ebdf)" d="m88.95,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0c60c3" id="svg_24"/>
+    </g>
+    <g id="patch_22">
+     <path clip-path="url(#p1f18d3ebdf)" d="m92.8,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0c61c4" id="svg_25"/>
+    </g>
+    <g id="patch_23">
+     <path clip-path="url(#p1f18d3ebdf)" d="m96.65,42.53l4.07,0l0,22.06l-4.07,0l0,-22.06z" fill="#0c61c4" id="svg_26"/>
+    </g>
+    <g id="patch_24">
+     <path clip-path="url(#p1f18d3ebdf)" d="m100.49,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0d61c5" id="svg_27"/>
+    </g>
+    <g id="patch_25">
+     <path clip-path="url(#p1f18d3ebdf)" d="m104.34,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0d62c5" id="svg_28"/>
+    </g>
+    <g id="patch_26">
+     <path clip-path="url(#p1f18d3ebdf)" d="m108.19,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0d62c6" id="svg_29"/>
+    </g>
+    <g id="patch_27">
+     <path clip-path="url(#p1f18d3ebdf)" d="m112.04,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0e62c7" id="svg_30"/>
+    </g>
+    <g id="patch_28">
+     <path clip-path="url(#p1f18d3ebdf)" d="m115.89,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0e63c7" id="svg_31"/>
+    </g>
+    <g id="patch_29">
+     <path clip-path="url(#p1f18d3ebdf)" d="m119.74,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0e63c8" id="svg_32"/>
+    </g>
+    <g id="patch_30">
+     <path clip-path="url(#p1f18d3ebdf)" d="m123.59,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0e63c8" id="svg_33"/>
+    </g>
+    <g id="patch_31">
+     <path clip-path="url(#p1f18d3ebdf)" d="m127.44,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0f63c9" id="svg_34"/>
+    </g>
+    <g id="patch_32">
+     <path clip-path="url(#p1f18d3ebdf)" d="m131.29,42.53l4.07,0l0,22.06l-4.07,0l0,-22.06z" fill="#0f64c9" id="svg_35"/>
+    </g>
+    <g id="patch_33">
+     <path clip-path="url(#p1f18d3ebdf)" d="m135.13,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#0f64ca" id="svg_36"/>
+    </g>
+    <g id="patch_34">
+     <path clip-path="url(#p1f18d3ebdf)" d="m138.98,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#1064cb" id="svg_37"/>
+    </g>
+    <g id="patch_35">
+     <path clip-path="url(#p1f18d3ebdf)" d="m142.83,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#1065cb" id="svg_38"/>
+    </g>
+    <g id="patch_36">
+     <path clip-path="url(#p1f18d3ebdf)" d="m146.68,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#1065cc" id="svg_39"/>
+    </g>
+    <g id="patch_37">
+     <path clip-path="url(#p1f18d3ebdf)" d="m150.53,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#1065cc" id="svg_40"/>
+    </g>
+    <g id="patch_38">
+     <path clip-path="url(#p1f18d3ebdf)" d="m154.38,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#1166cd" id="svg_41"/>
+    </g>
+    <g id="patch_39">
+     <path clip-path="url(#p1f18d3ebdf)" d="m158.23,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#1166cd" id="svg_42"/>
+    </g>
+    <g id="patch_40">
+     <path clip-path="url(#p1f18d3ebdf)" d="m162.08,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#1166ce" id="svg_43"/>
+    </g>
+    <g id="patch_41">
+     <path clip-path="url(#p1f18d3ebdf)" d="m165.93,42.53l4.08,0l0,22.06l-4.08,0l0,-22.06z" fill="#1267cf" id="svg_44"/>
+    </g>
+    <g id="patch_42">
+     <path clip-path="url(#p1f18d3ebdf)" d="m195.05,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#075bb9" id="svg_45"/>
+    </g>
+    <g id="patch_43">
+     <path clip-path="url(#p1f18d3ebdf)" d="m206.54,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#075bb9" id="svg_46"/>
+    </g>
+    <g id="patch_44">
+     <path clip-path="url(#p1f18d3ebdf)" d="m218.03,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#075bba" id="svg_47"/>
+    </g>
+    <g id="patch_45">
+     <path clip-path="url(#p1f18d3ebdf)" d="m229.52,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#075bba" id="svg_48"/>
+    </g>
+    <g id="patch_46">
+     <path clip-path="url(#p1f18d3ebdf)" d="m241.01,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#085cbb" id="svg_49"/>
+    </g>
+    <g id="patch_47">
+     <path clip-path="url(#p1f18d3ebdf)" d="m252.5,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#085cbb" id="svg_50"/>
+    </g>
+    <g id="patch_48">
+     <path clip-path="url(#p1f18d3ebdf)" d="m263.99,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#085cbc" id="svg_51"/>
+    </g>
+    <g id="patch_49">
+     <path clip-path="url(#p1f18d3ebdf)" d="m275.48,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#085dbc" id="svg_52"/>
+    </g>
+    <g id="patch_50">
+     <path clip-path="url(#p1f18d3ebdf)" d="m286.97,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#095dbd" id="svg_53"/>
+    </g>
+    <g id="patch_51">
+     <path clip-path="url(#p1f18d3ebdf)" d="m298.46,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#095dbe" id="svg_54"/>
+    </g>
+    <g id="patch_52">
+     <path clip-path="url(#p1f18d3ebdf)" d="m309.95,42.53l11.71,0l0,22.06l-11.71,0l0,-22.06z" fill="#095ebe" id="svg_55"/>
+    </g>
+    <g id="patch_53">
+     <path clip-path="url(#p1f18d3ebdf)" d="m321.43,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0a5ebf" id="svg_56"/>
+    </g>
+    <g id="patch_54">
+     <path clip-path="url(#p1f18d3ebdf)" d="m332.92,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0a5ebf" id="svg_57"/>
+    </g>
+    <g id="patch_55">
+     <path clip-path="url(#p1f18d3ebdf)" d="m344.41,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0a5fc0" id="svg_58"/>
+    </g>
+    <g id="patch_56">
+     <path clip-path="url(#p1f18d3ebdf)" d="m355.9,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0a5fc0" id="svg_59"/>
+    </g>
+    <g id="patch_57">
+     <path clip-path="url(#p1f18d3ebdf)" d="m367.39,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0b5fc1" id="svg_60"/>
+    </g>
+    <g id="patch_58">
+     <path clip-path="url(#p1f18d3ebdf)" d="m378.88,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0b5fc2" id="svg_61"/>
+    </g>
+    <g id="patch_59">
+     <path clip-path="url(#p1f18d3ebdf)" d="m390.37,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0b60c2" id="svg_62"/>
+    </g>
+    <g id="patch_60">
+     <path clip-path="url(#p1f18d3ebdf)" d="m401.86,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0c60c3" id="svg_63"/>
+    </g>
+    <g id="patch_61">
+     <path clip-path="url(#p1f18d3ebdf)" d="m413.35,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0c60c3" id="svg_64"/>
+    </g>
+    <g id="patch_62">
+     <path clip-path="url(#p1f18d3ebdf)" d="m424.84,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0c61c4" id="svg_65"/>
+    </g>
+    <g id="patch_63">
+     <path clip-path="url(#p1f18d3ebdf)" d="m436.33,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0c61c4" id="svg_66"/>
+    </g>
+    <g id="patch_64">
+     <path clip-path="url(#p1f18d3ebdf)" d="m447.82,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0d61c5" id="svg_67"/>
+    </g>
+    <g id="patch_65">
+     <path clip-path="url(#p1f18d3ebdf)" d="m459.31,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0d62c5" id="svg_68"/>
+    </g>
+    <g id="patch_66">
+     <path clip-path="url(#p1f18d3ebdf)" d="m470.8,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0d62c6" id="svg_69"/>
+    </g>
+    <g id="patch_67">
+     <path clip-path="url(#p1f18d3ebdf)" d="m482.29,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0e62c7" id="svg_70"/>
+    </g>
+    <g id="patch_68">
+     <path clip-path="url(#p1f18d3ebdf)" d="m493.78,42.53l11.71,0l0,22.06l-11.71,0l0,-22.06z" fill="#0e63c7" id="svg_71"/>
+    </g>
+    <g id="patch_69">
+     <path clip-path="url(#p1f18d3ebdf)" d="m505.26,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0e63c8" id="svg_72"/>
+    </g>
+    <g id="patch_70">
+     <path clip-path="url(#p1f18d3ebdf)" d="m516.75,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0e63c8" id="svg_73"/>
+    </g>
+    <g id="patch_71">
+     <path clip-path="url(#p1f18d3ebdf)" d="m528.24,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0f63c9" id="svg_74"/>
+    </g>
+    <g id="patch_72">
+     <path clip-path="url(#p1f18d3ebdf)" d="m539.73,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0f64c9" id="svg_75"/>
+    </g>
+    <g id="patch_73">
+     <path clip-path="url(#p1f18d3ebdf)" d="m551.22,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#0f64ca" id="svg_76"/>
+    </g>
+    <g id="patch_74">
+     <path clip-path="url(#p1f18d3ebdf)" d="m562.71,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#1064cb" id="svg_77"/>
+    </g>
+    <g id="patch_75">
+     <path clip-path="url(#p1f18d3ebdf)" d="m574.2,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#1065cb" id="svg_78"/>
+    </g>
+    <g id="patch_76">
+     <path clip-path="url(#p1f18d3ebdf)" d="m585.69,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#1065cc" id="svg_79"/>
+    </g>
+    <g id="patch_77">
+     <path clip-path="url(#p1f18d3ebdf)" d="m597.18,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#1065cc" id="svg_80"/>
+    </g>
+    <g id="patch_78">
+     <path clip-path="url(#p1f18d3ebdf)" d="m608.67,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#1166cd" id="svg_81"/>
+    </g>
+    <g id="patch_79">
+     <path clip-path="url(#p1f18d3ebdf)" d="m620.16,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#1166cd" id="svg_82"/>
+    </g>
+    <g id="patch_80" transform="matrix(1 0 0 1 0 0) translate(631.65 42.53) scale(0.317404 1) translate(-631.65 -42.53)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m631.65,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#1166ce" id="svg_83"/>
+    </g>
+    <g id="patch_81" transform="translate(611.86 41.53) scale(0.752169 1) translate(-611.86 -41.53) translate(643.14 42.53) matrix(-2.58363 0 0 1 1661.63 -42.53)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m643.14,42.53l11.72,0l0,22.06l-11.72,0l0,-22.06z" fill="#1267cf" id="svg_84"/>
+    </g>
+    <g id="patch_82">
+     <path clip-path="url(#p1f18d3ebdf)" d="m682.2,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#075bb9" id="svg_85"/>
+    </g>
+    <g id="patch_83">
+     <path clip-path="url(#p1f18d3ebdf)" d="m686.68,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#075bb9" id="svg_86"/>
+    </g>
+    <g id="patch_84">
+     <path clip-path="url(#p1f18d3ebdf)" d="m691.16,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#075bba" id="svg_87"/>
+    </g>
+    <g id="patch_85">
+     <path clip-path="url(#p1f18d3ebdf)" d="m695.64,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#075bba" id="svg_88"/>
+    </g>
+    <g id="patch_86">
+     <path clip-path="url(#p1f18d3ebdf)" d="m700.12,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#085cbb" id="svg_89"/>
+    </g>
+    <g id="patch_87">
+     <path clip-path="url(#p1f18d3ebdf)" d="m704.61,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#085cbb" id="svg_90"/>
+    </g>
+    <g id="patch_88">
+     <path clip-path="url(#p1f18d3ebdf)" d="m709.09,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#085cbc" id="svg_91"/>
+    </g>
+    <g id="patch_89">
+     <path clip-path="url(#p1f18d3ebdf)" d="m713.57,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#085dbc" id="svg_92"/>
+    </g>
+    <g id="patch_90">
+     <path clip-path="url(#p1f18d3ebdf)" d="m718.05,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#095dbd" id="svg_93"/>
+    </g>
+    <g id="patch_91">
+     <path clip-path="url(#p1f18d3ebdf)" d="m722.53,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#095dbe" id="svg_94"/>
+    </g>
+    <g id="patch_92">
+     <path clip-path="url(#p1f18d3ebdf)" d="m727.01,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#095ebe" id="svg_95"/>
+    </g>
+    <g id="patch_93">
+     <path clip-path="url(#p1f18d3ebdf)" d="m731.49,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0a5ebf" id="svg_96"/>
+    </g>
+    <g id="patch_94">
+     <path clip-path="url(#p1f18d3ebdf)" d="m735.97,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0a5ebf" id="svg_97"/>
+    </g>
+    <g id="patch_95">
+     <path clip-path="url(#p1f18d3ebdf)" d="m740.45,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0a5fc0" id="svg_98"/>
+    </g>
+    <g id="patch_96">
+     <path clip-path="url(#p1f18d3ebdf)" d="m744.93,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0a5fc0" id="svg_99"/>
+    </g>
+    <g id="patch_97">
+     <path clip-path="url(#p1f18d3ebdf)" d="m749.41,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0b5fc1" id="svg_100"/>
+    </g>
+    <g id="patch_98">
+     <path clip-path="url(#p1f18d3ebdf)" d="m753.89,42.53l4.72,0l0,22.06l-4.72,0l0,-22.06z" fill="#0b5fc2" id="svg_101"/>
+    </g>
+    <g id="patch_99">
+     <path clip-path="url(#p1f18d3ebdf)" d="m758.38,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0b60c2" id="svg_102"/>
+    </g>
+    <g id="patch_100">
+     <path clip-path="url(#p1f18d3ebdf)" d="m762.86,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0c60c3" id="svg_103"/>
+    </g>
+    <g id="patch_101">
+     <path clip-path="url(#p1f18d3ebdf)" d="m767.34,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0c60c3" id="svg_104"/>
+    </g>
+    <g id="patch_102">
+     <path clip-path="url(#p1f18d3ebdf)" d="m771.82,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0c61c4" id="svg_105"/>
+    </g>
+    <g id="patch_103">
+     <path clip-path="url(#p1f18d3ebdf)" d="m776.3,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0c61c4" id="svg_106"/>
+    </g>
+    <g id="patch_104">
+     <path clip-path="url(#p1f18d3ebdf)" d="m780.78,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0d61c5" id="svg_107"/>
+    </g>
+    <g id="patch_105">
+     <path clip-path="url(#p1f18d3ebdf)" d="m785.26,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0d62c5" id="svg_108"/>
+    </g>
+    <g id="patch_106">
+     <path clip-path="url(#p1f18d3ebdf)" d="m789.74,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0d62c6" id="svg_109"/>
+    </g>
+    <g id="patch_107">
+     <path clip-path="url(#p1f18d3ebdf)" d="m794.22,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0e62c7" id="svg_110"/>
+    </g>
+    <g id="patch_108">
+     <path clip-path="url(#p1f18d3ebdf)" d="m798.7,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0e63c7" id="svg_111"/>
+    </g>
+    <g id="patch_109">
+     <path clip-path="url(#p1f18d3ebdf)" d="m803.18,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0e63c8" id="svg_112"/>
+    </g>
+    <g id="patch_110">
+     <path clip-path="url(#p1f18d3ebdf)" d="m807.66,42.53l4.72,0l0,22.06l-4.72,0l0,-22.06z" fill="#0e63c8" id="svg_113"/>
+    </g>
+    <g id="patch_111">
+     <path clip-path="url(#p1f18d3ebdf)" d="m812.15,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0f63c9" id="svg_114"/>
+    </g>
+    <g id="patch_112">
+     <path clip-path="url(#p1f18d3ebdf)" d="m816.63,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0f64c9" id="svg_115"/>
+    </g>
+    <g id="patch_113">
+     <path clip-path="url(#p1f18d3ebdf)" d="m821.11,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#0f64ca" id="svg_116"/>
+    </g>
+    <g id="patch_114">
+     <path clip-path="url(#p1f18d3ebdf)" d="m825.59,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#1064cb" id="svg_117"/>
+    </g>
+    <g id="patch_115">
+     <path clip-path="url(#p1f18d3ebdf)" d="m830.07,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#1065cb" id="svg_118"/>
+    </g>
+    <g id="patch_116">
+     <path clip-path="url(#p1f18d3ebdf)" d="m834.55,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#1065cc" id="svg_119"/>
+    </g>
+    <g id="patch_117">
+     <path clip-path="url(#p1f18d3ebdf)" d="m839.03,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#1065cc" id="svg_120"/>
+    </g>
+    <g id="patch_118">
+     <path clip-path="url(#p1f18d3ebdf)" d="m843.51,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#1166cd" id="svg_121"/>
+    </g>
+    <g id="patch_119">
+     <path clip-path="url(#p1f18d3ebdf)" d="m847.99,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#1166cd" id="svg_122"/>
+    </g>
+    <g id="patch_120">
+     <path clip-path="url(#p1f18d3ebdf)" d="m852.47,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#1166ce" id="svg_123"/>
+    </g>
+    <g id="patch_121">
+     <path clip-path="url(#p1f18d3ebdf)" d="m856.95,42.53l4.71,0l0,22.06l-4.71,0l0,-22.06z" fill="#1267cf" id="svg_124"/>
+    </g>
+    <g id="patch_122" transform="matrix(1.04017 0 0 1 -6.63551 0)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m21.82,95.38l142.36,0q0,0 0,0l0,58.82q0,0 0,0l-142.36,0q0,0 0,0l0,-58.82q0,0 0,0z" fill="#ffffff" id="svg_125" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_123" transform="matrix(1 0 0 1 0 0)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m15.82,180.4l149.36,0q0,0 0,0l0,58.82q0,0 0,0l-149.36,0q0,0 0,0l0,-58.82q0,0 0,0z" fill="#ffffff" id="svg_126" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_124" transform="matrix(1 0 0 1 0 0)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m15.82,265.42l149.36,0q0,0 0,0l0,58.83q0,0 0,0l-149.36,0q0,0 0,0l0,-58.83q0,0 0,0z" fill="#ffffff" id="svg_127" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_125">
+     <path clip-path="url(#p1f18d3ebdf)" d="m15.82,350.44l149.36,0q0,0 0,0l0,58.83q0,0 0,0l-149.36,0q0,0 0,0l0,-58.83q0,0 0,0z" fill="#ffffff" id="svg_128" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_126" transform="translate(194.238 69.7364) scale(1 1.02625) translate(-194.238 -69.7364) matrix(1.2197 0 0 1.12208 -62.2886 -13.0827)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m211.14,74.7l144.76,0q0,0 0,0l0,32.17q0,0 0,0l-144.76,0q0,0 0,0l0,-32.17q0,0 0,0z" fill="#ffffff" id="svg_129" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_127">
+     <path clip-path="url(#p1f18d3ebdf)" d="m211.14,120.65l144.76,0q0,0 0,0l0,27.58q0,0 0,0l-144.76,0q0,0 0,0l0,-27.58q0,0 0,0z" fill="#ffffff" id="svg_130" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_128" transform="translate(211.14 210.73) scale(1 1.09066) translate(-211.14 -210.73)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m211.14,166.61l144.76,0q0,0 0,0l0,44.12q0,0 0,0l-144.76,0q0,0 0,0l0,-44.12q0,0 0,0z" fill="#ffffff" id="svg_131" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_129" transform="translate(195.232 219.497) scale(1.05068 1) translate(-195.232 -219.497) matrix(1.21287 0 0 1.32718 -59.8541 -79.9245)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m211.14,226.36l144.76,0q0,0 0,0l0,35.84q0,0 0,0l-144.76,0q0,0 0,0l0,-35.84q0,0 0,0z" fill="#eaf6e4" id="svg_132" stroke="#4d8e45" stroke-width="2"/>
+    </g>
+    <g id="patch_130">
+     <path clip-path="url(#p1f18d3ebdf)" d="m211.14,281.5l144.76,0q0,0 0,0l0,26.66q0,0 0,0l-144.76,0q0,0 0,0l0,-26.66q0,0 0,0z" fill="#ffffff" id="svg_133" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_131">
+     <path clip-path="url(#p1f18d3ebdf)" d="m211.14,327.46l144.76,0q0,0 0,0l0,45.96q0,0 0,0l-144.76,0q0,0 0,0l0,-45.96q0,0 0,0z" fill="#ffffff" id="svg_134" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_132" transform="matrix(1 0 0 1 0 0)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m205.14,384.91l156.76,0q0,0 0,0l0,43.66q0,0 0,0l-156.76,0q0,0 0,0l0,-43.66q0,0 0,0z" fill="#ffffff" id="svg_135" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_133" transform="translate(404.86 73.7) scale(0.97444 0.900023) translate(-404.86 -73.7) matrix(0.979759 0 0 1.01176 12.134 -0.878614)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m401.86,74.7l197.62,0q0,0 0,0l0,255.06q0,0 0,0l-197.62,0q0,0 0,0l0,-255.06q0,0 0,0z" fill="#ffffff" id="svg_136" stroke="#1d5fbf" stroke-dasharray="18,16" stroke-dashoffset="0" stroke-width="2"/>
+    </g>
+    <g id="patch_134">
+     <path clip-path="url(#p1f18d3ebdf)" d="m420.24,104.57l160.85,0q0,0 0,0l0,18.38q0,0 0,0l-160.85,0q0,0 0,0l0,-18.38q0,0 0,0z" fill="#ffffff" id="svg_137" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_135">
+     <path clip-path="url(#p1f18d3ebdf)" d="m420.24,129.85l160.85,0q0,0 0,0l0,18.38q0,0 0,0l-160.85,0q0,0 0,0l0,-18.38q0,0 0,0z" fill="#ffffff" id="svg_138" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_136">
+     <path clip-path="url(#p1f18d3ebdf)" d="m420.24,155.12l160.85,0q0,0 0,0l0,18.38q0,0 0,0l-160.85,0q0,0 0,0l0,-18.38q0,0 0,0z" fill="#ffffff" id="svg_139" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_137">
+     <path clip-path="url(#p1f18d3ebdf)" d="m420.24,180.4l160.85,0q0,0 0,0l0,18.38q0,0 0,0l-160.85,0q0,0 0,0l0,-18.38q0,0 0,0z" fill="#ffffff" id="svg_140" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_138">
+     <path clip-path="url(#p1f18d3ebdf)" d="m420.24,205.67l160.85,0q0,0 0,0l0,18.39q0,0 0,0l-160.85,0q0,0 0,0l0,-18.39q0,0 0,0z" fill="#ffffff" id="svg_141" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_139">
+     <path clip-path="url(#p1f18d3ebdf)" d="m420.24,230.95l160.85,0q0,0 0,0l0,18.38q0,0 0,0l-160.85,0q0,0 0,0l0,-18.38q0,0 0,0z" fill="#ffffff" id="svg_142" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_140">
+     <path clip-path="url(#p1f18d3ebdf)" d="m420.24,256.23l160.85,0q0,0 0,0l0,18.38q0,0 0,0l-160.85,0q0,0 0,0l0,-18.38q0,0 0,0z" fill="#ffffff" id="svg_143" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_141">
+     <path clip-path="url(#p1f18d3ebdf)" d="m420.24,281.5l160.85,0q0,0 0,0l0,18.39q0,0 0,0l-160.85,0q0,0 0,0l0,-18.39q0,0 0,0z" fill="#ffffff" id="svg_144" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_142" transform="translate(-7 -17) matrix(1.02949 0 0 1.20576 -14.3139 -79.7815)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m417.95,364.23l101.1,0q0,0 0,0l0,27.57q0,0 0,0l-101.1,0q0,0 0,0l0,-27.57q0,0 0,0z" fill="#ffffff" id="svg_145" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_143" transform="translate(27 137) matrix(1 0 0 1.14509 -26.63 -212.644)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m546.63,364.23l96.51,0q0,0 0,0l0,27.57q0,0 0,0l-96.51,0q0,0 0,0l0,-27.57q0,0 0,0z" fill="#eaf6e4" id="svg_146" stroke="#4d8e45" stroke-width="2"/>
+    </g>
+    <g id="patch_144" transform="translate(693.69 99.97) scale(1 1.07254) translate(-693.69 -99.97)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m693.69,72.4l153.96,0q0,0 0,0l0,27.57q0,0 0,0l-153.96,0q0,0 0,0l0,-27.57q0,0 0,0z" fill="#ffffff" id="svg_147" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_145" transform="translate(692.69 113.36) scale(1 1.0646) translate(-692.69 -113.36) translate(693.69 158.8) matrix(1 0 0 1.09891 -693.69 -174.507)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m693.69,118.36l153.96,0q0,0 0,0l0,40.44q0,0 0,0l-153.96,0q0,0 0,0l0,-40.44q0,0 0,0z" fill="#ffffff" id="svg_148" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_146" transform="translate(856.65 174.8) matrix(1.09687 0 0 1 -930.804 -174.8)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m693.69,175.8l153.96,0q0,0 0,0l0,35.85q0,0 0,0l-153.96,0q0,0 0,0l0,-35.85q0,0 0,0z" fill="#eaf6e4" id="svg_149" stroke="#4d8e45" stroke-width="2"/>
+    </g>
+    <g id="patch_147">
+     <path clip-path="url(#p1f18d3ebdf)" d="m689.09,235.55l165.45,0q0,0 0,0l0,133.27q0,0 0,0l-165.45,0q0,0 0,0l0,-133.27q0,0 0,0z" fill="#ffffff" id="svg_150" stroke="#1d5fbf" stroke-dasharray="18,16" stroke-dashoffset="0" stroke-width="2"/>
+    </g>
+    <g id="patch_148">
+     <path clip-path="url(#p1f18d3ebdf)" d="m702.88,260.82l137.87,0q0,0 0,0l0,14.71q0,0 0,0l-137.87,0q0,0 0,0l0,-14.71q0,0 0,0z" fill="#ffffff" id="svg_151" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_149">
+     <path clip-path="url(#p1f18d3ebdf)" d="m702.88,280.59l137.87,0q0,0 0,0l0,14.7q0,0 0,0l-137.87,0q0,0 0,0l0,-14.7q0,0 0,0z" fill="#ffffff" id="svg_152" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_150">
+     <path clip-path="url(#p1f18d3ebdf)" d="m702.88,300.35l137.87,0q0,0 0,0l0,14.7q0,0 0,0l-137.87,0q0,0 0,0l0,-14.7q0,0 0,0z" fill="#ffffff" id="svg_153" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_151">
+     <path clip-path="url(#p1f18d3ebdf)" d="m702.88,320.11l137.87,0q0,0 0,0l0,14.71q0,0 0,0l-137.87,0q0,0 0,0l0,-14.71q0,0 0,0z" fill="#ffffff" id="svg_154" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_152">
+     <path clip-path="url(#p1f18d3ebdf)" d="m702.88,339.87l137.87,0q0,0 0,0l0,14.71q0,0 0,0l-137.87,0q0,0 0,0l0,-14.71q0,0 0,0z" fill="#ffffff" id="svg_155" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_154">
+     <path clip-path="url(#p1f18d3ebdf)" d="m52.58,446.95l772.09,0q0,0 0,0l0,20.68q0,0 0,0l-772.09,0q0,0 0,0l0,-20.68q0,0 0,0z" fill="#f8fbff" id="svg_157" stroke="#9aa7b7" stroke-width="1.8"/>
+    </g>
+    <g id="text_1">
+     <text fill="#113a77" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="22px" font-weight="700" id="svg_158" text-anchor="middle" transform="rotate(-0 438.626468 29.282424)" x="438.63" y="29.28">RL-CDE 双层架构总览</text>
+    </g>
+    <g id="text_2">
+     <text fill="#ffffff" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="15px" font-weight="700" id="svg_159" text-anchor="middle" transform="rotate(-0 92.796681 57.686604)" x="92.8" y="57.69">1. 输入与任务集</text>
+    </g>
+    <g id="text_3">
+     <text fill="#ffffff" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="15px" font-weight="700" id="svg_160" text-anchor="middle" transform="rotate(-0 424.839234 57.686604)" x="424.84" y="57.69">2. 训练阶段</text>
+    </g>
+    <g id="text_4">
+     <text fill="#ffffff" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="15px" font-weight="700" id="svg_161" text-anchor="middle" transform="rotate(-0 771.817957 57.686604)" x="771.82" y="57.69">3. 部署评估阶段</text>
+    </g>
+    <g id="text_5" transform="matrix(1 0 0 1 0 0)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="14" font-weight="700" id="svg_162" text-anchor="middle" x="84.26" y="113.48">约束优化任务集 T</text>
+    </g>
+    <g id="text_6" transform="matrix(1 0 0 1 0 0) translate(9 1)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_163" text-anchor="middle" transform="rotate(-0 73.264766 128.278659)" x="73.26" y="128.28">目标函数、约束条件</text>
+    </g>
+    <g id="text_7" transform="matrix(1 0 0 1 0 0)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11.09" id="svg_164" text-anchor="middle" x="82.26" y="144.47">变量边界、参考最优值等</text>
+    </g>
+    <g id="text_8" transform="matrix(1 0 0 1 0 0)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="14" font-weight="700" id="svg_165" text-anchor="middle" x="83.26" y="197.5">动作空间 A</text>
+    </g>
+    <g id="text_9" transform="matrix(1 0 0 1 0 0) translate(18 1)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_166" text-anchor="middle" transform="rotate(-0 73.264766 213.299935)" x="73.26" y="213.3">baseline / explore / repair</text>
+    </g>
+    <g id="text_10" transform="matrix(1 0 0 1 0 0)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11" id="svg_167" text-anchor="middle" x="87.26" y="228.52">refine / stable_refine</text>
+    </g>
+    <g id="text_11" transform="matrix(1 0 0 1 0 0)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="14" font-weight="700" id="svg_168" text-anchor="middle" x="80.26" y="283.52">共享 Q 表</text>
+    </g>
+    <g id="text_12" transform="matrix(1 0 0 1 0 0) translate(14 0)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_169" text-anchor="middle" x="73.26" y="298.32">Q(s, a) 状态-动作价值</text>
+    </g>
+    <g id="text_13" transform="matrix(1 0 0 1 0 0) translate(15 6)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_170" text-anchor="middle" transform="rotate(-0 73.264766 307.512701)" x="73.26" y="307.51">跨任务共享控制经验</text>
+    </g>
+    <g id="text_14" transform="translate(14 -1)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="14px" font-weight="700" id="svg_171" text-anchor="middle" transform="rotate(-0 73.264766 368.543128)" x="73.26" y="368.54">CDE 参数接口</text>
+    </g>
+    <g id="text_15" transform="matrix(1 0 0 1 0 0)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11" id="svg_172" text-anchor="middle" x="86.26" y="383.34">F、CR、局部搜索</text>
+    </g>
+    <g id="text_16" transform="matrix(1 0 0 1 0 0) translate(13 5)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_173" text-anchor="middle" transform="rotate(-0 73.264766 392.732493)" x="73.26" y="392.73">约束修复、epsilon-level</text>
+    </g>
+    <g id="text_17" transform="translate(196.217 72.0054) scale(1 1.09759) translate(-196.217 -72.0054) translate(197.217 73.171) matrix(1 0 0 0.877042 -197.217 -64.174)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="12px" id="svg_174" transform="translate(249.262897 85.740902)">2.1 任务采样</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="12px" id="svg_175" transform="translate(197.216647 102.350402)">difficulty_weighted / balanced</text>
+    </g>
+    <g id="text_18">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="12px" id="svg_176" text-anchor="middle" transform="rotate(-0 283.520085 137.745539)" x="283.52" y="137.75">2.2 初始化种群 P0</text>
+    </g>
+    <g id="text_19">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_177" transform="translate(240.394929 176.655029)">2.3 状态编码 st：</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_178" transform="translate(217.520085 191.699935)">进度、可行率、改进、违约</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_179" transform="translate(256.020085 206.744841)">任务元信息</text>
+    </g>
+    <g id="text_20" transform="translate(-4 -2) translate(9 2)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="12px" id="svg_180" transform="translate(196.974772 239.535961)">2.4 epsilon-greedy 选择动作 at</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="12px" id="svg_181" transform="translate(234.85446 256.017961)">基于 Q 表 Q(st, a)</text>
+    </g>
+    <g id="text_21">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="12px" id="svg_182" text-anchor="middle" transform="rotate(-0 283.520085 298.137028)" x="283.52" y="298.14">2.5 CDE 单代进化</text>
+    </g>
+    <g id="text_22">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_183" transform="translate(229.669069 338.425242)">2.6 阶段感知奖励 rt：</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_184" transform="translate(226.47821 353.470148)">目标改进 + 违约下降 +</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_185" transform="translate(226.685319 368.515054)">可行率提升 + 档案改进</text>
+    </g>
+    <g id="text_23">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_186" transform="translate(205.810241 402.40713)">2.7 按 reward_update_interval</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_187" transform="translate(242.782272 417.525942)">窗口化更新 Q 表</text>
+    </g>
+    <g id="text_24">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="14px" id="svg_188" text-anchor="middle" transform="rotate(-0 500.669021 92.338873)" x="500.67" y="92.34">2.5 CDE 单代进化子流程</text>
+    </g>
+    <g id="text_25">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="10px" id="svg_189" text-anchor="middle" transform="rotate(-0 500.669021 116.513906)" x="500.67" y="116.51">2.5.1  精英选择</text>
+    </g>
+    <g id="text_26">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="10px" id="svg_190" text-anchor="middle" transform="rotate(-0 500.669021 141.790502)" x="500.67" y="141.79">2.5.2  差分变异</text>
+    </g>
+    <g id="text_27">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="10px" id="svg_191" text-anchor="middle" transform="rotate(-0 500.669021 167.067098)" x="500.67" y="167.07">2.5.3  二项式交叉</text>
+    </g>
+    <g id="text_28">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="10px" id="svg_192" text-anchor="middle" transform="rotate(-0 500.669021 192.343693)" x="500.67" y="192.34">2.5.4  局部高斯扰动</text>
+    </g>
+    <g id="text_29">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="10px" id="svg_193" text-anchor="middle" transform="rotate(-0 500.669021 217.620289)" x="500.67" y="217.62">2.5.5  边界截断</text>
+    </g>
+    <g id="text_30">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="10px" id="svg_194" text-anchor="middle" transform="rotate(-0 500.669021 242.896885)" x="500.67" y="242.9">2.5.6  方向性约束修复</text>
+    </g>
+    <g id="text_31">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="10px" id="svg_195" text-anchor="middle" transform="rotate(-0 500.669021 268.358637)" x="500.67" y="268.36">2.5.7  epsilon-level 可行优先替换</text>
+    </g>
+    <g id="text_32">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="10px" id="svg_196" text-anchor="middle" transform="rotate(-0 500.669021 293.450076)" x="500.67" y="293.45">2.5.8  严格 best-so-far 档案</text>
+    </g>
+    <g id="text_33" transform="translate(-8 -17)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_197" transform="translate(417.540449 373.661382)">2.8 验证 checkpoint</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_198" transform="translate(422.149277 388.706288)">固定轮次/时间间隔</text>
+    </g>
+    <g id="text_34" transform="matrix(1 0 0 1 0 0) matrix(1 0 0 1 0 -18)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_199" transform="translate(550.241553 373.522163)">2.9 选择最佳 Q 表</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_200" transform="translate(556.381787 388.567069)">保证集性能最优</text>
+    </g>
+    <g id="text_35">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_201" transform="translate(737.028787 81.692376)">3.1 冻结 Q 表</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_202" transform="translate(707.931208 96.737282)">使用验证选定的最佳 Q 表</text>
+    </g>
+    <g id="text_36">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_203" transform="translate(733.043865 126.561412)">3.2 状态编码 st</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_204" transform="translate(704.669021 141.606318)">进度、可行率、改进、违约</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_205" transform="translate(743.169021 156.651224)">任务元信息</text>
+    </g>
+    <g id="text_37">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_206" transform="translate(728.266599 188.923082)">3.3 安全动作选择</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_207" transform="translate(688.959646 204.523832)">argmax Q + 近邻估计/回退/掩码</text>
+    </g>
+    <g id="text_38">
+     <text fill="#113a77" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="13px" font-weight="700" id="svg_208" text-anchor="middle" transform="rotate(-0 771.817957 250.616674)" x="771.82" y="250.62">3.x 安全保护模块</text>
+    </g>
+    <g id="text_39">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="9px" id="svg_209" text-anchor="middle" transform="rotate(-0 771.817957 270.655537)" x="771.82" y="270.66">3.x.1  近邻状态估计</text>
+    </g>
+    <g id="text_40">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="9px" id="svg_210" text-anchor="middle" transform="rotate(-0 771.817957 290.417239)" x="771.82" y="290.42">3.x.2  未知状态安全回退</text>
+    </g>
+    <g id="text_41">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="9px" id="svg_211" text-anchor="middle" transform="rotate(-0 771.817957 310.178941)" x="771.82" y="310.18">3.x.3  低置信 Q 保护</text>
+    </g>
+    <g id="text_42">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="9px" id="svg_212" text-anchor="middle" transform="rotate(-0 771.817957 329.940643)" x="771.82" y="329.94">3.x.4  脆弱阶段动作掩码</text>
+    </g>
+    <g id="text_43">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="9px" id="svg_213" text-anchor="middle" transform="rotate(-0 771.817957 349.729064)" x="771.82" y="349.73">3.x.5  negative transfer guard</text>
+    </g>
+    <g id="text_45" transform="matrix(1 0 0 1 0 0)">
+     <text fill="#113a77" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="12px" font-weight="700" id="svg_216" text-anchor="middle" transform="rotate(-0 438.626468 460.825352)" x="438.63" y="460.83">双层架构：上层共享 RL 控制器通过 Q-learning 跨任务调度 CDE 参数；下层独立 CDE 内核执行进化搜索。</text>
+    </g>
+    <g id="line2d_3" transform="translate(0 5)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m283.29,106.87l0,4.59" fill="none" id="svg_217" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_4">
+     <path clip-path="url(#p1f18d3ebdf)" d="m283.29,148.23l0,9.19" fill="none" id="svg_218" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_5">
+     <path clip-path="url(#p1f18d3ebdf)" d="m283.29,210.73l0,6.43" fill="none" id="svg_219" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_6">
+     <path clip-path="url(#p1f18d3ebdf)" d="m283.29,262.2l0,10.11" fill="none" id="svg_220" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_7">
+     <path clip-path="url(#p1f18d3ebdf)" d="m283.29,308.16l0,10.11" fill="none" id="svg_221" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_8">
+     <path clip-path="url(#p1f18d3ebdf)" d="m283.29,373.42l0,2.3" fill="none" id="svg_222" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_9">
+     <path clip-path="url(#p1f18d3ebdf)" d="m202.86,405.59l-13.32,0" fill="none" id="svg_223" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.2"/>
+    </g>
+    <g id="line2d_10">
+     <path clip-path="url(#p1f18d3ebdf)" d="m189.54,405.59l0,-214.62" fill="none" id="svg_224" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.2"/>
+    </g>
+    <g id="line2d_11">
+     <path clip-path="url(#p1f18d3ebdf)" d="m189.54,190.97l17,0" fill="none" id="svg_225" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.2"/>
+    </g>
+    <g id="line2d_12">
+     <path clip-path="url(#p1f18d3ebdf)" d="m500.67,122.95l0,1.84" fill="none" id="svg_226" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_13">
+     <path clip-path="url(#p1f18d3ebdf)" d="m500.67,148.23l0,1.84" fill="none" id="svg_227" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_14">
+     <path clip-path="url(#p1f18d3ebdf)" d="m500.67,173.5l0,1.84" fill="none" id="svg_228" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_15">
+     <path clip-path="url(#p1f18d3ebdf)" d="m500.67,198.78l0,1.84" fill="none" id="svg_229" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_16">
+     <path clip-path="url(#p1f18d3ebdf)" d="m500.67,224.06l0,1.84" fill="none" id="svg_230" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_17">
+     <path clip-path="url(#p1f18d3ebdf)" d="m500.67,249.33l0,1.84" fill="none" id="svg_231" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_18">
+     <path clip-path="url(#p1f18d3ebdf)" d="m500.67,274.61l0,1.84" fill="none" id="svg_232" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_19">
+     <path clip-path="url(#p1f18d3ebdf)" d="m355.9,294.83l41.36,0" fill="none" id="svg_233" stroke="#1d5fbf" stroke-dasharray="17.6,17.6" stroke-dashoffset="0" stroke-linecap="round" stroke-width="2.2"/>
+    </g>
+    <g id="line2d_20" transform="translate(365.826 404.59) scale(0.733435 1.63186) translate(-365.826 -404.59) translate(365.729 404.59) matrix(0.743342 0 0 0.817882 -263.458 -333.477)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m355.9,406.51l57.87,-26.58" fill="none" id="svg_234" stroke="#1d5fbf" stroke-dasharray="17.6,17.6" stroke-dashoffset="0" stroke-linecap="round" stroke-width="2.2"/>
+    </g>
+    <g id="line2d_21" transform="translate(515 359) matrix(1 0 0 1 -519.05 -378.02)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m519.05,378.02l22.98,0" fill="none" id="svg_235" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_22">
+     <path clip-path="url(#p1f18d3ebdf)" d="m770.44,99.97l0,9.19" fill="none" id="svg_236" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_23" transform="translate(769.44 173.465) scale(1 0.742274) translate(-769.44 -173.465) translate(771.44 157.8) matrix(1 0 0 1.73116 -771.44 -273.763)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m770.44,158.8l0,7.81" fill="none" id="svg_237" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_24">
+     <path clip-path="url(#p1f18d3ebdf)" d="m770.44,211.65l0,14.71" fill="none" id="svg_238" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_25">
+     <path clip-path="url(#p1f18d3ebdf)" d="m770.44,368.82l0,13.79" fill="none" id="svg_239" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_26" transform="translate(643.14 378.02) scale(0.742046 0.684667) translate(-643.14 -378.02)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m643.14,378.02l46.52,25.37" fill="none" id="svg_240" stroke="#1d5fbf" stroke-dasharray="17.6,17.6" stroke-dashoffset="0" stroke-linecap="round" stroke-width="2.2"/>
+    </g>
+    <g id="patch_155" transform="matrix(1 0 0 1 0 0) translate(0 3)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m283.29,116.06l-1.84,-4.6l3.68,0l-1.84,4.6z" fill="#1a1a1a" id="svg_241"/>
+    </g>
+    <g id="patch_156">
+     <path clip-path="url(#p1f18d3ebdf)" d="m283.29,162.02l-1.84,-4.6l3.68,0l-1.84,4.6z" fill="#1a1a1a" id="svg_242"/>
+    </g>
+    <g id="patch_157">
+     <path clip-path="url(#p1f18d3ebdf)" d="m283.29,221.76l-1.84,-4.6l3.68,0l-1.84,4.6z" fill="#1a1a1a" id="svg_243"/>
+    </g>
+    <g id="patch_158">
+     <path clip-path="url(#p1f18d3ebdf)" d="m283.29,276.91l-1.84,-4.6l3.68,0l-1.84,4.6z" fill="#1a1a1a" id="svg_244"/>
+    </g>
+    <g id="patch_159">
+     <path clip-path="url(#p1f18d3ebdf)" d="m283.29,322.87l-1.84,-4.6l3.68,0l-1.84,4.6z" fill="#1a1a1a" id="svg_245"/>
+    </g>
+    <g id="patch_160">
+     <path clip-path="url(#p1f18d3ebdf)" d="m283.29,380.31l-1.84,-4.59l3.68,0l-1.84,4.59z" fill="#1a1a1a" id="svg_246"/>
+    </g>
+    <g id="patch_161">
+     <path clip-path="url(#p1f18d3ebdf)" d="m211.14,190.97l-4.6,1.84l0,-3.68l4.6,1.84z" fill="#1a1a1a" id="svg_247"/>
+    </g>
+    <g id="patch_162">
+     <path clip-path="url(#p1f18d3ebdf)" d="m500.67,128.47l-1.38,-3.68l2.76,0l-1.38,3.68z" fill="#1a1a1a" id="svg_248"/>
+    </g>
+    <g id="patch_163">
+     <path clip-path="url(#p1f18d3ebdf)" d="m500.67,153.74l-1.38,-3.67l2.76,0l-1.38,3.67z" fill="#1a1a1a" id="svg_249"/>
+    </g>
+    <g id="patch_164">
+     <path clip-path="url(#p1f18d3ebdf)" d="m500.67,179.02l-1.38,-3.68l2.76,0l-1.38,3.68z" fill="#1a1a1a" id="svg_250"/>
+    </g>
+    <g id="patch_165">
+     <path clip-path="url(#p1f18d3ebdf)" d="m500.67,204.3l-1.38,-3.68l2.76,0l-1.38,3.68z" fill="#1a1a1a" id="svg_251"/>
+    </g>
+    <g id="patch_166">
+     <path clip-path="url(#p1f18d3ebdf)" d="m500.67,229.57l-1.38,-3.67l2.76,0l-1.38,3.67z" fill="#1a1a1a" id="svg_252"/>
+    </g>
+    <g id="patch_167">
+     <path clip-path="url(#p1f18d3ebdf)" d="m500.67,254.85l-1.38,-3.68l2.76,0l-1.38,3.68z" fill="#1a1a1a" id="svg_253"/>
+    </g>
+    <g id="patch_168">
+     <path clip-path="url(#p1f18d3ebdf)" d="m500.67,280.13l-1.38,-3.68l2.76,0l-1.38,3.68z" fill="#1a1a1a" id="svg_254"/>
+    </g>
+    <g id="patch_169">
+     <path clip-path="url(#p1f18d3ebdf)" d="m401.86,294.83l-4.6,1.84l0,-3.68l4.6,1.84z" fill="#1d5fbf" id="svg_255"/>
+    </g>
+    <g id="patch_170" transform="translate(404 364) matrix(1.14759 0 0 1 -480.272 -377.02)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m417.95,378.02l-3.41,3.58l-1.54,-3.34l4.95,-0.24z" fill="#1d5fbf" id="svg_256"/>
+    </g>
+    <g id="patch_171" transform="translate(-1 -19)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m546.63,378.02l-4.6,1.83l0,-3.67l4.6,1.84z" fill="#1a1a1a" id="svg_257"/>
+    </g>
+    <g id="patch_172">
+     <path clip-path="url(#p1f18d3ebdf)" d="m770.44,113.76l-1.84,-4.6l3.68,0l-1.84,4.6z" fill="#1a1a1a" id="svg_258"/>
+    </g>
+    <g id="patch_173" transform="matrix(1 0 0 1 0 0) translate(0 5)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m770.44,171.21l-1.84,-4.6l3.68,0l-1.84,4.6z" fill="#1a1a1a" id="svg_259"/>
+    </g>
+    <g id="patch_174">
+     <path clip-path="url(#p1f18d3ebdf)" d="m770.44,230.95l-1.84,-4.59l3.68,0l-1.84,4.59z" fill="#1a1a1a" id="svg_260"/>
+    </g>
+    <g id="patch_175">
+     <path clip-path="url(#p1f18d3ebdf)" d="m770.44,387.21l-1.84,-4.6l3.68,0l-1.84,4.6z" fill="#1a1a1a" id="svg_261"/>
+    </g>
+    <g id="patch_176" transform="translate(-7 -6) rotate(0.568955 691.235 403.685)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m693.69,405.59l-4.91,-0.59l1.76,-3.22l3.15,3.81z" fill="#1d5fbf" id="svg_262"/>
+    </g>
+    <g id="svg_263" transform="matrix(1 0 0 1 0 0) translate(877.091 400.698) scale(1.053 1) translate(-877.091 -400.698) translate(688.367 400.698) matrix(1.21245 0 0 1 -840.008 -174.8)">
+     <path clip-path="url(#p1f18d3ebdf)" d="m693.69,175.8l153.96,0q0,0 0,0l0,35.85q0,0 0,0l-153.96,0q0,0 0,0l0,-35.85q0,0 0,0z" fill="#eaf6e4" id="svg_264" stroke="#4d8e45" stroke-width="2"/>
+    </g>
+    <g id="text_44" transform="translate(682.511 405.925) scale(1 1.07702) translate(-682.511 -405.925) translate(51 -103) matrix(0.893251 0 0 0.751864 40.6869 212.925)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="12px" id="svg_214" transform="translate(717.262897 407.581779)">3.4 测试任务结果：</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="12px" id="svg_215" transform="translate(662.551335 423.994404)">收敛曲线、PIR、STR/NTR、显著性检验</text>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

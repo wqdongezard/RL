@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  <rect x="0" y="0" width="1280" height="70" fill="#003366" />
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000" />
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">评价指标体系</text>
+
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC" />
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC" />
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">四类指标覆盖可行性、解质量、迁移效果、统计显著性</text>
+
+  
+  <g id="metricCards">
+    
+    <path fill="#F5F7FA" stroke="#003366" stroke-width="1" d="M48,140 H317 A8,8 0 0 1 325,148 V637 A8,8 0 0 1 317,645 H48 A8,8 0 0 1 40,637 V148 A8,8 0 0 1 48,140 Z" />
+    <path fill="#003366" d="M48,140 H317 A8,8 0 0 1 325,148 V177 A8,8 0 0 1 317,185 H48 A8,8 0 0 1 40,177 V148 A8,8 0 0 1 48,140 Z" />
+    <rect x="40" y="165" width="285" height="20" fill="#003366" />
+    <text x="182" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">可行性指标</text>
+    <text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="60" y="215" font-weight="bold">FR（可行率）</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="60" y="235">独立重复运行获得可行</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="60" y="251">最终最优解的概率</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="60" y="276" font-weight="bold">末代种群可行率</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="60" y="296">最终群体中已进入可行</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="60" y="312">域的个体比例</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="60" y="337" font-weight="bold">平均最优违约度</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="60" y="357">最终最优个体距离可行</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="60" y="373">域的平均程度</text><text x="182" y="430" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">优势方向：FR↑ 可行率↑ 违约↓</text>
+
+    
+    <path fill="#F5F7FA" stroke="#0066CC" stroke-width="1" d="M348,140 H617 A8,8 0 0 1 625,148 V637 A8,8 0 0 1 617,645 H348 A8,8 0 0 1 340,637 V148 A8,8 0 0 1 348,140 Z" />
+    <path fill="#0066CC" d="M348,140 H617 A8,8 0 0 1 625,148 V177 A8,8 0 0 1 617,185 H348 A8,8 0 0 1 340,177 V148 A8,8 0 0 1 348,140 Z" />
+    <rect x="340" y="165" width="285" height="20" fill="#0066CC" />
+    <text x="482" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">解质量指标</text>
+    <text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="360" y="215" font-weight="bold">平均最终评分</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="360" y="235">统一评分函数，联合比较</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="360" y="251">可行与违约两类情形</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="360" y="276" font-weight="bold">相对误差 (RE)</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="360" y="296">最终可行解与参考最优值</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="360" y="312">之间的差距</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="360" y="337" font-weight="bold">收敛曲线</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="360" y="357">当代最优 + 历史累计最优</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="360" y="373">双视角收敛分析</text><text x="482" y="430" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">优势方向：评分↓ RE↓</text>
+
+    
+    <path fill="#F5F7FA" stroke="#CC0000" stroke-width="1" d="M648,140 H917 A8,8 0 0 1 925,148 V637 A8,8 0 0 1 917,645 H648 A8,8 0 0 1 640,637 V148 A8,8 0 0 1 648,140 Z" />
+    <path fill="#CC0000" d="M648,140 H917 A8,8 0 0 1 925,148 V177 A8,8 0 0 1 917,185 H648 A8,8 0 0 1 640,177 V148 A8,8 0 0 1 648,140 Z" />
+    <rect x="640" y="165" width="285" height="20" fill="#CC0000" />
+    <text x="782" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">迁移效果指标</text>
+    <text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="660" y="215" font-weight="bold">PIR（性能提升率）</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="660" y="235">RL-CDE 相对 CDE 的</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="660" y="251">任务级相对收益</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="660" y="276" font-weight="bold">STR（成功迁移率）</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="660" y="296">正向迁移任务比例</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="660" y="321" font-weight="bold">NTR（负迁移率）</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="660" y="341">退化任务比例</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="660" y="366" font-weight="bold">RTS（稳健迁移分数）</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="660" y="386">综合正迁移广度、幅度</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="660" y="402">和安全性</text><text x="782" y="430" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">优势方向：PIR↑ STR↑ NTR↓ RTS↑</text>
+
+    
+    <path fill="#F5F7FA" stroke="#28A745" stroke-width="1" d="M948,140 H1232 A8,8 0 0 1 1240,148 V637 A8,8 0 0 1 1232,645 H948 A8,8 0 0 1 940,637 V148 A8,8 0 0 1 948,140 Z" />
+    <path fill="#28A745" d="M948,140 H1232 A8,8 0 0 1 1240,148 V177 A8,8 0 0 1 1232,185 H948 A8,8 0 0 1 940,177 V148 A8,8 0 0 1 948,140 Z" />
+    <rect x="940" y="165" width="300" height="20" fill="#28A745" />
+    <text x="1090" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">统计显著性</text>
+    <text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="960" y="215" font-weight="bold">Wilcoxon signed-rank</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="960" y="235">配对非参数检验</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="960" y="251">p &lt; 0.05 判为显著</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="960" y="276" font-weight="bold">rank-biserial 效应量</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="960" y="296">取值 [-1, +1]，正负号</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="960" y="312">反映优势方向</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="960" y="337" font-weight="bold">bootstrap 置信区间</text><text font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle" fill="#333333" x="960" y="357">重采样估计指标稳定性</text><text x="1090" y="430" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">p↓ 效应量↑</text>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1" />
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第四章 实验评估指标与基准测试设计</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">14 / 25</text>
+</svg>

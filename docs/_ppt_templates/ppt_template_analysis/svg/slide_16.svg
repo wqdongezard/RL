@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><g id="shape-24577" data-name="标题 2" data-ph-type="title">
+<rect x="63.83" y="40.33" width="721.67" height="74.17" fill="none"/>
+</g>
+<g id="shape-24578" data-name="图片 5">
+<svg x="63.83" y="165.83" width="568" height="362.5" viewBox="-0.00188 0 1.00258 1" preserveAspectRatio="none"><image href="../assets/image11.jpeg" x="0" y="0" width="1" height="1" preserveAspectRatio="none"/></svg>
+</g>
+<g id="shape-24579" data-name="图片 6">
+<svg x="647.67" y="165.83" width="566.17" height="362.5" viewBox="-0.00017 0 1.00017 1" preserveAspectRatio="none"><image href="../assets/image12.jpeg" x="0" y="0" width="1" height="1" preserveAspectRatio="none"/></svg>
+</g>
+<g id="shape-4" data-name="Title 6">
+<rect x="63.5" y="541.67" width="1152.5" height="108.5" fill="none" stroke-width="0.333" stroke="none" stroke-dasharray="4 4"/>
+<text x="71.06" y="562.07" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="24" fill="#595959" letter-spacing="0.67"><tspan fill="#595959" font-size="24" letter-spacing="0.67">点击输入正文</tspan></text>
+</g>
+<g id="shape-18" data-name="日期占位符 17" data-ph-type="dt">
+<rect x="92.33" y="666.67" width="283.5" height="33.17" fill="none"/>
+<text x="101.93" y="691.87" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">2026/5/24</tspan></text>
+</g>
+<g id="shape-20" data-name="页脚占位符 19" data-ph-type="ftr">
+<rect x="432.17" y="666.67" width="415.67" height="33.17" fill="none"/>
+</g>
+<g id="shape-22" data-name="灯片编号占位符 21" data-ph-type="sldNum">
+<rect x="904" y="666.67" width="283.5" height="33.17" fill="none"/>
+<text x="913.6" y="691.87" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">16</tspan></text>
+</g>
+<g id="shape-8" data-name="日期占位符 3">
+<rect x="105.67" y="680" width="283.5" height="33.17" fill="none"/>
+<text x="115.27" y="705.2" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">2026/5/24</tspan></text>
+</g>
+<g id="shape-10" data-name="灯片编号占位符 17">
+<rect x="917.33" y="680" width="283.5" height="33.17" fill="none"/>
+<text x="926.93" y="701.25" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="18.67" fill="#000000"><tspan fill="#000000" font-size="18.67">16</tspan></text>
+</g></svg>

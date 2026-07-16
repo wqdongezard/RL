@@ -1,5 +1,5 @@
 experiment:
-  name: rl_mfea_cec2020_rwco_split_main_c_gain_guarded
+  name: rl_cde_cec2020_rwco_split_main_c_gain_guarded
   output_dir: outputs/cec2020_rwco_split_main_c_gain_guarded
   task_names: []
   # 显式拆分 C：基于已有 split A/B 的任务表现做收益导向轮换。

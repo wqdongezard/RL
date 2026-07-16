@@ -1,5 +1,5 @@
 experiment:
-  name: rl_mfea_cec2006_split_fixed_action_repair
+  name: rl_cde_cec2006_split_fixed_action_repair
   output_dir: outputs/cec2006_split_fixed_action_repair
   task_names: []
   train_task_names: [g01, g02, g03, g05, g07, g09, g11]
@@ -36,7 +36,7 @@ rl:
   include_baseline_action: true
 
   ablation:
-    mode: rl_mfea_fixed_action
+    mode: rl_cde_fixed_action
     fixed_action_index: null
     fixed_action_label: 约束修复优先
 

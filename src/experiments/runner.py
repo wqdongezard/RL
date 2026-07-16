@@ -9,12 +9,12 @@ from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
 
 import numpy as np
 
-from src.algorithms.base import MFEAAction
-from src.algorithms.mfea import MFEAConfig, MFEAOptimizer
-from src.algorithms.rl_mfea import (
+from src.algorithms.base import CDEAction
+from src.algorithms.cde import CDEConfig, CDEOptimizer
+from src.algorithms.rl_cde import (
     PolicyGuidanceConfig,
     RLAblationConfig,
-    RLMFEAOptimizer,
+    RLCDEOptimizer,
     RewardWeights,
 )
 from src.benchmarks.registry import KNOWN_OPTIMA, build_tasks
@@ -116,23 +116,23 @@ class EvaluationBundle:
 
 
 class ExperimentRunner:
-    """Run protocol-oriented MFEA vs RL-MFEA experiments."""
+    """Run protocol-oriented CDE vs RL-CDE experiments."""
 
-    challenger_label = 'RL-MFEA'
+    challenger_label = 'RL-CDE'
     _Q_LEARNING_MODES = {
-        'rl_mfea_full',
-        'rl_mfea_no_violation_reward',
-        'rl_mfea_no_feasibility_reward',
-        'rl_mfea_no_policy_guidance',
+        'rl_cde_full',
+        'rl_cde_no_violation_reward',
+        'rl_cde_no_feasibility_reward',
+        'rl_cde_no_policy_guidance',
     }
     _VALID_ABLATION_MODES = {
-        'baseline_mfea',
-        'rl_mfea_full',
-        'rl_mfea_heuristic_only',
-        'rl_mfea_no_violation_reward',
-        'rl_mfea_no_feasibility_reward',
-        'rl_mfea_no_policy_guidance',
-        'rl_mfea_fixed_action',
+        'baseline_cde',
+        'rl_cde_full',
+        'rl_cde_heuristic_only',
+        'rl_cde_no_violation_reward',
+        'rl_cde_no_feasibility_reward',
+        'rl_cde_no_policy_guidance',
+        'rl_cde_fixed_action',
     }
 
     def __init__(self, config: dict, config_path: str) -> None:
@@ -167,7 +167,7 @@ class ExperimentRunner:
         self.best_validation_q_table_path = self.output_dir / 'best_validation_q_table.json'
 
         infeasible_penalty = float(exp.get('infeasible_penalty', 1_000_000.0))
-        self.mfea_config = MFEAConfig(
+        self.cde_config = CDEConfig(
             pop_size=int(opt.get('pop_size', 80)),
             generations=int(opt.get('generations', 200)),
             elite_fraction=float(opt.get('elite_fraction', 0.2)),
@@ -179,7 +179,7 @@ class ExperimentRunner:
 
         self.logging_enabled = bool(log_cfg.get('enabled', True))
         self.log_generation_interval = int(
-            log_cfg.get('generation_interval', max(1, self.mfea_config.generations // 6))
+            log_cfg.get('generation_interval', max(1, self.cde_config.generations // 6))
         )
         self.show_training_progress = bool(log_cfg.get('show_training_progress', True))
         self.show_evaluation_progress = bool(log_cfg.get('show_evaluation_progress', True))
@@ -191,7 +191,7 @@ class ExperimentRunner:
         self.training_task_feedback_summary: dict[str, dict] = {}
 
         baseline_action = self._parse_action(opt.get('baseline_action', {}), default_label='baseline')
-        self.mfea_optimizer = MFEAOptimizer(self.mfea_config, baseline_action)
+        self.cde_optimizer = CDEOptimizer(self.cde_config, baseline_action)
 
         rl_actions = [
             self._parse_action(raw_action, default_label=f'a{idx}')
@@ -259,7 +259,7 @@ class ExperimentRunner:
         )
 
         ablation_cfg = rl.get('ablation', {})
-        self.ablation_mode = str(ablation_cfg.get('mode', 'rl_mfea_full')).strip().lower()
+        self.ablation_mode = str(ablation_cfg.get('mode', 'rl_cde_full')).strip().lower()
         if self.ablation_mode not in self._VALID_ABLATION_MODES:
             raise ValueError(f'Unsupported ablation mode: {self.ablation_mode}')
         fixed_action_index = self._resolve_fixed_action_index(ablation_cfg, actions)
@@ -270,8 +270,8 @@ class ExperimentRunner:
         reward_weights = self._apply_ablation_to_reward_weights(reward_weights)
         policy_guidance = self._apply_ablation_to_policy_guidance(policy_guidance)
 
-        self.rl_optimizer = RLMFEAOptimizer(
-            config=self.mfea_config,
+        self.rl_optimizer = RLCDEOptimizer(
+            config=self.cde_config,
             actions=actions,
             agent=self.agent,
             state_encoder=self.state_encoder,
@@ -389,7 +389,7 @@ class ExperimentRunner:
             negative_reward_weight=float(max(0.0, raw.get('negative_reward_weight', 1.50))),
         )
 
-    def _resolve_fixed_action_index(self, ablation_cfg: dict, actions: List[MFEAAction]) -> int | None:
+    def _resolve_fixed_action_index(self, ablation_cfg: dict, actions: List[CDEAction]) -> int | None:
         raw_index = ablation_cfg.get('fixed_action_index')
         if raw_index is not None:
             idx = int(raw_index)
@@ -405,15 +405,15 @@ class ExperimentRunner:
 
     def _apply_ablation_to_reward_weights(self, reward_weights: RewardWeights) -> RewardWeights:
         reward_weights = copy.deepcopy(reward_weights)
-        if self.ablation_mode == 'rl_mfea_no_violation_reward':
+        if self.ablation_mode == 'rl_cde_no_violation_reward':
             reward_weights.violation = 0.0
-        if self.ablation_mode == 'rl_mfea_no_feasibility_reward':
+        if self.ablation_mode == 'rl_cde_no_feasibility_reward':
             reward_weights.feasibility = 0.0
         return reward_weights
 
     def _apply_ablation_to_policy_guidance(self, policy_guidance: PolicyGuidanceConfig) -> PolicyGuidanceConfig:
         policy_guidance = copy.deepcopy(policy_guidance)
-        if self.ablation_mode == 'rl_mfea_no_policy_guidance':
+        if self.ablation_mode == 'rl_cde_no_policy_guidance':
             policy_guidance.fallback_on_unseen = False
             policy_guidance.min_q_gap = 0.0
             policy_guidance.enable_phase_safe_mask = False
@@ -481,8 +481,8 @@ class ExperimentRunner:
         return q_tables
 
     @staticmethod
-    def _parse_action(raw: dict, default_label: str) -> MFEAAction:
-        return MFEAAction(
+    def _parse_action(raw: dict, default_label: str) -> CDEAction:
+        return CDEAction(
             label=str(raw.get('label', default_label)),
             F=float(raw.get('F', 0.65)),
             CR=float(raw.get('CR', 0.90)),
@@ -495,8 +495,8 @@ class ExperimentRunner:
         )
 
     @staticmethod
-    def _default_stable_refine_action() -> MFEAAction:
-        return MFEAAction(
+    def _default_stable_refine_action() -> CDEAction:
+        return CDEAction(
             label='stable_refine',
             F=0.30,
             CR=0.95,
@@ -509,7 +509,7 @@ class ExperimentRunner:
         )
 
     @staticmethod
-    def _action_to_dict(action: MFEAAction) -> dict:
+    def _action_to_dict(action: CDEAction) -> dict:
         return {
             'label': action.label,
             'F': float(action.F),
@@ -523,7 +523,7 @@ class ExperimentRunner:
         }
 
     @staticmethod
-    def _same_action(a: MFEAAction, b: MFEAAction, tol: float = 1e-12) -> bool:
+    def _same_action(a: CDEAction, b: CDEAction, tol: float = 1e-12) -> bool:
         return (
             abs(a.F - b.F) <= tol
             and abs(a.CR - b.CR) <= tol
@@ -537,9 +537,9 @@ class ExperimentRunner:
 
     def _compose_action_space(
         self,
-        baseline_action: MFEAAction,
-        rl_actions: List[MFEAAction],
-    ) -> Tuple[List[MFEAAction], int]:
+        baseline_action: CDEAction,
+        rl_actions: List[CDEAction],
+    ) -> Tuple[List[CDEAction], int]:
         actions = list(rl_actions)
         if not actions:
             actions = [baseline_action]
@@ -646,7 +646,7 @@ class ExperimentRunner:
     def _should_log_generation(self, generation: int) -> bool:
         return (
             generation == 1
-            or generation == self.mfea_config.generations
+            or generation == self.cde_config.generations
             or generation % max(1, self.log_generation_interval) == 0
         )
 
@@ -666,7 +666,7 @@ class ExperimentRunner:
             print(
                 (
                     f'[{phase}] {algorithm} task={task} seed={seed} '
-                    f'gen={snapshot.generation}/{self.mfea_config.generations} '
+                    f'gen={snapshot.generation}/{self.cde_config.generations} '
                     f'score={self._fmt(snapshot.best_score)} '
                     f'violation={self._fmt(snapshot.best_violation)} '
                     f'feasible_rate={snapshot.feasibility_rate:.1%} '
@@ -690,7 +690,7 @@ class ExperimentRunner:
         reference = KNOWN_OPTIMA.get(task, {}).get('f', float('nan'))
         relative_error = safe_relative_error(best_eval.objective, reference) if best_eval.feasible else float('nan')
         final_feasible_rate = float(result.history[-1].feasibility_rate) if result.history else float(best_eval.feasible)
-        function_evaluations = float(self.mfea_config.pop_size * (self.mfea_config.generations + 1))
+        function_evaluations = float(self.cde_config.pop_size * (self.cde_config.generations + 1))
         return {
             'algorithm': algorithm,
             'split': split_name,
@@ -704,7 +704,7 @@ class ExperimentRunner:
             'relative_error': float(relative_error),
             'function_evaluations': function_evaluations,
             'wall_clock_time_sec': float(wall_clock_time_sec),
-            'final_score': float(best_eval.score(self.mfea_config.infeasible_penalty)),
+            'final_score': float(best_eval.score(self.cde_config.infeasible_penalty)),
         }
 
     @staticmethod
@@ -800,7 +800,7 @@ class ExperimentRunner:
         return {key: value / total for key, value in counts.items()}
 
     def _phase_name(self, generation: int) -> str:
-        progress = generation / max(1, self.mfea_config.generations)
+        progress = generation / max(1, self.cde_config.generations)
         if progress <= 1.0 / 3.0:
             return 'early'
         if progress <= 2.0 / 3.0:
@@ -926,7 +926,7 @@ class ExperimentRunner:
     ) -> EvaluationBundle:
         tasks = build_tasks(task_names)
         histories: Dict[str, Dict[str, List[List[GenerationSnapshot]]]] = {
-            'MFEA': {task.name: [] for task in tasks},
+            'CDE': {task.name: [] for task in tasks},
             self.challenger_label: {task.name: [] for task in tasks},
         }
         policy_runs: Dict[str, List[dict]] = {task.name: [] for task in tasks}
@@ -935,7 +935,7 @@ class ExperimentRunner:
 
         if self.logging_enabled and show_progress:
             print(
-                f'[{split_name}] tasks={len(tasks)} seeds={len(seeds)} generations={self.mfea_config.generations}',
+                f'[{split_name}] tasks={len(tasks)} seeds={len(seeds)} generations={self.cde_config.generations}',
                 flush=True,
             )
 
@@ -945,11 +945,11 @@ class ExperimentRunner:
                 if self.logging_enabled and show_progress:
                     print(f'[{split_name}] task={task.name} seed={seed}', flush=True)
 
-                base_callback = self._make_progress_callback(split_name, 'MFEA', task.name, int(seed)) if show_progress else None
+                base_callback = self._make_progress_callback(split_name, 'CDE', task.name, int(seed)) if show_progress else None
                 rl_callback = self._make_progress_callback(split_name, self.challenger_label, task.name, int(seed)) if show_progress else None
 
                 baseline_start = perf_counter()
-                baseline_result = self.mfea_optimizer.optimize(
+                baseline_result = self.cde_optimizer.optimize(
                     task,
                     seed=run_seed,
                     training=False,
@@ -966,11 +966,11 @@ class ExperimentRunner:
                 )
                 rl_elapsed = perf_counter() - rl_start
 
-                records.append(self._record(baseline_result, 'MFEA', task.name, int(seed), baseline_elapsed, split_name))
+                records.append(self._record(baseline_result, 'CDE', task.name, int(seed), baseline_elapsed, split_name))
                 records.append(self._record(rl_result, self.challenger_label, task.name, int(seed), rl_elapsed, split_name))
 
                 if collect_histories:
-                    histories['MFEA'][task.name].append(baseline_result.history)
+                    histories['CDE'][task.name].append(baseline_result.history)
                     histories[self.challenger_label][task.name].append(rl_result.history)
                 if collect_policy_runs:
                     policy_runs[task.name].append(
@@ -981,12 +981,12 @@ class ExperimentRunner:
                     )
 
                 if self.logging_enabled and show_progress:
-                    baseline_score = baseline_result.best_eval.score(self.mfea_config.infeasible_penalty)
-                    rl_score = rl_result.best_eval.score(self.mfea_config.infeasible_penalty)
+                    baseline_score = baseline_result.best_eval.score(self.cde_config.infeasible_penalty)
+                    rl_score = rl_result.best_eval.score(self.cde_config.infeasible_penalty)
                     improvement = performance_improvement_rate(baseline_score, rl_score)
                     print(
                         f'[{split_name}] task={task.name} seed={seed} | '
-                        f'MFEA={self._fmt(baseline_score)} RL={self._fmt(rl_score)} '
+                        f'CDE={self._fmt(baseline_score)} RL={self._fmt(rl_score)} '
                         f'improvement={improvement:.2f}% | '
                         f'time=({baseline_elapsed:.3f}s,{rl_elapsed:.3f}s)',
                         flush=True,
@@ -994,7 +994,7 @@ class ExperimentRunner:
 
         if not collect_histories:
             histories = {
-                'MFEA': {task.name: [] for task in tasks},
+                'CDE': {task.name: [] for task in tasks},
                 self.challenger_label: {task.name: [] for task in tasks},
             }
         if not collect_policy_runs:
@@ -1018,13 +1018,13 @@ class ExperimentRunner:
         significance: Dict[str, SignificanceResult] = {}
 
         for task, algo_map in grouped.items():
-            baseline_rows = algo_map.get('MFEA', [])
+            baseline_rows = algo_map.get('CDE', [])
             rl_rows = algo_map.get(self.challenger_label, [])
             if not baseline_rows or not rl_rows:
                 continue
 
             task_stats[task] = {
-                'MFEA': summarize_algorithm(baseline_rows),
+                'CDE': summarize_algorithm(baseline_rows),
                 self.challenger_label: summarize_algorithm(rl_rows),
             }
 
@@ -1064,7 +1064,7 @@ class ExperimentRunner:
                 'worst_relative_improvement_pct': 0.0,
                 'best_relative_improvement_pct': 0.0,
                 'robust_transfer_score': 0.0,
-                'multitask_performance_score': {'MFEA': 0.0, 'RL-MFEA': 0.0},
+                'multitask_performance_score': {'CDE': 0.0, 'RL-CDE': 0.0},
                 'multitask_performance_score_gain': 0.0,
                 'pir_denominator_floor': PIR_DENOMINATOR_FLOOR,
                 'evidence_level': 'none',
@@ -1079,11 +1079,11 @@ class ExperimentRunner:
         sig_better = 0
         sig_worse = 0
         rank_list = []
-        mps_gaps = {'MFEA': [], 'RL-MFEA': []}
+        mps_gaps = {'CDE': [], 'RL-CDE': []}
 
         for task in tasks:
-            baseline_score = float(task_stats[task]['MFEA'].mean_score)
-            rl_score = float(task_stats[task]['RL-MFEA'].mean_score)
+            baseline_score = float(task_stats[task]['CDE'].mean_score)
+            rl_score = float(task_stats[task]['RL-CDE'].mean_score)
             improvement = performance_improvement_rate(baseline_score, rl_score)
             meaningful = is_meaningful_score_difference(baseline_score, rl_score)
             effective_improvement = improvement if meaningful else 0.0
@@ -1096,8 +1096,8 @@ class ExperimentRunner:
 
             task_best = min(baseline_score, rl_score)
             denom = max(abs(task_best), PIR_DENOMINATOR_FLOOR)
-            mps_gaps['MFEA'].append((baseline_score - task_best) / denom)
-            mps_gaps['RL-MFEA'].append((rl_score - task_best) / denom)
+            mps_gaps['CDE'].append((baseline_score - task_best) / denom)
+            mps_gaps['RL-CDE'].append((rl_score - task_best) / denom)
 
             sig = significance.get(task)
             if sig is not None:
@@ -1132,7 +1132,7 @@ class ExperimentRunner:
             algo: float(np.mean(values)) if values else 0.0
             for algo, values in mps_gaps.items()
         }
-        mps_gain = mps['MFEA'] - mps['RL-MFEA']
+        mps_gain = mps['CDE'] - mps['RL-CDE']
 
         if (
             sig_better > sig_worse
@@ -1366,7 +1366,7 @@ class ExperimentRunner:
 
         if self.logging_enabled and self.show_training_progress:
             print(
-                f'[train] episodes={self.train_episodes}, tasks={len(tasks)}, generations={self.mfea_config.generations}',
+                f'[train] episodes={self.train_episodes}, tasks={len(tasks)}, generations={self.cde_config.generations}',
                 flush=True,
             )
 
@@ -1539,7 +1539,7 @@ class ExperimentRunner:
             print(
                 f'[run] train={len(self.task_splits.train)} validation={len(self.task_splits.validation)} '
                 f'test={len(self.task_splits.test)} seeds={len(self.eval_seeds)} '
-                f'generations={self.mfea_config.generations} ablation={self.ablation_mode}',
+                f'generations={self.cde_config.generations} ablation={self.ablation_mode}',
                 flush=True,
             )
 

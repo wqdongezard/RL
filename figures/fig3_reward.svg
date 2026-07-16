@@ -1,0 +1,456 @@
+<?xml version="1.0"?>
+<svg width="875.52" height="443.52" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>2026-05-12T13:39:56.615816image/svg+xmlMatplotlib v3.10.8, https://matplotlib.org/</metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <defs>
+  <clipPath id="p74e15771e4">
+   <rect height="432" id="svg_1" width="864" x="5.76" y="5.76"/>
+  </clipPath>
+ </defs>
+ <g class="layer">
+  <title>Layer 1</title>
+  <g id="figure_1">
+   <g id="patch_1" transform="matrix(1 0 0 1 0 0)">
+    <path d="m0,443.52l875.52,0l0,-443.52l-875.52,0l0,443.52z" fill="#ffffff" id="svg_2"/>
+   </g>
+   <g id="axes_1" transform="matrix(1 0 0 1 0 0)">
+    <g id="patch_2">
+     <path clip-path="url(#p74e15771e4)" d="m24.96,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#075bb9" id="svg_3"/>
+    </g>
+    <g id="patch_3">
+     <path clip-path="url(#p74e15771e4)" d="m45.6,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#075bb9" id="svg_4"/>
+    </g>
+    <g id="patch_4">
+     <path clip-path="url(#p74e15771e4)" d="m66.24,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#075bba" id="svg_5"/>
+    </g>
+    <g id="patch_5">
+     <path clip-path="url(#p74e15771e4)" d="m86.88,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#075bba" id="svg_6"/>
+    </g>
+    <g id="patch_6">
+     <path clip-path="url(#p74e15771e4)" d="m107.52,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#085cbb" id="svg_7"/>
+    </g>
+    <g id="patch_7">
+     <path clip-path="url(#p74e15771e4)" d="m128.16,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#085cbb" id="svg_8"/>
+    </g>
+    <g id="patch_8">
+     <path clip-path="url(#p74e15771e4)" d="m148.8,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#085cbc" id="svg_9"/>
+    </g>
+    <g id="patch_9">
+     <path clip-path="url(#p74e15771e4)" d="m169.44,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#085dbc" id="svg_10"/>
+    </g>
+    <g id="patch_10">
+     <path clip-path="url(#p74e15771e4)" d="m190.08,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#095dbd" id="svg_11"/>
+    </g>
+    <g id="patch_11">
+     <path clip-path="url(#p74e15771e4)" d="m210.72,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#095dbe" id="svg_12"/>
+    </g>
+    <g id="patch_12">
+     <path clip-path="url(#p74e15771e4)" d="m231.36,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#095ebe" id="svg_13"/>
+    </g>
+    <g id="patch_13">
+     <path clip-path="url(#p74e15771e4)" d="m252,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0a5ebf" id="svg_14"/>
+    </g>
+    <g id="patch_14">
+     <path clip-path="url(#p74e15771e4)" d="m272.64,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0a5ebf" id="svg_15"/>
+    </g>
+    <g id="patch_15">
+     <path clip-path="url(#p74e15771e4)" d="m293.28,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0a5fc0" id="svg_16"/>
+    </g>
+    <g id="patch_16">
+     <path clip-path="url(#p74e15771e4)" d="m313.92,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0a5fc0" id="svg_17"/>
+    </g>
+    <g id="patch_17">
+     <path clip-path="url(#p74e15771e4)" d="m334.56,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0b5fc1" id="svg_18"/>
+    </g>
+    <g id="patch_18">
+     <path clip-path="url(#p74e15771e4)" d="m355.2,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0b5fc2" id="svg_19"/>
+    </g>
+    <g id="patch_19">
+     <path clip-path="url(#p74e15771e4)" d="m375.84,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0b60c2" id="svg_20"/>
+    </g>
+    <g id="patch_20">
+     <path clip-path="url(#p74e15771e4)" d="m396.48,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0c60c3" id="svg_21"/>
+    </g>
+    <g id="patch_21">
+     <path clip-path="url(#p74e15771e4)" d="m417.12,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0c60c3" id="svg_22"/>
+    </g>
+    <g id="patch_22">
+     <path clip-path="url(#p74e15771e4)" d="m437.76,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0c61c4" id="svg_23"/>
+    </g>
+    <g id="patch_23">
+     <path clip-path="url(#p74e15771e4)" d="m458.4,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0c61c4" id="svg_24"/>
+    </g>
+    <g id="patch_24">
+     <path clip-path="url(#p74e15771e4)" d="m479.04,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0d61c5" id="svg_25"/>
+    </g>
+    <g id="patch_25">
+     <path clip-path="url(#p74e15771e4)" d="m499.68,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0d62c5" id="svg_26"/>
+    </g>
+    <g id="patch_26">
+     <path clip-path="url(#p74e15771e4)" d="m520.32,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0d62c6" id="svg_27"/>
+    </g>
+    <g id="patch_27">
+     <path clip-path="url(#p74e15771e4)" d="m540.96,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0e62c7" id="svg_28"/>
+    </g>
+    <g id="patch_28">
+     <path clip-path="url(#p74e15771e4)" d="m561.6,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0e63c7" id="svg_29"/>
+    </g>
+    <g id="patch_29">
+     <path clip-path="url(#p74e15771e4)" d="m582.24,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0e63c8" id="svg_30"/>
+    </g>
+    <g id="patch_30">
+     <path clip-path="url(#p74e15771e4)" d="m602.88,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0e63c8" id="svg_31"/>
+    </g>
+    <g id="patch_31">
+     <path clip-path="url(#p74e15771e4)" d="m623.52,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0f63c9" id="svg_32"/>
+    </g>
+    <g id="patch_32">
+     <path clip-path="url(#p74e15771e4)" d="m644.16,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0f64c9" id="svg_33"/>
+    </g>
+    <g id="patch_33">
+     <path clip-path="url(#p74e15771e4)" d="m664.8,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#0f64ca" id="svg_34"/>
+    </g>
+    <g id="patch_34">
+     <path clip-path="url(#p74e15771e4)" d="m685.44,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#1064cb" id="svg_35"/>
+    </g>
+    <g id="patch_35">
+     <path clip-path="url(#p74e15771e4)" d="m706.08,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#1065cb" id="svg_36"/>
+    </g>
+    <g id="patch_36">
+     <path clip-path="url(#p74e15771e4)" d="m726.72,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#1065cc" id="svg_37"/>
+    </g>
+    <g id="patch_37">
+     <path clip-path="url(#p74e15771e4)" d="m747.36,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#1065cc" id="svg_38"/>
+    </g>
+    <g id="patch_38">
+     <path clip-path="url(#p74e15771e4)" d="m768,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#1166cd" id="svg_39"/>
+    </g>
+    <g id="patch_39">
+     <path clip-path="url(#p74e15771e4)" d="m788.64,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#1166cd" id="svg_40"/>
+    </g>
+    <g id="patch_40">
+     <path clip-path="url(#p74e15771e4)" d="m809.28,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#1166ce" id="svg_41"/>
+    </g>
+    <g id="patch_41">
+     <path clip-path="url(#p74e15771e4)" d="m829.92,39.36l20.88,0l0,20.16l-20.88,0l0,-20.16z" fill="#1267cf" id="svg_42"/>
+    </g>
+    <g id="patch_42" transform="translate(3 3) translate(91.16 71.96) scale(0.827869 1) translate(-91.16 -71.96) translate(212.16 72.96) matrix(0.833333 0 0 1 -176.8 -72.96)">
+     <path clip-path="url(#p74e15771e4)" d="m68.16,72.96l144,0q0,0 0,0l0,24q0,0 0,0l-144,0q0,0 0,0l0,-24q0,0 0,0z" fill="#ffffff" id="svg_43" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_43" transform="matrix(1 0 0 1 0 0) translate(4 5)">
+     <path clip-path="url(#p74e15771e4)" d="m140.16,154.56l62.4,-21.6l-62.4,-21.6l-62.4,21.6l62.4,21.6z" fill="#ffffff" id="svg_44" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_44" transform="translate(-18 2)">
+     <path clip-path="url(#p74e15771e4)" d="m20.16,117.36l62.4,0q0,0 0,0l0,31.2q0,0 0,0l-62.4,0q0,0 0,0l0,-31.2q0,0 0,0z" fill="#eaf6e4" id="svg_45" stroke="#4d8e45" stroke-width="2"/>
+    </g>
+    <g id="patch_45" transform="translate(-5 7) matrix(1.06336 0 0 1.32814 1.11884 -62.9676)">
+     <path clip-path="url(#p74e15771e4)" d="m140.16,224.16l62.4,-21.6l-62.4,-21.6l-62.4,21.6l62.4,21.6z" fill="#ffffff" id="svg_46" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_46" transform="translate(-17 13)">
+     <path clip-path="url(#p74e15771e4)" d="m20.16,186.96l62.4,0q0,0 0,0l0,31.2q0,0 0,0l-62.4,0q0,0 0,0l0,-31.2q0,0 0,0z" fill="#eaf6e4" id="svg_47" stroke="#4d8e45" stroke-width="2"/>
+    </g>
+    <g id="patch_47" transform="matrix(1 0 0 1 0 0) translate(1 26) matrix(1 0 0 1 2 3)">
+     <path clip-path="url(#p74e15771e4)" d="m68.16,257.76l144,0q0,0 0,0l0,24q0,0 0,0l-144,0q0,0 0,0l0,-24q0,0 0,0z" fill="#ffffff" id="svg_48" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_48" transform="matrix(1 0 0 1 0 0) matrix(1.00401 0 0 1.04167 15.169 -2.84)">
+     <path clip-path="url(#p74e15771e4)" d="m207.36,68.16l249.6,0q0,0 0,0l0,240q0,0 0,0l-249.6,0q0,0 0,0l0,-240q0,0 0,0z" fill="#ffffff" id="svg_49" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_49" transform="matrix(1 0 0 1 0 0)">
+     <path clip-path="url(#p74e15771e4)" d="m490.56,68.16l350.4,0q0,0 0,0l0,240q0,0 0,0l-350.4,0q0,0 0,0l0,-240q0,0 0,0z" fill="#ffffff" id="svg_50" stroke="#1d5fbf" stroke-width="2"/>
+    </g>
+    <g id="patch_50">
+     <path clip-path="url(#p74e15771e4)" d="m502.56,96.96l187.2,0q0,0 0,0l0,34.56q0,0 0,0l-187.2,0q0,0 0,0l0,-34.56q0,0 0,0z" fill="#eaf6e4" id="svg_51" stroke="#4d8e45" stroke-width="2"/>
+    </g>
+    <g id="patch_51">
+     <path clip-path="url(#p74e15771e4)" d="m502.56,136.32l187.2,0q0,0 0,0l0,34.56q0,0 0,0l-187.2,0q0,0 0,0l0,-34.56q0,0 0,0z" fill="#eaf6e4" id="svg_52" stroke="#4d8e45" stroke-width="2"/>
+    </g>
+    <g id="patch_52">
+     <path clip-path="url(#p74e15771e4)" d="m502.56,175.68l187.2,0q0,0 0,0l0,34.56q0,0 0,0l-187.2,0q0,0 0,0l0,-34.56q0,0 0,0z" fill="#e8a4a0" id="svg_53" stroke="#c0392b" stroke-width="2"/>
+    </g>
+    <g id="patch_53">
+     <path clip-path="url(#p74e15771e4)" d="m502.56,215.04l187.2,0q0,0 0,0l0,34.56q0,0 0,0l-187.2,0q0,0 0,0l0,-34.56q0,0 0,0z" fill="#eaf6e4" id="svg_54" stroke="#4d8e45" stroke-width="2"/>
+    </g>
+    <g id="patch_54">
+     <path clip-path="url(#p74e15771e4)" d="m502.56,254.4l187.2,0q0,0 0,0l0,34.56q0,0 0,0l-187.2,0q0,0 0,0l0,-34.56q0,0 0,0z" fill="#eaf6e4" id="svg_55" stroke="#4d8e45" stroke-width="2"/>
+    </g>
+    <g id="patch_55" transform="translate(43.16 335.96) scale(1.0139 1) translate(-43.16 -335.96) matrix(1.00254 0 0 2.06481 -0.112198 -358.8)">
+     <path clip-path="url(#p74e15771e4)" d="m44.16,336.96l787.2,0q0,0 0,0l0,21.6q0,0 0,0l-787.2,0q0,0 0,0l0,-21.6q0,0 0,0z" fill="#f8fbff" id="svg_56" stroke="#9aa7b7" stroke-width="1.8"/>
+    </g>
+    <g id="text_1">
+     <text fill="#113a77" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="20px" font-weight="700" id="svg_57" text-anchor="middle" transform="rotate(-0 437.76 28.067813)" x="437.76" y="28.07">阶段感知奖励机制</text>
+    </g>
+    <g id="text_2">
+     <text fill="#ffffff" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="13px" font-weight="700" id="svg_58" text-anchor="middle" transform="rotate(-0 437.76 53.020078)" x="437.76" y="53.02">根据搜索阶段动态调整奖励权重：档案不可行 -&gt; 种群不可行 -&gt; 正常搜索</text>
+    </g>
+    <g id="text_3" transform="translate(3 3)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="12px" font-weight="700" id="svg_59" text-anchor="middle" transform="rotate(-0 140.16 88.264687)" x="140.16" y="88.26">当前代搜索状态</text>
+    </g>
+    <g id="text_4" transform="translate(7 8)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" font-weight="700" id="svg_60" transform="translate(107.16 128.9065)">档案连续两代</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" font-weight="700" id="svg_61" transform="translate(118.16 143.072094)">不可行？</text>
+    </g>
+    <g id="text_5" transform="matrix(1 0 0 1 0 0) translate(-1 7) matrix(1 0 0 1 11 -5)">
+     <text fill="#4d8e45" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="12px" font-weight="700" id="svg_62" text-anchor="middle" transform="rotate(-0 65.76 126.664688)" x="65.76" y="126.66">是</text>
+    </g>
+    <g id="text_6" transform="translate(0 -39) matrix(1 0 0 1 -17 41)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="10px" font-weight="700" id="svg_63" transform="translate(36.787344 128.875313)">阶段 1</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="10px" font-weight="700" id="svg_64" transform="translate(22.463125 142.5525)">(档案不可行)</text>
+    </g>
+    <g id="text_7" transform="translate(2 8) translate(3 0)">
+     <text fill="#113a77" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="12px" font-weight="700" id="svg_65" text-anchor="middle" transform="rotate(-0 149.76 165.064687)" x="149.76" y="165.06">否</text>
+    </g>
+    <g id="text_8" transform="translate(3 10) matrix(1 0 0 1 2 3)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" font-weight="700" id="svg_66" transform="translate(101.805234 198.5065)">种群可行率 = 0</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" font-weight="700" id="svg_67" transform="translate(112.66 212.672094)">连续两代？</text>
+    </g>
+    <g id="text_9" transform="translate(26 -4) matrix(1 0 0 1 -17 13)">
+     <text fill="#4d8e45" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="12px" font-weight="700" id="svg_68" text-anchor="middle" transform="rotate(-0 65.76 196.264687)" x="65.76" y="196.26">是</text>
+    </g>
+    <g id="text_10" transform="translate(1 -48) matrix(1 0 0 1 -17 61)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="10px" font-weight="700" id="svg_69" transform="translate(36.787344 198.475312)">阶段 2</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="10px" font-weight="700" id="svg_70" transform="translate(22.463125 212.1525)">(种群不可行)</text>
+    </g>
+    <g id="text_11" transform="matrix(1 0 0 1 0 0) translate(1 8) translate(3 17)">
+     <text fill="#113a77" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="12px" font-weight="700" id="svg_71" text-anchor="middle" transform="rotate(-0 149.76 234.664687)" x="149.76" y="234.66">否</text>
+    </g>
+    <g id="text_12" transform="matrix(1 0 0 1 4 29)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="12px" font-weight="700" id="svg_72" text-anchor="middle" transform="rotate(-0 140.16 273.064687)" x="140.16" y="273.06">阶段 3 (正常)</text>
+    </g>
+    <g id="text_13" transform="matrix(1 0 0 1 0 0) translate(16 0)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="13px" font-weight="700" id="svg_73" text-anchor="middle" transform="rotate(-0 332.16 81.340078)" x="332.16" y="81.34">阶段感知权重系数</text>
+    </g>
+    <g id="patch_56" transform="matrix(1 0 0 1 0 0) translate(16 0)">
+     <path clip-path="url(#p74e15771e4)" d="m223.2,266.11l20.16,0l0,22.85l-20.16,0l0,-22.85z" fill="#1d5fbf" id="svg_74" stroke="#ffffff" stroke-width="0.5"/>
+    </g>
+    <g id="patch_57" transform="matrix(1 0 0 1 0 0) translate(16 0)">
+     <path clip-path="url(#p74e15771e4)" d="m247.2,145.34l20.16,0l0,143.62l-20.16,0l0,-143.62z" fill="#c0392b" id="svg_75" stroke="#ffffff" stroke-width="0.5"/>
+    </g>
+    <g id="patch_58" transform="matrix(1 0 0 1 0 0) translate(16 0)">
+     <path clip-path="url(#p74e15771e4)" d="m271.2,200.83l20.16,0l0,88.13l-20.16,0l0,-88.13z" fill="#2a9d8f" id="svg_76" stroke="#ffffff" stroke-width="0.5"/>
+    </g>
+    <g id="text_14" transform="matrix(1 0 0 1 0 0) translate(-5 2) translate(246.773 315.225) matrix(1.33831 0 0 1.24125 -308.846 -391.273)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="9px" id="svg_77" transform="translate(244.309453 300.954375)">阶段 1</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="9px" id="svg_78" transform="translate(231.773437 311.824969)">(档案不可行)</text>
+    </g>
+    <g id="patch_59" transform="matrix(1 0 0 1 0 0) translate(16 0)">
+     <path clip-path="url(#p74e15771e4)" d="m298.08,243.26l20.16,0l0,45.7l-20.16,0l0,-45.7z" fill="#1d5fbf" id="svg_79" stroke="#ffffff" stroke-width="0.5"/>
+    </g>
+    <g id="patch_60" transform="matrix(1 0 0 1 0 0) translate(16 0)">
+     <path clip-path="url(#p74e15771e4)" d="m322.08,184.51l20.16,0l0,104.45l-20.16,0l0,-104.45z" fill="#c0392b" id="svg_80" stroke="#ffffff" stroke-width="0.5"/>
+    </g>
+    <g id="patch_61" transform="matrix(1 0 0 1 0 0) translate(16 0)">
+     <path clip-path="url(#p74e15771e4)" d="m346.08,210.62l20.16,0l0,78.34l-20.16,0l0,-78.34z" fill="#2a9d8f" id="svg_81" stroke="#ffffff" stroke-width="0.5"/>
+    </g>
+    <g id="text_15" transform="matrix(1 0 0 1 0 0) translate(-3 4) translate(321.653 315.225) matrix(1.31951 0 0 1.24125 -403.314 -391.273)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="9px" id="svg_82" transform="translate(319.189453 300.954375)">阶段 2</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="9px" id="svg_83" transform="translate(306.653437 311.824969)">(种群不可行)</text>
+    </g>
+    <g id="patch_62" transform="matrix(1 0 0 1 0 0) translate(16 0)">
+     <path clip-path="url(#p74e15771e4)" d="m372.96,223.68l20.16,0l0,65.28l-20.16,0l0,-65.28z" fill="#1d5fbf" id="svg_84" stroke="#ffffff" stroke-width="0.5"/>
+    </g>
+    <g id="patch_63" transform="matrix(1 0 0 1 0 0) translate(16 0)">
+     <path clip-path="url(#p74e15771e4)" d="m396.96,223.68l20.16,0l0,65.28l-20.16,0l0,-65.28z" fill="#c0392b" id="svg_85" stroke="#ffffff" stroke-width="0.5"/>
+    </g>
+    <g id="patch_64" transform="matrix(1 0 0 1 0 0) matrix(1 0 0 1 16 0)">
+     <path clip-path="url(#p74e15771e4)" d="m420.96,223.68l20.16,0l0,65.28l-20.16,0l0,-65.28z" fill="#2a9d8f" id="svg_86" stroke="#ffffff" stroke-width="0.5"/>
+    </g>
+    <g id="text_16" transform="matrix(1 0 0 1 0 0) translate(-6 4) translate(409.069 315.225) matrix(1.46512 0 0 1.24125 -575.892 -391.273)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="9px" id="svg_87" transform="translate(394.069453 300.954375)">阶段 3</text>
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="9px" id="svg_88" transform="translate(395.033437 311.824969)">(一般)</text>
+    </g>
+    <g id="patch_65" transform="matrix(1 0 0 1 0 0) translate(227.36 107.44) scale(1.41322 1.96154) translate(-227.36 -107.44) translate(-6 3) matrix(1 0 0 1 15 6)">
+     <path clip-path="url(#p74e15771e4)" d="m219.36,92.16l7.68,0l0,5.28l-7.68,0l0,-5.28z" fill="#1d5fbf" id="svg_89" stroke="#ffffff" stroke-width="0.5"/>
+    </g>
+    <g id="text_17" transform="matrix(1 0 0 1 0 0) translate(5 -4) translate(312.986 85.07) matrix(1.59214 0 0 1.92204 -444.6 -163.017)">
+     <!-- $\alpha_{\mathrm{improvement}}$ -->
+     <g fill="#161616" id="svg_90" transform="translate(229.92 96.725859)">
+      <text id="svg_91">
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="9px" font-style="oblique" id="svg_92" x="0" y="-0.95">α</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_93" x="5.93" y="0.52">i</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_94" x="7.68" y="0.52">m</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_95" x="13.82" y="0.52">p</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_96" x="17.82" y="0.52">r</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_97" x="20.41" y="0.52">o</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_98" x="24.26" y="0.52">v</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_99" x="27.99" y="0.52">e</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_100" x="31.87" y="0.52">m</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_101" x="38" y="0.52">e</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_102" x="41.88" y="0.52">n</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_103" x="45.87" y="0.52">t</tspan>
+      </text>
+     </g>
+    </g>
+    <g id="patch_66" transform="matrix(1 0 0 1 0 0) translate(4 0) matrix(1.72314 0 0 2.60832 -198.178 -147.969)">
+     <path clip-path="url(#p74e15771e4)" d="m298.56,92.16l7.68,0l0,5.28l-7.68,0l0,-5.28z" fill="#c0392b" id="svg_104" stroke="#ffffff" stroke-width="0.5"/>
+    </g>
+    <g id="text_18" transform="matrix(1 0 0 1 0 0) translate(4 -2) matrix(1.59895 0 0 1.83173 -165.52 -72.5922)">
+     <!-- $\alpha_{\mathrm{violation}}$ -->
+     <g fill="#161616" id="svg_105" transform="translate(309.12 97.278516)">
+      <text id="svg_106">
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="9px" font-style="oblique" id="svg_107" x="0" y="-0.95">α</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_108" x="5.93" y="0.52">v</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_109" x="9.66" y="0.52">i</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_110" x="11.41" y="0.52">o</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_111" x="15.27" y="0.52">l</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_112" x="17.02" y="0.52">a</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_113" x="20.88" y="0.52">t</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_114" x="23.35" y="0.52">i</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_115" x="25.1" y="0.52">o</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_116" x="28.95" y="0.52">n</tspan>
+      </text>
+     </g>
+    </g>
+    <g id="patch_67" transform="matrix(1 0 0 1 0 0) translate(387.277 106.822) scale(1.29311 1.45276) translate(-387.277 -106.822) translate(-4 1) matrix(1.51653 0 0 1.71275 -180.608 -62.0685)">
+     <path clip-path="url(#p74e15771e4)" d="m377.76,92.16l7.68,0l0,5.28l-7.68,0l0,-5.28z" fill="#2a9d8f" id="svg_117" stroke="#ffffff" stroke-width="0.5"/>
+    </g>
+    <g id="text_19" transform="matrix(1 0 0 1 0 0) matrix(1.52333 0 0 1.96962 -186.756 -85.8124)">
+     <!-- $\alpha_{\mathrm{feasibility}}$ -->
+     <g fill="#161616" id="svg_118" transform="translate(388.32 96.725859)">
+      <text id="svg_119">
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="9px" font-style="oblique" id="svg_120" x="0" y="-0.95">α</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_121" x="5.93" y="0.52">f</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_122" x="8.15" y="0.52">e</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_123" x="12.03" y="0.52">a</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_124" x="15.89" y="0.52">s</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_125" x="19.17" y="0.52">i</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_126" x="20.92" y="0.52">b</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_127" x="24.92" y="0.52">i</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_128" x="26.67" y="0.52">l</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_129" x="28.42" y="0.52">i</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_130" x="30.17" y="0.52">t</tspan>
+       <tspan fill="#161616" font-family="&#x27;DejaVu Sans&#x27;" font-size="6.3px" id="svg_131" x="32.64" y="0.52">y</tspan>
+      </text>
+     </g>
+    </g>
+    <g id="text_20">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="13px" font-weight="700" id="svg_132" text-anchor="middle" transform="rotate(-0 665.76 81.340078)" x="665.76" y="81.34">事件奖励触发点</text>
+    </g>
+    <g id="text_21" transform="translate(528.155 101.371) scale(1.04 1) translate(-528.155 -101.371) translate(12 -3) matrix(1.3979 0 0 1.81199 -254.709 -85.6222)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_133" text-anchor="middle" transform="rotate(-0 596.16 117.269297)" x="596.16" y="117.27">首个可行个体出现</text>
+    </g>
+    <g id="text_22" transform="matrix(1 0 0 1 0 0) translate(10 -3) translate(656.644 144.828) matrix(1.248 0 0 1.62138 -819.492 -234.822)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_134" text-anchor="middle" transform="rotate(-0 596.16 156.629297)" x="596.16" y="156.63">最优违约首次降至阈值内</text>
+    </g>
+    <g id="text_23" transform="matrix(1 0 0 1 0 0) translate(13 -4) translate(651.49 184.116) matrix(1.30666 0 0 1.68621 -851.276 -310.458)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_135" text-anchor="middle" transform="rotate(-0 596.16 195.989297)" x="596.16" y="195.99">从可行退回完全不可行</text>
+    </g>
+    <g id="text_24" transform="matrix(1 0 0 1 0 0) translate(13 -2) translate(513.622 246.997) matrix(1.52588 0 0 1.87257 -840.627 -446.949)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_136" text-anchor="middle" transform="rotate(-0 596.16 235.349297)" x="596.16" y="235.35">档案首次变为可行</text>
+    </g>
+    <g id="text_25" transform="translate(518.414 254.7) scale(1.06765 1) translate(-518.414 -254.7) matrix(1.32303 0 0 2.10748 -203.502 -298.333)">
+     <text fill="#161616" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" id="svg_137" text-anchor="middle" transform="rotate(-0 596.16 274.709297)" x="596.16" y="274.71">档案改进 (已可行时)</text>
+    </g>
+    <g id="text_26" transform="translate(-7 -1) translate(12 3) matrix(1.28243 0 0 1.44955 -172.712 -128.599)">
+     <text fill="#888888" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="10px" font-style="italic" id="svg_138" text-anchor="middle" transform="rotate(-0 665.76 296.513906)" x="665.76" y="296.51">最终奖励截断至 [-1, +1]</text>
+    </g>
+    <g id="text_27" transform="translate(39 -5) translate(14.1968 352.782) matrix(1.23842 0 0 1.50422 -150.066 -509.553)">
+     <text fill="#113a77" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="11px" font-weight="700" id="svg_139" text-anchor="middle" transform="rotate(-0 437.76 350.931953)" x="437.76" y="350.93">三阶段权重切换：档案不可行时优先修复约束 (alpha_violation=2.20), 种群可行后转向目标优化 (alpha_improvement=1.00).</text>
+    </g>
+    <g id="line2d_1" transform="translate(3 3)">
+     <path clip-path="url(#p74e15771e4)" d="m140.16,96.96l0,7.2" fill="none" id="svg_140" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_3" transform="translate(2 8) translate(3 0)">
+     <path clip-path="url(#p74e15771e4)" d="m140.16,154.56l0,9.6" fill="none" id="svg_142" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_5" transform="translate(1 8) translate(3 17)">
+     <path clip-path="url(#p74e15771e4)" d="m140.16,224.16l0,9.6" fill="none" id="svg_144" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="line2d_6" transform="matrix(1 0 0 1 4 25)">
+     <path clip-path="url(#p74e15771e4)" d="m140.16,245.76l0,7.2" fill="none" id="svg_145" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.4"/>
+    </g>
+    <g id="text_28" transform="matrix(1 0 0 1 0 0) translate(258.031 264.641) scale(1.13937 1.34094) translate(-258.031 -264.641) matrix(1.22089 0 0 1.45455 -37.5411 -120.509)">
+     <text fill="#1d5fbf" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="8px" id="svg_146" text-anchor="middle" transform="rotate(-0 233.28 261.72325)" x="233.28" y="261.72">0.35</text>
+    </g>
+    <g id="text_29" transform="matrix(1 0 0 1 0 0) translate(282.389 144.36) scale(1.38656 1.68182) translate(-282.389 -144.36) matrix(1 0 0 1 16 0)">
+     <text fill="#c0392b" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="8px" id="svg_147" text-anchor="middle" transform="rotate(-0 257.28 140.95525)" x="257.28" y="140.96">2.20</text>
+    </g>
+    <g id="text_30" transform="matrix(1 0 0 1 0 0) translate(288.28 199.84) scale(1.497 1.98485) translate(-288.28 -199.84) matrix(1 0 0 1 16 0)">
+     <text fill="#2a9d8f" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="8px" id="svg_148" text-anchor="middle" transform="rotate(-0 281.28 196.44325)" x="281.28" y="196.44">1.35</text>
+    </g>
+    <g id="text_31" transform="matrix(1 0 0 1 0 0) translate(333.269 242.28) scale(1.38656 1.83333) translate(-333.269 -242.28) matrix(1 0 0 1 16 0)">
+     <text fill="#1d5fbf" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="8px" id="svg_149" text-anchor="middle" transform="rotate(-0 308.16 238.87525)" x="308.16" y="238.88">0.70</text>
+    </g>
+    <g id="text_32" transform="matrix(1 0 0 1 0 0) translate(-6 1) translate(339.16 183.52) matrix(1.60745 0 0 1.83333 -519.463 -336.453)">
+     <text fill="#c0392b" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="8px" id="svg_150" text-anchor="middle" transform="rotate(-0 332.16 180.12325)" x="332.16" y="180.12">1.60</text>
+    </g>
+    <g id="text_33" transform="matrix(1 0 0 1 0 0) translate(-7 2) translate(363.16 209.64) matrix(1.66267 0 0 2.13636 -577.212 -447.867)">
+     <text fill="#2a9d8f" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="8px" id="svg_151" text-anchor="middle" transform="rotate(-0 356.16 206.23525)" x="356.16" y="206.24">1.20</text>
+    </g>
+    <g id="text_34" transform="matrix(1 0 0 1 0 0) translate(410.43 225.483) scale(1.07451 1.2096) translate(-410.43 -225.483) matrix(1.55222 0 0 1.60606 -197.554 -130.964)">
+     <text fill="#1d5fbf" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="8px" id="svg_152" text-anchor="middle" transform="rotate(-0 383.04 219.29125)" x="383.04" y="219.29">1.00</text>
+    </g>
+    <g id="text_35" transform="matrix(1 0 0 1 0 0) translate(-7 4) translate(414.04 222.69) matrix(1.71789 0 0 1.75758 -683.79 -391.395)">
+     <text fill="#c0392b" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="8px" id="svg_153" text-anchor="middle" transform="rotate(-0 407.04 219.29125)" x="407.04" y="219.29">1.00</text>
+    </g>
+    <g id="text_36" transform="matrix(1 0 0 1 0 0) translate(1 1) matrix(1.67373 0 0 1.88522 -271.452 -193.792)">
+     <text fill="#2a9d8f" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="8px" id="svg_154" text-anchor="middle" transform="rotate(-0 431.04 219.29125)" x="431.04" y="219.29">1.00</text>
+    </g>
+    <g id="text_37" transform="matrix(1 0 0 1 0 0) translate(-2 6) translate(735.732 121.008) matrix(1.42491 0 0 1.58819 -1048.35 -192.183)">
+     <text fill="#4d8e45" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="13px" font-weight="700" id="svg_155" text-anchor="middle" transform="rotate(-0 754.56 117.820078)" x="754.56" y="117.82">+0.50</text>
+    </g>
+    <g id="line2d_7">
+     <path clip-path="url(#p74e15771e4)" d="m720.96,114.24l-8.64,0" fill="none" id="svg_156" stroke="#4d8e45" stroke-linecap="round" stroke-width="1.5"/>
+    </g>
+    <g id="text_38" transform="matrix(1 0 0 1 0 0) translate(-3 5) translate(735.735 160.503) matrix(1.42498 0 0 1.52413 -1048.41 -244.628)">
+     <text fill="#4d8e45" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="13px" font-weight="700" id="svg_157" text-anchor="middle" transform="rotate(-0 754.56 157.180078)" x="754.56" y="157.18">+0.50</text>
+    </g>
+    <g id="line2d_8">
+     <path clip-path="url(#p74e15771e4)" d="m720.96,153.6l-8.64,0" fill="none" id="svg_158" stroke="#4d8e45" stroke-linecap="round" stroke-width="1.5"/>
+    </g>
+    <g id="text_39" transform="matrix(1 0 0 1 0 0) translate(-1 6) translate(737.837 200.186) matrix(1.56809 0 0 1.58185 -1156.99 -316.663)">
+     <text fill="#c0392b" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="13px" font-weight="700" id="svg_159" text-anchor="middle" transform="rotate(-0 754.56 196.540078)" x="754.56" y="196.54">-0.50</text>
+    </g>
+    <g id="line2d_9">
+     <path clip-path="url(#p74e15771e4)" d="m720.96,192.96l-8.64,0" fill="none" id="svg_160" stroke="#c0392b" stroke-linecap="round" stroke-width="1.5"/>
+    </g>
+    <g id="text_40" transform="matrix(1.66377 0 0 1.35136 -488.352 -81.0099)">
+     <text fill="#4d8e45" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="13px" font-weight="700" id="svg_161" text-anchor="middle" transform="rotate(-0 754.56 235.900078)" x="754.56" y="235.9">+0.80</text>
+    </g>
+    <g id="line2d_10">
+     <path clip-path="url(#p74e15771e4)" d="m720.96,232.32l-8.64,0" fill="none" id="svg_162" stroke="#4d8e45" stroke-linecap="round" stroke-width="1.5"/>
+    </g>
+    <g id="text_41" transform="matrix(1 0 0 1 0 0) translate(7 2) translate(723.621 278.917) matrix(1.29089 0 0 1.33943 -934.119 -373.59)">
+     <text fill="#2a9d8f" font-family="&#x27;Microsoft YaHei&#x27;, &#x27;SimHei&#x27;, &#x27;Arial&#x27;, &#x27;Helvetica&#x27;, &#x27;DejaVu Sans&#x27;, sans-serif" font-size="13px" font-weight="700" id="svg_163" text-anchor="middle" transform="rotate(-0 754.56 275.260078)" x="754.56" y="275.26">+档案增量</text>
+    </g>
+    <g id="line2d_11">
+     <path clip-path="url(#p74e15771e4)" d="m720.96,271.68l-8.64,0" fill="none" id="svg_164" stroke="#2a9d8f" stroke-linecap="round" stroke-width="1.5"/>
+    </g>
+    <g id="patch_68" transform="translate(3 3)">
+     <path clip-path="url(#p74e15771e4)" d="m140.16,108.96l-1.92,-4.8l3.84,0l-1.92,4.8z" fill="#1a1a1a" id="svg_165"/>
+    </g>
+    <g id="patch_69" transform="translate(-5 8) rotate(179.52 77.16 130.46) matrix(2.25 0 0 2.30208 -103.2 -175.624)">
+     <path clip-path="url(#p74e15771e4)" d="m82.56,132.96l-4.8,1.92l0,-3.84l4.8,1.92z" fill="#4d8e45" id="svg_166"/>
+    </g>
+    <g id="patch_70" transform="translate(2 8) translate(3 0)">
+     <path clip-path="url(#p74e15771e4)" d="m140.16,168.96l-1.92,-4.8l3.84,0l-1.92,4.8z" fill="#1a1a1a" id="svg_167"/>
+    </g>
+    <g id="patch_71" transform="translate(-13 16) rotate(179.855 84.3891 197.805) matrix(2.76212 0 0 3.47682 -137.023 -506.461)">
+     <path clip-path="url(#p74e15771e4)" d="m82.56,202.56l-4.8,1.92l0,-3.84l4.8,1.92z" fill="#4d8e45" id="svg_168"/>
+    </g>
+    <g id="patch_72" transform="matrix(1 0 0 1 0 0) translate(1 8) translate(3 17)">
+     <path clip-path="url(#p74e15771e4)" d="m140.16,238.56l-1.92,-4.8l3.84,0l-1.92,4.8z" fill="#1a1a1a" id="svg_169"/>
+    </g>
+    <g id="patch_73" transform="matrix(1 0 0 1 0 0) translate(1 8) translate(3 17)">
+     <path clip-path="url(#p74e15771e4)" d="m140.16,257.76l-1.92,-4.8l3.84,0l-1.92,4.8z" fill="#1a1a1a" id="svg_170"/>
+    </g>
+    <g id="patch_74">
+     <path clip-path="url(#p74e15771e4)" d="m708.96,114.24l3.36,-1.2l0,2.4l-3.36,-1.2z" fill="#4d8e45" id="svg_171"/>
+    </g>
+    <g id="patch_75">
+     <path clip-path="url(#p74e15771e4)" d="m708.96,153.6l3.36,-1.2l0,2.4l-3.36,-1.2z" fill="#4d8e45" id="svg_172"/>
+    </g>
+    <g id="patch_76">
+     <path clip-path="url(#p74e15771e4)" d="m708.96,192.96l3.36,-1.2l0,2.4l-3.36,-1.2z" fill="#c0392b" id="svg_173"/>
+    </g>
+    <g id="patch_77">
+     <path clip-path="url(#p74e15771e4)" d="m708.96,232.32l3.36,-1.2l0,2.4l-3.36,-1.2z" fill="#4d8e45" id="svg_174"/>
+    </g>
+    <g id="patch_78">
+     <path clip-path="url(#p74e15771e4)" d="m708.96,271.68l3.36,-1.2l0,2.4l-3.36,-1.2z" fill="#2a9d8f" id="svg_175"/>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">CEC2006 显式拆分结果</text>
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">4/5 未见任务改进、平均 PIR=49.90%、g22 违约压降 75.03%</text>
+
+  <!-- 左侧：收敛曲线 -->
+  <g id="curves">
+    <image href="../images/fig5_5_split_initial_task_improvements.png" x="40" y="135" width="600" height="280" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <!-- 右侧：结果表 -->
+  <g id="resultTable">
+    <rect x="660" y="135" width="580" height="280" fill="#F5F7FA" rx="8"/>
+    <rect x="660" y="135" width="580" height="35" fill="#003366" rx="4"/>
+    <text x="720" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">任务</text>
+    <text x="850" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">PIR</text>
+    <text x="970" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">RL FR</text>
+    <text x="1100" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">违约变化</text>
+
+    <text x="720" y="195" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">g05</text>
+    <text x="850" y="195" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">87.05%</text>
+    <text x="970" y="195" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">87.5%</text>
+    <text x="1100" y="195" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.035→6.2e-6</text>
+
+    <text x="720" y="225" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">g15</text>
+    <text x="850" y="225" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">87.42%</text>
+    <text x="970" y="225" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">87.5%</text>
+    <text x="1100" y="225" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.001→0.141</text>
+
+    <text x="720" y="255" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">g22</text>
+    <text x="850" y="255" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">75.03%</text>
+    <text x="970" y="255" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">0.0%</text>
+    <text x="1100" y="255" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">6.899e6→9.727e5</text>
+
+    <text x="720" y="285" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">g23</text>
+    <text x="850" y="285" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">0.00%</text>
+    <text x="970" y="285" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">0.0%</text>
+    <text x="1100" y="285" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">3.128→3.106</text>
+
+    <text x="720" y="315" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">g24</text>
+    <text x="850" y="315" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">0.01%</text>
+    <text x="970" y="315" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">100.0%</text>
+    <text x="1100" y="315" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0→0</text>
+  </g>
+
+  <!-- 底部：关键发现 -->
+  <g id="findings">
+    <rect x="40" y="430" width="1200" height="215" fill="#F5F7FA" rx="8"/>
+    <rect x="40" y="430" width="6" height="215" fill="#CC0000" rx="3"/>
+    <text x="60" y="460" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">关键发现</text>
+    <text x="60" y="490" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="60" dy="0">· g05 与 g15 中，RL-CDE 把可行运行率从 0 提升至 87.5%，说明控制器能够在未见任务上复用约束处理经验</tspan>
+      <tspan x="60" dy="24">· g22 中两种算法均不可行，但 RL-CDE 将平均最优违约由 6.899e+06 降至 9.727e+05，PIR 达 75.03%，配对检验显著</tspan>
+      <tspan x="60" dy="24">· g23 的 PIR 为 0（极弱违约改善），g24 的提升也较小 → 收益并非对所有任务都有同等幅度</tspan>
+      <tspan x="60" dy="24">· 结论：在若干困难约束任务上具有明确正迁移，但并非对所有任务都有同等幅度收益</tspan>
+    </text>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第五章 实验与结果分析</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">17 / 25</text>
+</svg>

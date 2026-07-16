@@ -1,5 +1,5 @@
 experiment:
-  name: rl_mfea_cec2020_rwco_split_main_b
+  name: rl_cde_cec2020_rwco_split_main_b
   output_dir: outputs/cec2020_rwco_split_main_b
   task_names: []
   # 显式拆分 B：与 split_main 轮换任务划分，用于检验迁移结论对任务划分的稳健性。

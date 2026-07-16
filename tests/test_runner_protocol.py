@@ -44,7 +44,7 @@ class RunnerProtocolCase(unittest.TestCase):
                 'load_existing_q_table': False,
                 'include_baseline_action': True,
                 'ablation': {
-                    'mode': 'rl_mfea_full',
+                    'mode': 'rl_cde_full',
                 },
                 'model_selection': {
                     'enabled': False,
@@ -138,18 +138,18 @@ class RunnerProtocolCase(unittest.TestCase):
         config = self._base_config(str(case_dir / 'outputs'))
         config['experiment']['task_names'] = ['g01']
         config['rl']['ablation'] = {
-            'mode': 'rl_mfea_fixed_action',
+            'mode': 'rl_cde_fixed_action',
             'fixed_action_label': 'repair',
         }
         runner = ExperimentRunner(config=config, config_path=str(case_dir / 'config.yaml'))
-        self.assertEqual(runner.rl_ablation.mode, 'rl_mfea_fixed_action')
+        self.assertEqual(runner.rl_ablation.mode, 'rl_cde_fixed_action')
         self.assertEqual(runner.rl_ablation.fixed_action_index, 1)
 
         outputs = runner.run(skip_training=True)
         summary = load_json(outputs.summary_json, default={})
         resolved = load_json(outputs.resolved_config_json, default={})
 
-        self.assertEqual(summary['ablation_mode'], 'rl_mfea_fixed_action')
+        self.assertEqual(summary['ablation_mode'], 'rl_cde_fixed_action')
         self.assertIn('task_splits', summary)
         self.assertIn('validation_selection', summary)
         self.assertIn('state_encoder', summary)

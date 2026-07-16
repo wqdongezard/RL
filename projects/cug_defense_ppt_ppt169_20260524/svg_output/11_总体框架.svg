@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+<rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="header">
+<rect x="0" y="0" width="1280" height="80" fill="url(#hg4)"/>
+<defs><linearGradient id="hg4" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#006DB8"/><stop offset="100%" stop-color="#6096E6"/></linearGradient></defs>
+<text x="64" y="50" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF">RL-CDE 总体框架</text>
+</g>
+<g id="framework-image">
+<image href="../images/image01.png" x="64" y="100" width="580" height="500" preserveAspectRatio="xMidYMid meet"/>
+</g>
+<g id="framework-text" transform="translate(680, 100)">
+<text x="0" y="20" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="20" font-weight="bold" fill="#262626">核心架构</text>
+<line x1="0" y1="30" x2="200" y2="30" stroke="#006DB8" stroke-width="2"/>
+<text x="0" y="65" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" fill="#595959">
+<tspan x="0" dy="0">上下两层架构：</tspan>
+<tspan x="0" dy="30">底层 CDE 求解器</tspan>
+<tspan x="0" dy="26">负责种群进化</tspan>
+<tspan x="0" dy="30">上层 Q-learning</tspan>
+<tspan x="0" dy="26">控制器动态选择参数</tspan>
+</text>
+<text x="0" y="230" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="20" font-weight="bold" fill="#262626">训练模式</text>
+<line x1="0" y1="240" x2="200" y2="240" stroke="#56CA95" stroke-width="2"/>
+<text x="0" y="275" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" fill="#595959">
+<tspan x="0" dy="0">多任务共享 Q 表</tspan>
+<tspan x="0" dy="26">联合训练，实现</tspan>
+<tspan x="0" dy="26">跨任务知识迁移</tspan>
+</text>
+<text x="0" y="380" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="20" font-weight="bold" fill="#262626">部署模式</text>
+<line x1="0" y1="390" x2="200" y2="390" stroke="#FFBA55" stroke-width="2"/>
+<text x="0" y="425" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" fill="#595959">
+<tspan x="0" dy="0">冻结 Q 表 +</tspan>
+<tspan x="0" dy="26">安全回退机制</tspan>
+<tspan x="0" dy="26">确保稳健部署</tspan>
+</text>
+</g>
+<g id="footer">
+<line x1="64" y1="660" x2="1216" y2="660" stroke="#E8E8E8" stroke-width="1"/>
+<text x="64" y="690" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="12" fill="#8C8C8C">2026年5月</text>
+<text x="1216" y="690" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#8C8C8C">11</text>
+</g>
+</svg>

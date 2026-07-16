@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="layout-shape-2" data-name="图片 6">
+<image href="../assets/image1.png" x="36" y="29" width="249.5" height="57.5" preserveAspectRatio="none"/>
+</g>
+<g id="layout-shape-3" data-name="任意多边形 6">
+<path d="M 692.16 0 L 1280 0 L 1280 720 L 512.17 720 L 692.16 0 Z" fill="#254F8F" fill-opacity="0.1" stroke-width="1.333" stroke-linecap="butt" stroke="#16468D" stroke-opacity="0" stroke-linejoin="miter"/>
+</g>
+<g id="layout-shape-4" data-name="图片 9">
+<image href="../assets/image2.png" x="151.33" y="211.33" width="280.83" height="282.33" preserveAspectRatio="none"/>
+</g>
+<g id="layout-shape-5" data-name="日期占位符 2" data-ph-type="dt">
+<rect x="92.33" y="666.67" width="283.5" height="33.17" fill="#F8FAFC" fill-opacity="0.18" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1"/><text x="100.33" y="684.67" font-size="12" fill="#64748B">ph dt idx=10</text>
+</g>
+<g id="layout-shape-6" data-name="页脚占位符 3" data-ph-type="ftr">
+<rect x="432.17" y="666.67" width="415.67" height="33.17" fill="#F8FAFC" fill-opacity="0.18" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1"/><text x="440.17" y="684.67" font-size="12" fill="#64748B">ph ftr idx=11</text>
+</g>
+<g id="layout-shape-7" data-name="灯片编号占位符 4" data-ph-type="sldNum">
+<rect x="904" y="666.67" width="283.5" height="33.17" fill="#F8FAFC" fill-opacity="0.18" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1"/><text x="912" y="684.67" font-size="12" fill="#64748B">ph sldNum idx=12</text>
+</g></svg>

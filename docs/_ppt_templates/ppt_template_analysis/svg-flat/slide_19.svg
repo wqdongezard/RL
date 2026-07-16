@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="layout-shape-4" data-name="图片 6">
+<image href="../assets/image5.png" x="0" y="39.33" width="1280" height="79.67" preserveAspectRatio="none"/>
+</g>
+<g id="layout-shape-5" data-name="矩形 4">
+<rect x="1068" y="52.67" width="200" height="53" fill="#B39B77" stroke="none" stroke-width="1"/>
+</g>
+<g id="layout-shape-6" data-name="图片 8">
+<image href="../assets/image6.png" x="1073.5" y="56.83" width="189" height="43" preserveAspectRatio="none"/>
+</g>
+<g id="shape-27650" data-name="标题 11" data-ph-type="title">
+<rect x="63.83" y="40.33" width="721.67" height="74.17" fill="none"/>
+</g>
+<g id="shape-27651" data-name="对象 10">
+<image href="../assets/image19.png" x="126.17" y="151.67" width="1025.17" height="487.67" preserveAspectRatio="none"/>
+<rect x="126.17" y="151.67" width="1025.17" height="22" fill="#FFFFFF" fill-opacity="0.82" stroke="#999999" stroke-width="0.5"/><text x="132.17" y="166.67" font-size="11" fill="#666666">[ole preview]</text>
+</g>
+<g id="shape-27652" data-name="文本框 1">
+<rect x="864.83" y="385.5" width="56.67" height="35.33" fill="none" stroke="none"/>
+<text x="874.43" y="408.43" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.33" fill="#B89F7A"><tspan fill="#B89F7A" font-size="21.33">810</tspan></text>
+</g></svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+<rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="header"><rect x="0" y="0" width="1280" height="80" fill="url(#hg15)"/><defs><linearGradient id="hg15" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#006DB8"/><stop offset="100%" stop-color="#6096E6"/></linearGradient></defs><text x="64" y="50" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF">未来展望</text></g>
+<g id="future-1" transform="translate(64, 110)">
+<rect x="0" y="0" width="220" height="500" rx="12" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<rect x="0" y="0" width="220" height="6" rx="3" fill="#6096E6"/>
+<use data-icon="tabler-outline/world" x="80" y="30" width="50" height="50" fill="#6096E6"/>
+<text x="110" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#262626">外部泛化</text>
+<text x="20" y="140" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" fill="#595959">
+<tspan x="20" dy="0">扩展实验协议</tspan>
+<tspan x="20" dy="24">验证跨测试集</tspan>
+<tspan x="20" dy="24">泛化能力</tspan>
+</text>
+</g>
+<g id="future-2" transform="translate(310, 110)">
+<rect x="0" y="0" width="220" height="500" rx="12" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<rect x="0" y="0" width="220" height="6" rx="3" fill="#58B6E5"/>
+<use data-icon="tabler-outline/eye" x="80" y="30" width="50" height="50" fill="#58B6E5"/>
+<text x="110" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#262626">状态增强</text>
+<text x="20" y="140" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" fill="#595959">
+<tspan x="20" dy="0">增强状态表示</tspan>
+<tspan x="20" dy="24">与任务表征</tspan>
+<tspan x="20" dy="24">提升决策精度</tspan>
+</text>
+</g>
+<g id="future-3" transform="translate(556, 110)">
+<rect x="0" y="0" width="220" height="500" rx="12" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<rect x="0" y="0" width="220" height="6" rx="3" fill="#56CA95"/>
+<use data-icon="tabler-outline/chart-bar" x="80" y="30" width="50" height="50" fill="#56CA95"/>
+<text x="110" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#262626">基线扩展</text>
+<text x="20" y="140" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" fill="#595959">
+<tspan x="20" dy="0">扩展对比基线</tspan>
+<tspan x="20" dy="24">与消融深度</tspan>
+</text>
+</g>
+<g id="future-4" transform="translate(802, 110)">
+<rect x="0" y="0" width="220" height="500" rx="12" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<rect x="0" y="0" width="220" height="6" rx="3" fill="#FFBA55"/>
+<use data-icon="tabler-outline/bulb" x="80" y="30" width="50" height="50" fill="#FFBA55"/>
+<text x="110" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#262626">理论分析</text>
+<text x="20" y="140" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" fill="#595959">
+<tspan x="20" dy="0">加强理论分析</tspan>
+<tspan x="20" dy="24">与可解释性</tspan>
+</text>
+</g>
+<g id="future-5" transform="translate(1048, 110)">
+<rect x="0" y="0" width="168" height="500" rx="12" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+<rect x="0" y="0" width="168" height="6" rx="3" fill="#EC5F74"/>
+<use data-icon="tabler-outline/users" x="54" y="30" width="50" height="50" fill="#EC5F74"/>
+<text x="84" y="105" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="16" font-weight="bold" fill="#262626">多智能体</text>
+<text x="20" y="140" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" fill="#595959">
+<tspan x="20" dy="0">多智能体</tspan>
+<tspan x="20" dy="24">参数控制</tspan>
+<tspan x="20" dy="24">架构</tspan>
+</text>
+</g>
+<g id="footer"><line x1="64" y1="660" x2="1216" y2="660" stroke="#E8E8E8" stroke-width="1"/><text x="64" y="690" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="12" fill="#8C8C8C">2026年5月</text><text x="1216" y="690" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#8C8C8C">25</text></g>
+</svg>

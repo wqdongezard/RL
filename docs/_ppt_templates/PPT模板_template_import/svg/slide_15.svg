@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><g id="shape-23553" data-name="标题 8" data-ph-type="title">
+<rect x="63.83" y="40.33" width="721.67" height="74.17" fill="none"/>
+</g>
+<g id="shape-23554" data-name="图片 1">
+<image href="../assets/image9.jpeg" x="112.17" y="139.33" width="436.17" height="244.67" preserveAspectRatio="none"/>
+</g>
+<g id="shape-23555" data-name="图片 2">
+<image href="../assets/image10.jpeg" x="112.17" y="406.33" width="436.17" height="244.67" preserveAspectRatio="none"/>
+</g>
+<g id="shape-23556" data-name="组合 10">
+<g id="shape-4" data-name="Title 6">
+<rect x="636.5" y="189.33" width="539.67" height="59.33" fill="none" stroke-width="0.333" stroke="none" stroke-dasharray="4 4"/>
+<text x="644.06" y="238.49" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="42.67" fill="#262626" font-weight="bold" letter-spacing="4"><tspan fill="#262626" font-size="42.67" font-weight="bold" letter-spacing="4">点击输入大标题</tspan></text>
+</g>
+<g id="shape-5" data-name="Title 6">
+<rect x="636.5" y="262.33" width="539.67" height="71.67" fill="none" stroke-width="0.333" stroke="none" stroke-dasharray="4 4"/>
+<text x="644.06" y="284.25" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑 Light&quot;, &quot;微软雅黑&quot;, sans-serif" font-size="21.33" fill="#404040" letter-spacing="0.67"><tspan fill="#404040" font-size="21.33" letter-spacing="0.67">点击输入正文</tspan></text>
+</g>
+</g>
+<g id="shape-23559" data-name="组合 11">
+<g id="shape-6" data-name="Title 6">
+<rect x="636.5" y="456" width="539.67" height="59.33" fill="none" stroke-width="0.333" stroke="none" stroke-dasharray="4 4"/>
+<text x="644.06" y="505.15" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="42.67" fill="#262626" font-weight="bold" letter-spacing="4"><tspan fill="#262626" font-size="42.67" font-weight="bold" letter-spacing="4">点击输入大标题</tspan></text>
+</g>
+<g id="shape-7" data-name="Title 6">
+<rect x="636.5" y="529.67" width="539.67" height="71.67" fill="none" stroke-width="0.333" stroke="none" stroke-dasharray="4 4"/>
+<text x="644.06" y="551.58" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑 Light&quot;, &quot;微软雅黑&quot;, sans-serif" font-size="21.33" fill="#404040" letter-spacing="0.67"><tspan fill="#404040" font-size="21.33" letter-spacing="0.67">点击输入正文</tspan></text>
+</g>
+</g>
+<g id="shape-13" data-name="日期占位符 12" data-ph-type="dt">
+<rect x="92.33" y="666.67" width="283.5" height="33.17" fill="none"/>
+<text x="101.93" y="691.87" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">2026/5/24</tspan></text>
+</g>
+<g id="shape-14" data-name="页脚占位符 13" data-ph-type="ftr">
+<rect x="432.17" y="666.67" width="415.67" height="33.17" fill="none"/>
+</g>
+<g id="shape-18" data-name="灯片编号占位符 17" data-ph-type="sldNum">
+<rect x="904" y="666.67" width="283.5" height="33.17" fill="none"/>
+<text x="913.6" y="691.87" text-anchor="start" xml:space="preserve" font-family="sans-serif" font-size="24" fill="#000000"><tspan fill="#000000" font-size="24">15</tspan></text>
+</g></svg>

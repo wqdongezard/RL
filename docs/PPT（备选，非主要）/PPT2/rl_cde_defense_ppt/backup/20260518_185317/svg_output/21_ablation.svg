@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">消融实验 — 总体对比</text>
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">动态动作选择是核心，违约/可行奖励缺一不可，策略引导提升稳健性</text>
+
+  <!-- 消融对比表 -->
+  <g id="ablationTable">
+    <rect x="40" y="135" width="1200" height="35" fill="#003366" rx="4"/>
+    <text x="140" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="bold">变体</text>
+    <text x="290" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="bold">STR</text>
+    <text x="400" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="bold">NTR</text>
+    <text x="520" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="bold">平均PIR</text>
+    <text x="650" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="bold">RTS</text>
+    <text x="780" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="bold">改进/退化</text>
+    <text x="920" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="bold">证据等级</text>
+    <text x="1100" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="bold">关键发现</text>
+
+    <!-- Full -->
+    <rect x="40" y="175" width="1200" height="45" fill="#E8F4FC" rx="4"/>
+    <text x="140" y="200" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">RL-CDE-Full</text>
+    <text x="290" y="200" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">58.82%</text>
+    <text x="400" y="200" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">5.88%</text>
+    <text x="520" y="200" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">14.40%</text>
+    <text x="650" y="200" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">52.548</text>
+    <text x="780" y="200" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">10/17, 1</text>
+    <text x="920" y="200" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">strong</text>
+    <text x="1100" y="200" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">基准参照</text>
+
+    <!-- Fixed Action -->
+    <rect x="40" y="225" width="1200" height="45" fill="#FFF5F5" rx="4"/>
+    <text x="140" y="250" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">Fixed Action</text>
+    <text x="290" y="250" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">23.53%</text>
+    <text x="400" y="250" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">52.94%</text>
+    <text x="520" y="250" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">-17.85%</text>
+    <text x="650" y="250" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">-6.2e6</text>
+    <text x="780" y="250" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">4/17, 9</text>
+    <text x="920" y="250" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">limited</text>
+    <text x="1100" y="250" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">动态动作选择是核心</text>
+
+    <!-- Heuristic-Only -->
+    <rect x="40" y="275" width="1200" height="45" fill="#FFFFFF" rx="4"/>
+    <text x="140" y="300" text-anchor="middle" fill="#FFA500" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">Heuristic-Only</text>
+    <text x="290" y="300" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">64.71%</text>
+    <text x="400" y="300" text-anchor="middle" fill="#FFA500" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">11.76%</text>
+    <text x="520" y="300" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">18.99%</text>
+    <text x="650" y="300" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">51.973</text>
+    <text x="780" y="300" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">11/17, 2</text>
+    <text x="920" y="300" text-anchor="middle" fill="#FFA500" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">moderate</text>
+    <text x="1100" y="300" text-anchor="middle" fill="#FFA500" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">动作集中于 repair_first(42%)</text>
+
+    <!-- No Violation Reward -->
+    <rect x="40" y="325" width="1200" height="45" fill="#FFF5F5" rx="4"/>
+    <text x="140" y="350" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">No Violation</text>
+    <text x="290" y="350" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">52.94%</text>
+    <text x="400" y="350" text-anchor="middle" fill="#FFA500" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">11.76%</text>
+    <text x="520" y="350" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">6.30%</text>
+    <text x="650" y="350" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">-71.744</text>
+    <text x="780" y="350" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">9/17, 2</text>
+    <text x="920" y="350" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">limited</text>
+    <text x="1100" y="350" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">违约信号不可替代</text>
+
+    <!-- No Feasibility Reward -->
+    <rect x="40" y="375" width="1200" height="45" fill="#FFFFFF" rx="4"/>
+    <text x="140" y="400" text-anchor="middle" fill="#FFA500" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">No Feasibility</text>
+    <text x="290" y="400" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">52.94%</text>
+    <text x="400" y="400" text-anchor="middle" fill="#FFA500" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">11.76%</text>
+    <text x="520" y="400" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">6.67%</text>
+    <text x="650" y="400" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">27.030</text>
+    <text x="780" y="400" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">9/17, 2</text>
+    <text x="920" y="400" text-anchor="middle" fill="#FFA500" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">moderate</text>
+    <text x="1100" y="400" text-anchor="middle" fill="#FFA500" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">可行率信号同样关键</text>
+
+    <!-- No Policy Guidance -->
+    <rect x="40" y="425" width="1200" height="45" fill="#FFFFFF" rx="4"/>
+    <text x="140" y="450" text-anchor="middle" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">No Policy Guide</text>
+    <text x="290" y="450" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">70.59%</text>
+    <text x="400" y="450" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">0.00%</text>
+    <text x="520" y="450" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">15.77%</text>
+    <text x="650" y="450" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">46.046</text>
+    <text x="780" y="450" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">12/17, 0</text>
+    <text x="920" y="450" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13">strong</text>
+    <text x="1100" y="450" text-anchor="middle" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">策略护栏提升稳健性</text>
+  </g>
+
+  <!-- 消融概览图 -->
+  <g id="ablationChart">
+    <image href="../images/fig5_10_ablation_heuristic_only_task_improvements.png" x="40" y="485" width="600" height="215" preserveAspectRatio="xMidYMid meet"/>
+    <image href="../images/fig5_12_ablation_fixed_action_task_improvements.png" x="660" y="485" width="580" height="215" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第五章 实验与结果分析</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">21 / 25</text>
+</svg>

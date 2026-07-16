@@ -1,0 +1,1185 @@
+{
+  "source": {
+    "pptx": "D:\\Code\\Python\\RL\\docs\\PPT模板.pptx",
+    "name": "PPT模板.pptx"
+  },
+  "slideSize": {
+    "width_emu": 12192000,
+    "height_emu": 6858000,
+    "width_px": 1280,
+    "height_px": 720
+  },
+  "theme": {
+    "colors": {
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0F1423",
+      "lt2": "#FFFFFF",
+      "accent1": "#6096E6",
+      "accent2": "#58B6E5",
+      "accent3": "#56CA95",
+      "accent4": "#FFBA55",
+      "accent5": "#F18870",
+      "accent6": "#EC5F74",
+      "hlink": "#0563C1",
+      "folHlink": "#954D72"
+    },
+    "fonts": {
+      "majorLatin": "Arial",
+      "minorLatin": "Arial",
+      "minorEastAsia": "微软雅黑"
+    }
+  },
+  "assets": {
+    "exportDir": "assets",
+    "commonAssets": [
+      "image1.png",
+      "image5.png",
+      "image6.png"
+    ],
+    "allAssets": [
+      "image1.png",
+      "image10.jpeg",
+      "image11.jpeg",
+      "image12.jpeg",
+      "image13.jpeg",
+      "image14.jpeg",
+      "image15.jpeg",
+      "image16.jpeg",
+      "image17.jpeg",
+      "image18.jpeg",
+      "image19.png",
+      "image2.png",
+      "image3.jpeg",
+      "image4.png",
+      "image5.png",
+      "image6.png",
+      "image7.png",
+      "image8.png",
+      "image9.jpeg"
+    ],
+    "assetMap": {
+      "ppt/media/image1.png": "image1.png",
+      "ppt/media/image2.png": "image2.png",
+      "ppt/media/image5.png": "image5.png",
+      "ppt/media/image6.png": "image6.png",
+      "ppt/media/image3.jpeg": "image3.jpeg",
+      "ppt/media/image4.png": "image4.png",
+      "ppt/media/image8.png": "image8.png",
+      "ppt/media/image18.jpeg": "image18.jpeg",
+      "ppt/media/image15.jpeg": "image15.jpeg",
+      "ppt/media/image10.jpeg": "image10.jpeg",
+      "ppt/media/image17.jpeg": "image17.jpeg",
+      "ppt/media/image9.jpeg": "image9.jpeg",
+      "ppt/media/image11.jpeg": "image11.jpeg",
+      "ppt/media/image7.png": "image7.png",
+      "ppt/media/image19.png": "image19.png",
+      "ppt/media/image12.jpeg": "image12.jpeg",
+      "ppt/media/image13.jpeg": "image13.jpeg",
+      "ppt/media/image14.jpeg": "image14.jpeg",
+      "ppt/media/image16.jpeg": "image16.jpeg"
+    }
+  },
+  "pageTypeCandidates": {
+    "chapter_candidate": [
+      17,
+      19
+    ],
+    "content_candidate": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      20
+    ],
+    "cover_candidate": [
+      1
+    ],
+    "ending_candidate": [
+      21
+    ],
+    "toc_candidate": [
+      2
+    ]
+  },
+  "layouts": [
+    {
+      "path": "ppt/slideLayouts/slideLayout1.xml",
+      "name": "slideLayout1.xml",
+      "svgFile": "layout_01_slideLayout1.svg",
+      "parentPath": "ppt/slideMasters/slideMaster1.xml",
+      "themePath": null,
+      "theme": null,
+      "backgroundAsset": null,
+      "imageAssets": [],
+      "placeholders": [
+        {
+          "type": "dt",
+          "idx": "10",
+          "size": "half",
+          "orient": null,
+          "geometry": null,
+          "textSamples": [
+            "2026/5/24"
+          ]
+        },
+        {
+          "type": "ftr",
+          "idx": "11",
+          "size": "quarter",
+          "orient": null,
+          "geometry": null,
+          "textSamples": []
+        },
+        {
+          "type": "sldNum",
+          "idx": "12",
+          "size": "quarter",
+          "orient": null,
+          "geometry": null,
+          "textSamples": [
+            "‹#›"
+          ]
+        }
+      ],
+      "textSamples": [
+        "2026/5/24",
+        "‹#›"
+      ],
+      "textCount": 2,
+      "shapeCount": 5,
+      "usedBySlides": [
+        1
+      ]
+    },
+    {
+      "path": "ppt/slideLayouts/slideLayout2.xml",
+      "name": "slideLayout2.xml",
+      "svgFile": "layout_02_slideLayout2.svg",
+      "parentPath": "ppt/slideMasters/slideMaster1.xml",
+      "themePath": null,
+      "theme": null,
+      "backgroundAsset": null,
+      "imageAssets": [
+        "image1.png",
+        "image2.png"
+      ],
+      "placeholders": [
+        {
+          "type": "dt",
+          "idx": "10",
+          "size": "half",
+          "orient": null,
+          "geometry": {
+            "x": 92,
+            "y": 667,
+            "width": 284,
+            "height": 33
+          },
+          "textSamples": [
+            "2026/5/24"
+          ]
+        },
+        {
+          "type": "ftr",
+          "idx": "11",
+          "size": "quarter",
+          "orient": null,
+          "geometry": {
+            "x": 432,
+            "y": 667,
+            "width": 416,
+            "height": 33
+          },
+          "textSamples": []
+        },
+        {
+          "type": "sldNum",
+          "idx": "12",
+          "size": "quarter",
+          "orient": null,
+          "geometry": {
+            "x": 904,
+            "y": 667,
+            "width": 284,
+            "height": 33
+          },
+          "textSamples": [
+            "‹#›"
+          ]
+        }
+      ],
+      "textSamples": [
+        "2026/5/24",
+        "‹#›"
+      ],
+      "textCount": 2,
+      "shapeCount": 8,
+      "usedBySlides": [
+        2
+      ]
+    },
+    {
+      "path": "ppt/slideLayouts/slideLayout3.xml",
+      "name": "slideLayout3.xml",
+      "svgFile": "layout_03_slideLayout3.svg",
+      "parentPath": "ppt/slideMasters/slideMaster1.xml",
+      "themePath": null,
+      "theme": null,
+      "backgroundAsset": null,
+      "imageAssets": [
+        "image1.png",
+        "image3.jpeg",
+        "image4.png"
+      ],
+      "placeholders": [
+        {
+          "type": "body",
+          "idx": "16",
+          "size": "quarter",
+          "orient": null,
+          "geometry": {
+            "x": 720,
+            "y": 425,
+            "width": 211,
+            "height": 43
+          },
+          "textSamples": [
+            "单击此处编辑副标题"
+          ]
+        },
+        {
+          "type": "body",
+          "idx": "15",
+          "size": "quarter",
+          "orient": null,
+          "geometry": {
+            "x": 720,
+            "y": 475,
+            "width": 211,
+            "height": 43
+          },
+          "textSamples": [
+            "单击此处编辑副标题"
+          ]
+        },
+        {
+          "type": "body",
+          "idx": "14",
+          "size": null,
+          "orient": null,
+          "geometry": {
+            "x": 720,
+            "y": 346,
+            "width": 457,
+            "height": 39
+          },
+          "textSamples": [
+            "单击此处编辑副标题"
+          ]
+        },
+        {
+          "type": "title",
+          "idx": "13",
+          "size": null,
+          "orient": null,
+          "geometry": {
+            "x": 719,
+            "y": 202,
+            "width": 458,
+            "height": 123
+          },
+          "textSamples": [
+            "编辑标题"
+          ]
+        },
+        {
+          "type": "dt",
+          "idx": "17",
+          "size": "half",
+          "orient": null,
+          "geometry": {
+            "x": 92,
+            "y": 667,
+            "width": 284,
+            "height": 33
+          },
+          "textSamples": [
+            "2026/5/24"
+          ]
+        },
+        {
+          "type": "ftr",
+          "idx": "18",
+          "size": "quarter",
+          "orient": null,
+          "geometry": {
+            "x": 432,
+            "y": 667,
+            "width": 416,
+            "height": 33
+          },
+          "textSamples": []
+        },
+        {
+          "type": "sldNum",
+          "idx": "19",
+          "size": "quarter",
+          "orient": null,
+          "geometry": {
+            "x": 904,
+            "y": 667,
+            "width": 284,
+            "height": 33
+          },
+          "textSamples": [
+            "‹#›"
+          ]
+        }
+      ],
+      "textSamples": [
+        "单击此处编辑副标题",
+        "单击此处编辑副标题",
+        "单击此处编辑副标题",
+        "编辑标题",
+        "2026/5/24",
+        "‹#›"
+      ],
+      "textCount": 6,
+      "shapeCount": 12,
+      "usedBySlides": [
+        3
+      ]
+    },
+    {
+      "path": "ppt/slideLayouts/slideLayout4.xml",
+      "name": "slideLayout4.xml",
+      "svgFile": "layout_04_slideLayout4.svg",
+      "parentPath": "ppt/slideMasters/slideMaster1.xml",
+      "themePath": null,
+      "theme": null,
+      "backgroundAsset": null,
+      "imageAssets": [
+        "image5.png",
+        "image6.png"
+      ],
+      "placeholders": [
+        {
+          "type": null,
+          "idx": "1",
+          "size": null,
+          "orient": null,
+          "geometry": {
+            "x": 64,
+            "y": 156,
+            "width": 1152,
+            "height": 500
+          },
+          "textSamples": [
+            "单击此处编辑母版文本样式",
+            "第二级"
+          ]
+        },
+        {
+          "type": "title",
+          "idx": null,
+          "size": null,
+          "orient": null,
+          "geometry": {
+            "x": 64,
+            "y": 40,
+            "width": 722,
+            "height": 74
+          },
+          "textSamples": [
+            "单击此处编辑母版标题样式"
+          ]
+        },
+        {
+          "type": "dt",
+          "idx": "10",
+          "size": "half",
+          "orient": null,
+          "geometry": null,
+          "textSamples": [
+            "2026/5/24"
+          ]
+        },
+        {
+          "type": "ftr",
+          "idx": "11",
+          "size": "quarter",
+          "orient": null,
+          "geometry": null,
+          "textSamples": []
+        },
+        {
+          "type": "sldNum",
+          "idx": "12",
+          "size": "quarter",
+          "orient": null,
+          "geometry": null,
+          "textSamples": [
+            "‹#›"
+          ]
+        }
+      ],
+      "textSamples": [
+        "单击此处编辑母版文本样式",
+        "第二级",
+        "第三级",
+        "第四级",
+        "第五级",
+        "单击此处编辑母版标题样式"
+      ],
+      "textCount": 8,
+      "shapeCount": 10,
+      "usedBySlides": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "path": "ppt/slideLayouts/slideLayout5.xml",
+      "name": "slideLayout5.xml",
+      "svgFile": "layout_05_slideLayout5.svg",
+      "parentPath": "ppt/slideMasters/slideMaster1.xml",
+      "themePath": null,
+      "theme": null,
+      "backgroundAsset": null,
+      "imageAssets": [
+        "image1.png"
+      ],
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": "13",
+          "size": null,
+          "orient": null,
+          "geometry": {
+            "x": 336,
+            "y": 262,
+            "width": 608,
+            "height": 147
+          },
+          "textSamples": [
+            "编辑标题"
+          ]
+        },
+        {
+          "type": "body",
+          "idx": "14",
+          "size": null,
+          "orient": null,
+          "geometry": {
+            "x": 336,
+            "y": 420,
+            "width": 608,
+            "height": 50
+          },
+          "textSamples": [
+            "单击此处编辑文本"
+          ]
+        },
+        {
+          "type": "dt",
+          "idx": "15",
+          "size": "half",
+          "orient": null,
+          "geometry": null,
+          "textSamples": [
+            "2026/5/24"
+          ]
+        },
+        {
+          "type": "ftr",
+          "idx": "16",
+          "size": "quarter",
+          "orient": null,
+          "geometry": null,
+          "textSamples": []
+        },
+        {
+          "type": "sldNum",
+          "idx": "17",
+          "size": "quarter",
+          "orient": null,
+          "geometry": null,
+          "textSamples": [
+            "‹#›"
+          ]
+        }
+      ],
+      "textSamples": [
+        "编辑标题",
+        "单击此处编辑文本",
+        "2026/5/24",
+        "‹#›"
+      ],
+      "textCount": 4,
+      "shapeCount": 11,
+      "usedBySlides": [
+        21
+      ]
+    }
+  ],
+  "masters": [
+    {
+      "path": "ppt/slideMasters/slideMaster1.xml",
+      "name": "slideMaster1.xml",
+      "svgFile": "master_01_slideMaster1.svg",
+      "parentPath": null,
+      "themePath": "ppt/theme/theme1.xml",
+      "theme": {
+        "colors": {
+          "dk1": "#000000",
+          "lt1": "#FFFFFF",
+          "dk2": "#0F1423",
+          "lt2": "#FFFFFF",
+          "accent1": "#6096E6",
+          "accent2": "#58B6E5",
+          "accent3": "#56CA95",
+          "accent4": "#FFBA55",
+          "accent5": "#F18870",
+          "accent6": "#EC5F74",
+          "hlink": "#0563C1",
+          "folHlink": "#954D72"
+        },
+        "fonts": {
+          "majorLatin": "Arial",
+          "minorLatin": "Arial",
+          "minorEastAsia": "微软雅黑"
+        }
+      },
+      "backgroundAsset": null,
+      "imageAssets": [],
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": "4294967295",
+          "size": null,
+          "orient": null,
+          "geometry": {
+            "x": 64,
+            "y": 64,
+            "width": 1152,
+            "height": 74
+          },
+          "textSamples": [
+            "单击此处编辑母版标题样式"
+          ]
+        },
+        {
+          "type": "body",
+          "idx": "4294967295",
+          "size": null,
+          "orient": null,
+          "geometry": {
+            "x": 64,
+            "y": 157,
+            "width": 1152,
+            "height": 500
+          },
+          "textSamples": [
+            "单击此处编辑母版文本样式",
+            "第二级"
+          ]
+        },
+        {
+          "type": "dt",
+          "idx": "2",
+          "size": "half",
+          "orient": null,
+          "geometry": {
+            "x": 64,
+            "y": 663,
+            "width": 283,
+            "height": 33
+          },
+          "textSamples": [
+            "2026/5/24"
+          ]
+        },
+        {
+          "type": "ftr",
+          "idx": "3",
+          "size": "quarter",
+          "orient": null,
+          "geometry": {
+            "x": 432,
+            "y": 663,
+            "width": 416,
+            "height": 33
+          },
+          "textSamples": []
+        },
+        {
+          "type": "sldNum",
+          "idx": "4",
+          "size": "quarter",
+          "orient": null,
+          "geometry": {
+            "x": 932,
+            "y": 663,
+            "width": 284,
+            "height": 33
+          },
+          "textSamples": [
+            "‹#›"
+          ]
+        }
+      ],
+      "textSamples": [
+        "单击此处编辑母版标题样式",
+        "单击此处编辑母版文本样式",
+        "第二级",
+        "第三级",
+        "第四级",
+        "第五级"
+      ],
+      "textCount": 8,
+      "shapeCount": 7,
+      "usedBySlides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "index": 1,
+      "name": "slide1.xml",
+      "svgFile": "slide_01.svg",
+      "flatSvgFile": "slide_01.svg",
+      "slidePath": "ppt/slides/slide1.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout1.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [
+        "image1.png",
+        "image7.png",
+        "image8.png"
+      ],
+      "textSamples": [
+        "地球科学学院宣讲会",
+        "CHINA UNIVERSITY OF",
+        "GEOSCIENCES",
+        "XXXX",
+        "年",
+        "XX"
+      ],
+      "textCount": 6,
+      "shapeCount": 12,
+      "pageType": "cover_candidate"
+    },
+    {
+      "index": 2,
+      "name": "slide2.xml",
+      "svgFile": "slide_02.svg",
+      "flatSvgFile": "slide_02.svg",
+      "slidePath": "ppt/slides/slide2.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout2.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [],
+      "textSamples": [
+        "目录",
+        "添加标题",
+        "点击此处添加正文，言简意赅的阐述观点。",
+        "01",
+        "02",
+        "添加标题"
+      ],
+      "textCount": 6,
+      "shapeCount": 7,
+      "pageType": "toc_candidate"
+    },
+    {
+      "index": 3,
+      "name": "slide3.xml",
+      "svgFile": "slide_03.svg",
+      "flatSvgFile": "slide_03.svg",
+      "slidePath": "ppt/slides/slide3.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout3.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [],
+      "textSamples": [
+        "2026/5/24",
+        "3",
+        "单击此处编辑副标题",
+        "单击此处编辑副标题",
+        "单击此处编辑副标题",
+        "编辑标题"
+      ],
+      "textCount": 6,
+      "shapeCount": 9,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 4,
+      "name": "slide4.xml",
+      "svgFile": "slide_04.svg",
+      "flatSvgFile": "slide_04.svg",
+      "slidePath": "ppt/slides/slide4.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [],
+      "textSamples": [
+        "单击此处添加标题",
+        "单击此处添加正文",
+        "2026/5/24",
+        "4",
+        "点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。"
+      ],
+      "textCount": 5,
+      "shapeCount": 8,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 5,
+      "name": "slide5.xml",
+      "svgFile": "slide_05.svg",
+      "flatSvgFile": "slide_05.svg",
+      "slidePath": "ppt/slides/slide5.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [],
+      "textSamples": [
+        "添加标题",
+        "单击此处添加文本",
+        "添加标题",
+        "单击此处添加文本",
+        "添加标题",
+        "单击此处添加文本"
+      ],
+      "textCount": 6,
+      "shapeCount": 18,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 6,
+      "name": "slide6.xml",
+      "svgFile": "slide_06.svg",
+      "flatSvgFile": "slide_06.svg",
+      "slidePath": "ppt/slides/slide6.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [],
+      "textSamples": [
+        "点击此处添加正文，文字是您思想的提炼，请言简意赅的阐述您的观点。",
+        "点击此处添加正文，言简意赅的阐述观点。",
+        "点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。",
+        "点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。",
+        "点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。",
+        "点击此处添加正文，文字是您思想的提炼，请言简意赅的阐述您的观点。"
+      ],
+      "textCount": 6,
+      "shapeCount": 8,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 7,
+      "name": "slide7.xml",
+      "svgFile": "slide_07.svg",
+      "flatSvgFile": "slide_07.svg",
+      "slidePath": "ppt/slides/slide7.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [],
+      "textSamples": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。",
+        "单击此处添加小标题"
+      ],
+      "textCount": 6,
+      "shapeCount": 26,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 8,
+      "name": "slide8.xml",
+      "svgFile": "slide_08.svg",
+      "flatSvgFile": "slide_08.svg",
+      "slidePath": "ppt/slides/slide8.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [],
+      "textSamples": [
+        "添加标题",
+        "点击此处添加正文，言简意赅的阐述观点。",
+        "添加标题",
+        "点击此处添加正文，言简意赅的阐述观点。",
+        "添加标题",
+        "点击此处添加正文，言简意赅的阐述观点。"
+      ],
+      "textCount": 6,
+      "shapeCount": 22,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 9,
+      "name": "slide9.xml",
+      "svgFile": "slide_09.svg",
+      "flatSvgFile": "slide_09.svg",
+      "slidePath": "ppt/slides/slide9.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [],
+      "textSamples": [
+        "01",
+        "添加标题",
+        "点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。",
+        "02",
+        "添加标题",
+        "点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。"
+      ],
+      "textCount": 6,
+      "shapeCount": 25,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 10,
+      "name": "slide10.xml",
+      "svgFile": "slide_10.svg",
+      "flatSvgFile": "slide_10.svg",
+      "slidePath": "ppt/slides/slide10.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [],
+      "textSamples": [
+        "D",
+        "C",
+        "A",
+        "B",
+        "添加标题",
+        "添加标题"
+      ],
+      "textCount": 6,
+      "shapeCount": 34,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 11,
+      "name": "slide11.xml",
+      "svgFile": "slide_11.svg",
+      "flatSvgFile": "slide_11.svg",
+      "slidePath": "ppt/slides/slide11.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [],
+      "textSamples": [
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "点击此处添加正文，言简意赅的阐述观点。",
+        "添加标题"
+      ],
+      "textCount": 6,
+      "shapeCount": 43,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 12,
+      "name": "slide12.xml",
+      "svgFile": "slide_12.svg",
+      "flatSvgFile": "slide_12.svg",
+      "slidePath": "ppt/slides/slide12.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [],
+      "textSamples": [
+        "单击此处添加文本",
+        "添加标题",
+        "单击此处添加文本",
+        "添加标题",
+        "单击此处添加文本",
+        "添加标题"
+      ],
+      "textCount": 6,
+      "shapeCount": 30,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 13,
+      "name": "slide13.xml",
+      "svgFile": "slide_13.svg",
+      "flatSvgFile": "slide_13.svg",
+      "slidePath": "ppt/slides/slide13.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [],
+      "textSamples": [
+        "单击此处添加标题",
+        "点击此处添加正文，言简意赅的阐述观点。",
+        "点击此处添加正文，言简意赅的阐述观点。",
+        "单击此处添加标题",
+        "点击此处添加正文，言简意赅的阐述观点。",
+        "点击此处添加正文，言简意赅的阐述观点。"
+      ],
+      "textCount": 6,
+      "shapeCount": 16,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 14,
+      "name": "slide14.xml",
+      "svgFile": "slide_14.svg",
+      "flatSvgFile": "slide_14.svg",
+      "slidePath": "ppt/slides/slide14.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [],
+      "textSamples": [
+        "添加标题",
+        "点击此处添加正文，言简意赅的阐述观点。",
+        "添加标题",
+        "点击此处添加正文，言简意赅的阐述观点。",
+        "添加标题",
+        "点击此处添加正文，言简意赅的阐述观点。"
+      ],
+      "textCount": 6,
+      "shapeCount": 44,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 15,
+      "name": "slide15.xml",
+      "svgFile": "slide_15.svg",
+      "flatSvgFile": "slide_15.svg",
+      "slidePath": "ppt/slides/slide15.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [
+        "image9.jpeg",
+        "image10.jpeg"
+      ],
+      "textSamples": [
+        "点击输入大标题",
+        "点击输入正文",
+        "点击输入大标题",
+        "点击输入正文",
+        "2026/5/24",
+        "15"
+      ],
+      "textCount": 6,
+      "shapeCount": 10,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 16,
+      "name": "slide16.xml",
+      "svgFile": "slide_16.svg",
+      "flatSvgFile": "slide_16.svg",
+      "slidePath": "ppt/slides/slide16.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [
+        "image11.jpeg",
+        "image12.jpeg"
+      ],
+      "textSamples": [
+        "点击输入正文",
+        "2026/5/24",
+        "16",
+        "2026/5/24",
+        "16"
+      ],
+      "textCount": 5,
+      "shapeCount": 11,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 17,
+      "name": "slide17.xml",
+      "svgFile": "slide_17.svg",
+      "flatSvgFile": "slide_17.svg",
+      "slidePath": "ppt/slides/slide17.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [
+        "image13.jpeg",
+        "image14.jpeg",
+        "image15.jpeg"
+      ],
+      "textSamples": [
+        "点击输入正文",
+        "2026/5/24",
+        "17"
+      ],
+      "textCount": 3,
+      "shapeCount": 10,
+      "pageType": "chapter_candidate"
+    },
+    {
+      "index": 18,
+      "name": "slide18.xml",
+      "svgFile": "slide_18.svg",
+      "flatSvgFile": "slide_18.svg",
+      "slidePath": "ppt/slides/slide18.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [
+        "image16.jpeg",
+        "image17.jpeg",
+        "image18.jpeg"
+      ],
+      "textSamples": [
+        "点击输入正文",
+        "点击输入大标题",
+        "点击输入正文",
+        "输入大标题",
+        "点击输入正文",
+        "输入大标题"
+      ],
+      "textCount": 6,
+      "shapeCount": 17,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 19,
+      "name": "slide19.xml",
+      "svgFile": "slide_19.svg",
+      "flatSvgFile": "slide_19.svg",
+      "slidePath": "ppt/slides/slide19.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [
+        "image19.png"
+      ],
+      "textSamples": [
+        "810",
+        "0.22"
+      ],
+      "textCount": 2,
+      "shapeCount": 9,
+      "pageType": "chapter_candidate"
+    },
+    {
+      "index": 20,
+      "name": "slide20.xml",
+      "svgFile": "slide_20.svg",
+      "flatSvgFile": "slide_20.svg",
+      "slidePath": "ppt/slides/slide20.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout4.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [],
+      "textSamples": [
+        "点击此处添加正文，言简意赅的阐述观点。点击此处添加正文，言简意赅的阐述观点。",
+        "添加标题",
+        "补充详细说明",
+        "添加标题",
+        "补充详细说明",
+        "VS"
+      ],
+      "textCount": 6,
+      "shapeCount": 32,
+      "pageType": "content_candidate"
+    },
+    {
+      "index": 21,
+      "name": "slide21.xml",
+      "svgFile": "slide_21.svg",
+      "flatSvgFile": "slide_21.svg",
+      "slidePath": "ppt/slides/slide21.xml",
+      "layoutPath": "ppt/slideLayouts/slideLayout5.xml",
+      "masterPath": "ppt/slideMasters/slideMaster1.xml",
+      "backgroundAsset": null,
+      "backgroundSource": null,
+      "imageAssets": [],
+      "textSamples": [
+        "THANKS",
+        "单击此处添加文本具体内容"
+      ],
+      "textCount": 2,
+      "shapeCount": 4,
+      "pageType": "ending_candidate"
+    }
+  ]
+}

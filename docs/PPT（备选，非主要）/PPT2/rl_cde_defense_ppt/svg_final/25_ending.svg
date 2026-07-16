@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <rect x="0" y="0" width="1280" height="100" fill="#003366" />
+  <rect x="0" y="0" width="6" height="100" fill="#CC0000" />
+
+  
+  <g id="thankYou">
+    <text x="640" y="280" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="56" font-weight="bold">
+      感谢各位老师的指导与聆听
+    </text>
+
+    <text x="640" y="350" text-anchor="middle" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="24">
+      敬请批评指正
+    </text>
+  </g>
+
+  
+  <line x1="460" y1="395" x2="820" y2="395" stroke="#0066CC" stroke-width="2" />
+  <circle cx="640" cy="395" r="5" fill="#CC0000" />
+
+  
+  <g id="acknowledgment">
+    <path fill="#F5F7FA" d="M348,430 H932 A8,8 0 0 1 940,438 V572 A8,8 0 0 1 932,580 H348 A8,8 0 0 1 340,572 V438 A8,8 0 0 1 348,430 Z" />
+    <text x="640" y="470" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold">
+      感谢导师龚文引教授的悉心指导
+    </text>
+    <text x="640" y="505" text-anchor="middle" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16">
+      感谢实验室同学们的帮助与支持
+    </text>
+    <text x="640" y="540" text-anchor="middle" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16">
+      中国地质大学（武汉）计算机学院
+    </text>
+    <text x="640" y="565" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      空间信息与数字技术专业 · 2026年5月
+    </text>
+  </g>
+
+  
+  <rect x="0" y="665" width="1280" height="55" fill="#F5F7FA" />
+  <text x="640" y="698" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+    董文卿 · 基于强化学习的多任务约束优化算法研究
+  </text>
+  <text x="1220" y="698" text-anchor="end" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+    25 / 25
+  </text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+<rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="cover-decoration">
+<path d="M 692.16 0 L 1280 0 L 1280 720 L 512.17 720 L 692.16 0 Z" fill="#254F8F" fill-opacity="0.08" />
+<path d="M 1090.08 530.09 L 1284.92 530.09 L 1284.92 715.08 L 1090.08 530.09 Z" fill="#006DB8" fill-opacity="0.75" transform="rotate(90 1187.5 622.58)" />
+<path d="M 889.24 329.76 L 1095.56 329.76 L 1287.93 514.63 L 1287.93 712.9 L 889.24 329.76 Z" fill="#B39B77" fill-opacity="0.6" transform="rotate(90 1088.58 521.33)" />
+<path d="M 1018.07 542.17 L 1280 542.17 L 1280 662.83 L 901.33 662.83 L 1018.07 542.17 Z" fill="#006DB8" fill-opacity="0.9" />
+<path d="M 0 0 L 391.5 0 L 391.5 7.06 L 16.71 381.83 L 16.71 380.28 L 0 380.28 L 0 0 Z" fill="#B39B77" fill-opacity="0.5" />
+<path d="M 0.17 27.17 L 469.83 27.17 L 353.08 148 L 0.17 148 L 0.17 27.17 Z" fill="#006DB8" fill-opacity="0.6" />
+</g>
+<g id="cover-title">
+<text font-weight="bold" fill="#262626" font-size="48" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="80" y="280">基于强化学习的</text><text font-weight="bold" fill="#262626" font-size="48" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="80" y="340">多任务约束优化算法研究</text></g>
+<g id="cover-subtitle">
+<text fill="#595959" font-size="24" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="80" y="440">Research on Multi-task Constrained Optimization</text><text fill="#595959" font-size="24" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="80" y="476">Algorithm Based on Reinforcement Learning</text></g>
+<g id="cover-info">
+<text x="80" y="540" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="20" fill="#262626">
+<tspan>学士学位论文答辩</tspan>
+</text>
+<text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="80" y="580">中国地质大学（武汉）地球科学学院</text><text fill="#595959" font-size="16" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" x="80" y="608">导师：龚文引</text></g>
+<g id="cover-logo">
+<path fill="#006DB8" fill-opacity="0.1" d="M1004,30 H1236 A4,4 0 0 1 1240,34 V82 A4,4 0 0 1 1236,86 H1004 A4,4 0 0 1 1000,82 V34 A4,4 0 0 1 1004,30 Z" />
+<text x="1120" y="66" text-anchor="middle" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="14" font-weight="bold" fill="#006DB8">
+<tspan>CUG</tspan>
+</text>
+</g>
+<g id="cover-footer">
+<line x1="80" y1="660" x2="1200" y2="660" stroke="#E8E8E8" stroke-width="1" />
+<text x="80" y="690" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="12" fill="#8C8C8C">
+<tspan>2026年5月</tspan>
+</text>
+</g>
+</svg>

@@ -1,0 +1,190 @@
+<?xml version="1.0"?>
+<svg width="1880" height="1040" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="blueGrad" x1="0" x2="1" y1="0" y2="0">
+   <stop offset="0%" stop-color="#075BB9"/>
+   <stop offset="100%" stop-color="#1267CF"/>
+  </linearGradient>
+ </defs>
+ <g class="layer">
+  <title>Layer 1</title>
+  <text dominant-baseline="middle" fill="#113A77" font-family="Microsoft YaHei" font-size="38" font-weight="700" id="svg_1" text-anchor="middle" x="940" y="38">RL-CDE关键算法流程</text>
+  <rect fill="url(#blueGrad)" height="48" id="svg_2" rx="5" ry="5" width="335" x="20" y="80"/>
+  <text dominant-baseline="middle" fill="white" font-family="Microsoft YaHei" font-size="25" font-weight="700" id="svg_3" text-anchor="middle" x="187.5" y="104">1. 输入与任务集</text>
+  <rect fill="url(#blueGrad)" height="48" id="svg_4" rx="5" ry="5" width="1000" x="410" y="80"/>
+  <text dominant-baseline="middle" fill="white" font-family="Microsoft YaHei" font-size="25" font-weight="700" id="svg_5" text-anchor="middle" x="910" y="104">2. 训练阶段</text>
+  <rect fill="url(#blueGrad)" height="48" id="svg_6" rx="5" ry="5" width="390" x="1470" y="80"/>
+  <text dominant-baseline="middle" fill="white" font-family="Microsoft YaHei" font-size="25" font-weight="700" id="svg_7" text-anchor="middle" x="1665" y="104">3. 部署评估阶段</text>
+  <line id="svg_8" stroke="#9AA7B7" stroke-dasharray="10 10" stroke-width="2" x1="382" x2="382" y1="78" y2="995"/>
+  <line id="svg_9" stroke="#9AA7B7" stroke-dasharray="10 10" stroke-width="2" x1="1436" x2="1436" y1="78" y2="995"/>
+  <rect fill="#F8FBFF" height="128" id="svg_10" rx="8" ry="8" stroke="#1D5FBF" stroke-width="2" width="325" x="20" y="195"/>
+  <rect fill="white" height="60" id="svg_11" rx="5" ry="5" stroke="#0B57B8" stroke-width="4" width="46" x="45" y="231"/>
+  <rect fill="white" height="13" id="svg_12" rx="4" ry="4" stroke="#0B57B8" stroke-width="4" width="22" x="57" y="224"/>
+  <line id="svg_13" stroke="#0B57B8" stroke-width="4" x1="57" x2="76" y1="248" y2="248"/>
+  <line id="svg_14" stroke="#0B57B8" stroke-width="3" x1="81" x2="84" y1="246" y2="251"/>
+  <line id="svg_15" stroke="#0B57B8" stroke-width="4" x1="57" x2="76" y1="262" y2="262"/>
+  <line id="svg_16" stroke="#0B57B8" stroke-width="3" x1="81" x2="84" y1="260" y2="265"/>
+  <line id="svg_17" stroke="#0B57B8" stroke-width="4" x1="57" x2="76" y1="276" y2="276"/>
+  <line id="svg_18" stroke="#0B57B8" stroke-width="3" x1="81" x2="84" y1="274" y2="279"/>
+  <text dominant-baseline="auto" fill="#161616" font-family="Microsoft YaHei" font-size="25.65" font-weight="700" id="svg_19" text-anchor="start" transform="matrix(1 0 0 1 0 0)" x="116" y="235.7">约束优化任务集 T</text>
+  <text dominant-baseline="auto" fill="#161616" font-family="Microsoft YaHei" font-size="19.67" font-weight="400" id="svg_20" text-anchor="start" transform="matrix(1 0 0 1 0 0)" x="121" y="268.92">目标函数、约束条件</text>
+  <text dominant-baseline="auto" fill="#161616" font-family="Microsoft YaHei" font-size="20.18" font-weight="400" id="svg_21" text-anchor="start" transform="matrix(1 0 0 1 0 0)" x="103" y="303.36">变量边界、参考最优值等</text>
+  <rect fill="#F8FBFF" height="128" id="svg_22" rx="8" ry="8" stroke="#1D5FBF" stroke-width="2" width="325" x="20" y="380"/>
+  <circle cx="52" cy="446" fill="#0B57B8" id="svg_23" r="7"/>
+  <line id="svg_24" stroke="#0B57B8" stroke-width="5" x1="59" x2="97" y1="446" y2="426"/>
+  <line id="svg_25" stroke="#0B57B8" stroke-width="5" x1="59" x2="97" y1="446" y2="466"/>
+  <line id="svg_26" stroke="#0B57B8" stroke-width="4" x1="87" x2="101" y1="431" y2="423"/>
+  <polygon fill="#0B57B8" id="svg_27" points="101,423 95.96148851437012,431.63790495485887 91.00009913080179,422.9554735336143"/>
+  <line id="svg_28" stroke="#0B57B8" stroke-width="4" x1="87" x2="101" y1="461" y2="469"/>
+  <polygon fill="#0B57B8" id="svg_29" points="101,469 91.00009913080179,469.0445264663857 95.96148851437012,460.36209504514113"/>
+  <text dominant-baseline="auto" fill="#161616" font-family="Microsoft YaHei" font-size="28.54" font-weight="700" id="svg_30" text-anchor="start" transform="matrix(1 0 0 1 0 0)" x="138" y="420.35">动作空间 A</text>
+  <text dominant-baseline="auto" fill="#161616" font-family="Microsoft YaHei" font-size="18.87" font-weight="400" id="svg_31" text-anchor="start" transform="matrix(1 0 0 1 0 0)" x="101" y="456.47">baseline / explore / repair</text>
+  <text dominant-baseline="auto" fill="#161616" font-family="Microsoft YaHei" font-size="18.63" font-weight="400" id="svg_32" text-anchor="start" x="116" y="483.26">refine / stable_refine</text>
+  <rect fill="#F8FBFF" height="128" id="svg_33" rx="8" ry="8" stroke="#1D5FBF" stroke-width="2" width="325" x="20" y="565"/>
+  <rect fill="white" height="56" id="svg_34" rx="2" ry="2" stroke="#0B57B8" stroke-width="4" width="56" x="45" y="601"/>
+  <line id="svg_35" stroke="#0B57B8" stroke-width="3" x1="63.7" x2="63.7" y1="601" y2="657"/>
+  <line id="svg_36" stroke="#0B57B8" stroke-width="3" x1="45" x2="101" y1="619.7" y2="619.7"/>
+  <line id="svg_37" stroke="#0B57B8" stroke-width="3" x1="82.4" x2="82.4" y1="601" y2="657"/>
+  <line id="svg_38" stroke="#0B57B8" stroke-width="3" x1="45" x2="101" y1="638.4" y2="638.4"/>
+  <text dominant-baseline="auto" fill="#161616" font-family="Microsoft YaHei" font-size="29.7" font-weight="700" id="svg_39" text-anchor="start" transform="matrix(1 0 0 1 0 0)" x="130" y="605.54">共享 Q 表</text>
+  <text dominant-baseline="auto" fill="#161616" font-family="Microsoft YaHei" font-size="20.69" font-weight="400" id="svg_40" text-anchor="start" transform="matrix(1 0 0 1 0 0) matrix(1 0 0 1 0 0)" x="109" y="636.4">Q(s, a) 状态-动作价值</text>
+  <text dominant-baseline="auto" fill="#161616" font-family="Microsoft YaHei" font-size="19.1" font-weight="400" id="svg_41" text-anchor="start" transform="matrix(1 0 0 1 0 0)" x="125.07" y="669.19">跨任务共享控制经验</text>
+  <rect fill="#F8FBFF" height="128" id="svg_42" rx="8" ry="8" stroke="#1D5FBF" stroke-width="2" width="325" x="20" y="750"/>
+  <line id="svg_43" stroke="#0B57B8" stroke-width="6" x1="98" x2="106" y1="813" y2="813"/>
+  <line id="svg_44" stroke="#0B57B8" stroke-width="6" x1="91.56" x2="97.21" y1="828.56" y2="834.21"/>
+  <line id="svg_45" stroke="#0B57B8" stroke-width="6" x1="76" x2="76" y1="835" y2="843"/>
+  <line id="svg_46" stroke="#0B57B8" stroke-width="6" x1="60.44" x2="54.79" y1="828.56" y2="834.21"/>
+  <line id="svg_47" stroke="#0B57B8" stroke-width="6" x1="54" x2="46" y1="813" y2="813"/>
+  <line id="svg_48" stroke="#0B57B8" stroke-width="6" x1="60.44" x2="54.79" y1="797.44" y2="791.79"/>
+  <line id="svg_49" stroke="#0B57B8" stroke-width="6" x1="76" x2="76" y1="791" y2="783"/>
+  <line id="svg_50" stroke="#0B57B8" stroke-width="6" x1="91.56" x2="97.21" y1="797.44" y2="791.79"/>
+  <circle cx="76" cy="813" fill="none" id="svg_51" r="23" stroke="#0B57B8" stroke-width="5"/>
+  <circle cx="76" cy="813" fill="none" id="svg_52" r="9" stroke="#0B57B8" stroke-width="5"/>
+  <text dominant-baseline="auto" fill="#161616" font-family="Microsoft YaHei" font-size="26.06" font-weight="700" id="svg_53" text-anchor="start" transform="matrix(1 0 0 1 0 0)" x="116" y="788.2">CDE 参数接口</text>
+  <text dominant-baseline="auto" fill="#161616" font-family="Microsoft YaHei" font-size="20.06" font-weight="400" id="svg_54" text-anchor="start" transform="matrix(1 0 0 1 0 0)" x="121" y="823.11">F、CR、局部搜索</text>
+  <text dominant-baseline="auto" fill="#161616" font-family="Microsoft YaHei" font-size="19.08" font-weight="400" id="svg_55" text-anchor="start" x="117" y="852.6">约束修复、epsilon-level</text>
+  <rect fill="white" height="70" id="svg_56" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="315" x="445" y="150"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="22.85" font-weight="400" id="svg_57" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="598.5" y="173.73">2.1 任务采样</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="19.97" font-weight="400" id="svg_58" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="603.5" y="205.6">difficulty_weighted / balanced</text>
+  <line id="svg_59" stroke="#1A1A1A" stroke-width="2.4" x1="602.5" x2="602.5" y1="220" y2="240"/>
+  <polygon fill="#1A1A1A" id="svg_60" points="602.5,240 597.5,231.3397459621556 607.5,231.3397459621556"/>
+  <rect fill="white" height="60" id="svg_61" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="315" x="445" y="250"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="25.83" font-weight="400" id="svg_62" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="595.5" y="280.84">2.2 初始化种群 P0</text>
+  <line id="svg_63" stroke="#1A1A1A" stroke-width="2.4" x1="602.5" x2="602.5" y1="310" y2="340"/>
+  <polygon fill="#1A1A1A" id="svg_64" points="602.5,340 597.5,331.33974596215563 607.5,331.33974596215563"/>
+  <rect fill="white" height="96" id="svg_65" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" transform="matrix(1 0 0 1 0 0)" width="315" x="445" y="350"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="19.93" font-weight="400" id="svg_66" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="606" y="371.24">2.3 状态编码 st：</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="21.17" font-weight="400" id="svg_67" text-anchor="middle" x="599.5" y="400.94">进度、可行率、改进、违约</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="20.19" font-weight="400" id="svg_68" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="599.46" y="431.24">任务元信息</text>
+  <line id="svg_69" stroke="#1A1A1A" stroke-width="2.4" x1="602.5" x2="602.5" y1="446" y2="470"/>
+  <polygon fill="#1A1A1A" id="svg_70" points="602.5,470 597.5,461.33974596215563 607.5,461.33974596215563"/>
+  <rect fill="#EAF6E4" height="78" id="svg_71" rx="10" ry="10" stroke="#4D8E45" stroke-width="2" transform="matrix(1 0 0 1 0 0)" width="315" x="445" y="480"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="20.46" font-weight="400" id="svg_72" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="601" y="501.66">2.4 epsilon-greedy 选择动作 at</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="21.47" font-weight="400" id="svg_73" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="592.5" y="535.51">基于 Q 表 Q(st, a)</text>
+  <line id="svg_74" stroke="#1A1A1A" stroke-width="2.4" x1="602.5" x2="602.5" y1="558" y2="590"/>
+  <polygon fill="#1A1A1A" id="svg_75" points="602.5,590 597.5,581.3397459621556 607.5,581.3397459621556"/>
+  <rect fill="white" height="58" id="svg_76" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="315" x="445" y="600"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="23.37" font-weight="400" id="svg_77" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="598.5" y="633.04">2.5 CDE 单代进化</text>
+  <line id="svg_78" stroke="#1A1A1A" stroke-width="2.4" x1="602.5" x2="602.5" y1="658" y2="690"/>
+  <polygon fill="#1A1A1A" id="svg_79" points="602.5,690 597.5,681.3397459621556 607.5,681.3397459621556"/>
+  <rect fill="white" height="100" id="svg_80" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="315" x="445" y="700"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="20.68" font-weight="400" id="svg_81" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="596.5" y="719.07">2.6 阶段感知奖励 rt：</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="20.09" font-weight="400" id="svg_82" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="601.5" y="749.85">目标改进 + 违约下降 +</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="20" font-weight="400" id="svg_83" text-anchor="middle" x="597" y="780.12">可行率提升 + 档案改进</text>
+  <line id="svg_84" stroke="#1A1A1A" stroke-width="2.4" x1="602.5" x2="602.5" y1="800" y2="815"/>
+  <polygon fill="#1A1A1A" id="svg_85" points="602.5,815 597.5,806.3397459621556 607.5,806.3397459621556"/>
+  <rect fill="white" height="80" id="svg_86" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="315" x="445" y="825"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="20.82" font-weight="400" id="svg_87" text-anchor="middle" x="604.5" y="851.21">2.7 按 reward_update_interval</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="22.81" font-weight="400" id="svg_88" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="599" y="883.21">窗口化更新 Q 表</text>
+  <line id="svg_89" stroke="#1A1A1A" stroke-width="2.2" x1="427" x2="398" y1="870" y2="870"/>
+  <line id="svg_90" stroke="#1A1A1A" stroke-width="2.2" x1="398" x2="398" y1="870" y2="403"/>
+  <line id="svg_91" stroke="#1A1A1A" stroke-width="2.2" x1="398" x2="445" y1="403" y2="403"/>
+  <line id="svg_92" stroke="#1A1A1A" stroke-width="2.2" x1="398" x2="445" y1="403" y2="403"/>
+  <polygon fill="#1A1A1A" id="svg_93" points="445,403 436.33974596215563,408.0 436.33974596215563,398.0"/>
+  <rect fill="white" height="580" id="svg_94" rx="14" ry="14" stroke="#1D5FBF" stroke-dasharray="9 8" stroke-width="2" width="430" x="860" y="150"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="24" font-weight="400" id="svg_95" text-anchor="middle" x="1075" y="188">2.5 CDE 单代进化子流程</text>
+  <rect fill="white" height="43" id="svg_96" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="350" x="900" y="238"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="23.05" font-weight="400" id="svg_97" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1066.5" y="262.82">2.5.1  精英选择</text>
+  <line id="svg_98" stroke="#1A1A1A" stroke-width="2.4" x1="1075" x2="1075" y1="281" y2="293"/>
+  <polygon fill="#1A1A1A" id="svg_99" points="1075.0,293 1070.0,284.33974596215563 1080.0,284.33974596215563"/>
+  <rect fill="white" height="43" id="svg_100" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="350" x="900" y="295"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="23.19" font-weight="400" id="svg_101" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1068.96" y="319.67">2.5.2  差分变异</text>
+  <line id="svg_102" stroke="#1A1A1A" stroke-width="2.4" x1="1075" x2="1075" y1="338" y2="350"/>
+  <polygon fill="#1A1A1A" id="svg_103" points="1075.0,350 1070.0,341.33974596215563 1080.0,341.33974596215563"/>
+  <rect fill="white" height="43" id="svg_104" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="350" x="900" y="352"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="22.25" font-weight="400" id="svg_105" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1076" y="374.31">2.5.3  二项式交叉</text>
+  <line id="svg_106" stroke="#1A1A1A" stroke-width="2.4" x1="1075" x2="1075" y1="395" y2="407"/>
+  <polygon fill="#1A1A1A" id="svg_107" points="1075.0,407 1070.0,398.33974596215563 1080.0,398.33974596215563"/>
+  <rect fill="white" height="43" id="svg_108" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="350" x="900" y="409"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="22.45" font-weight="400" id="svg_109" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1083" y="433.74">2.5.4  局部高斯扰动</text>
+  <line id="svg_110" stroke="#1A1A1A" stroke-width="2.4" x1="1075" x2="1075" y1="452" y2="464"/>
+  <polygon fill="#1A1A1A" id="svg_111" points="1075.0,464 1070.0,455.33974596215563 1080.0,455.33974596215563"/>
+  <rect fill="white" height="43" id="svg_112" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="350" x="900" y="466"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="25.19" font-weight="400" id="svg_113" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1068.5" y="491.71">2.5.5  边界截断</text>
+  <line id="svg_114" stroke="#1A1A1A" stroke-width="2.4" x1="1075" x2="1075" y1="509" y2="521"/>
+  <polygon fill="#1A1A1A" id="svg_115" points="1075.0,521 1070.0,512.3397459621556 1080.0,512.3397459621556"/>
+  <rect fill="white" height="43" id="svg_116" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="350" x="900" y="523"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="21.46" font-weight="400" id="svg_117" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1076.5" y="546.3">2.5.6  方向性约束修复</text>
+  <line id="svg_118" stroke="#1A1A1A" stroke-width="2.4" x1="1075" x2="1075" y1="566" y2="578"/>
+  <polygon fill="#1A1A1A" id="svg_119" points="1075.0,578 1070.0,569.3397459621556 1080.0,569.3397459621556"/>
+  <rect fill="white" height="43" id="svg_120" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="350" x="900" y="580"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="22.02" font-weight="400" id="svg_121" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1070.99" y="603.72">2.5.7  epsilon-level 可行优先替换</text>
+  <line id="svg_122" stroke="#1A1A1A" stroke-width="2.4" x1="1075" x2="1075" y1="623" y2="635"/>
+  <polygon fill="#1A1A1A" id="svg_123" points="1075.0,635 1070.0,626.3397459621556 1080.0,626.3397459621556"/>
+  <rect fill="white" height="43" id="svg_124" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="350" x="900" y="637"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="21.4" font-weight="400" id="svg_125" text-anchor="middle" x="1063" y="662.11">2.5.8  严格 best-so-far 档案</text>
+  <line id="svg_126" stroke="#1D5FBF" stroke-dasharray="8 8" stroke-width="2.2" x1="760" x2="860" y1="629" y2="629"/>
+  <polygon fill="#1D5FBF" id="svg_127" points="860,629 851.3397459621556,634.0 851.3397459621556,624.0"/>
+  <rect fill="white" height="70" id="svg_128" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="220" x="895" y="835"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="19.51" font-weight="400" id="svg_129" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1012" y="856.55">2.8 验证 checkpoint</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="18.95" font-weight="400" id="svg_130" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1000.99" y="885.38">固定轮次/时间间隔</text>
+  <line id="svg_131" stroke="#1D5FBF" stroke-dasharray="8 8" stroke-width="2.2" x1="760" x2="895" y1="872" y2="872"/>
+  <polygon fill="#1D5FBF" id="svg_132" points="895,872 886.3397459621556,877.0 886.3397459621556,867.0"/>
+  <rect fill="#EAF6E4" height="70" id="svg_133" rx="10" ry="10" stroke="#4D8E45" stroke-width="2" width="210" x="1175" y="835"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="19.23" font-weight="400" id="svg_134" text-anchor="middle" x="1274" y="856.57">2.9 选择最佳 Q 表</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="20.43" font-weight="400" id="svg_135" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1271.5" y="886.56">保证集性能最优</text>
+  <line id="svg_136" stroke="#1A1A1A" stroke-width="2.2" x1="1115" x2="1175" y1="872" y2="872"/>
+  <polygon fill="#1A1A1A" id="svg_137" points="1175,872 1166.3397459621556,877.0 1166.3397459621556,867.0"/>
+  <rect fill="white" height="60" id="svg_138" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" transform="matrix(1 0 0 1 0 0)" width="335" x="1495" y="145"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="19.13" font-weight="400" id="svg_139" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1657" y="162">3.1 冻结 Q 表</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="17.79" font-weight="400" id="svg_140" text-anchor="middle" x="1667" y="187.97">使用验证选定的最佳 Q 表</text>
+  <line id="svg_141" stroke="#1A1A1A" stroke-width="2.4" x1="1662.5" x2="1662.5" y1="205" y2="235"/>
+  <polygon fill="#1A1A1A" id="svg_142" points="1662.5,235 1657.5,226.3397459621556 1667.5,226.3397459621556"/>
+  <rect fill="white" height="88" id="svg_143" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" transform="matrix(1 0 0 1 0 0)" width="335" x="1495" y="245"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="19.46" font-weight="400" id="svg_144" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1657.49" y="268.36">3.2 状态编码 st</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="19.17" font-weight="400" id="svg_145" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1655.5" y="292.59">进度、可行率、改进、违约</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="20.77" font-weight="400" id="svg_146" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1659.43" y="315.21">任务元信息</text>
+  <line id="svg_147" stroke="#1A1A1A" stroke-width="2.4" x1="1662.5" x2="1662.5" y1="333" y2="360"/>
+  <polygon fill="#1A1A1A" id="svg_148" points="1662.5,360 1657.5,351.33974596215563 1667.5,351.33974596215563"/>
+  <rect fill="#EAF6E4" height="78" id="svg_149" rx="10" ry="10" stroke="#4D8E45" stroke-width="2" width="335" x="1495" y="370"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="19.29" font-weight="400" id="svg_150" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1658.49" y="396.19">3.3 安全动作选择</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="18.4" font-weight="400" id="svg_151" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1659.5" y="423.75">argmax Q + 近邻估计/回退/掩码</text>
+  <rect fill="white" height="310" id="svg_152" rx="14" ry="14" stroke="#1D5FBF" stroke-dasharray="9 8" stroke-width="2" transform="matrix(1 0 0 1 0 0)" width="360" x="1485" y="500"/>
+  <text dominant-baseline="middle" fill="#113A77" font-family="Microsoft YaHei" font-size="21" font-weight="700" id="svg_153" text-anchor="middle" x="1665" y="533">3.x 安全保护模块</text>
+  <rect fill="white" height="37" id="svg_154" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" transform="matrix(1 0 0 1 0 0)" width="300" x="1515" y="563"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="19.49" font-weight="400" id="svg_155" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1657.99" y="582.48">3.x.1  近邻状态估计</text>
+  <rect fill="white" height="37" id="svg_156" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="300" x="1515" y="609"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="20.35" font-weight="400" id="svg_157" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1655.99" y="632.02">3.x.2  未知状态安全回退</text>
+  <rect fill="white" height="37" id="svg_158" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" transform="matrix(1 0 0 1 0 0)" width="300" x="1515" y="655"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="20.75" font-weight="400" id="svg_159" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1654.5" y="678.79">3.x.3  低置信 Q 保护</text>
+  <rect fill="white" height="37" id="svg_160" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="300" x="1515" y="701"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="19.69" font-weight="400" id="svg_161" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1655.5" y="722.92">3.x.4  脆弱阶段动作掩码</text>
+  <rect fill="white" height="37" id="svg_162" rx="10" ry="10" stroke="#1D5FBF" stroke-width="2" width="300" x="1515" y="747"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="17.35" font-weight="400" id="svg_163" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1679" y="764.49">3.x.5  negative transfer guard</text>
+  <line id="svg_164" stroke="#1A1A1A" stroke-width="2.4" x1="1662.5" x2="1662.5" y1="448" y2="500"/>
+  <polygon fill="#1A1A1A" id="svg_165" points="1662.5,500 1657.5,491.33974596215563 1667.5,491.33974596215563"/>
+  <rect fill="#EAF6E4" height="105" id="svg_166" rx="10" ry="10" stroke="#4D8E45" stroke-width="2" width="390" x="1465" y="855"/>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="22.07" font-weight="400" id="svg_167" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1669" y="889.21">3.4 测试任务结果：</text>
+  <text dominant-baseline="middle" fill="#161616" font-family="Microsoft YaHei" font-size="20.34" font-weight="400" id="svg_168" text-anchor="middle" transform="matrix(1 0 0 1 0 0)" x="1663" y="936.64">收敛曲线、PIR、STR/NTR、显著性检验</text>
+  <rect fill="#F2FAEF" height="18" id="svg_169" rx="1" ry="1" stroke="#4D8E45" stroke-width="2" width="12" x="1495" y="898"/>
+  <rect fill="#F2FAEF" height="31" id="svg_170" rx="1" ry="1" stroke="#4D8E45" stroke-width="2" width="12" x="1514" y="885"/>
+  <rect fill="#F2FAEF" height="45" id="svg_171" rx="1" ry="1" stroke="#4D8E45" stroke-width="2" width="12" x="1533" y="871"/>
+  <line id="svg_172" stroke="#1A1A1A" stroke-width="2.4" x1="1662.5" x2="1662.5" y1="810" y2="855"/>
+  <polygon fill="#1A1A1A" id="svg_173" points="1662.5,855 1657.5,846.3397459621556 1667.5,846.3397459621556"/>
+  <line id="svg_174" stroke="#1D5FBF" stroke-dasharray="8 8" stroke-width="2.2" x1="1385" x2="1435" y1="872" y2="872"/>
+  <line id="svg_175" stroke="#1D5FBF" stroke-dasharray="8 8" stroke-width="2.2" x1="1435" x2="1435" y1="872" y2="913"/>
+  <line id="svg_176" stroke="#1D5FBF" stroke-dasharray="8 8" stroke-width="2.2" x1="1435" x2="1465" y1="913" y2="913"/>
+  <line id="svg_177" stroke="#1D5FBF" stroke-dasharray="8 8" stroke-width="2.2" x1="1435" x2="1465" y1="913" y2="913"/>
+  <polygon fill="#1D5FBF" id="svg_178" points="1465,913 1456,918.0 1456,908.0"/>
+ </g>
+</svg>

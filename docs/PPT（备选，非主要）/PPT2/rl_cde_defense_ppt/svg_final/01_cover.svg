@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <!-- 背景 -->
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- ==================== 顶部装饰区域 ==================== -->
+  <rect x="0" y="0" width="1280" height="100" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="100" fill="#CC0000"/>
+
+  <!-- 右上角学校名称 -->
+  <text x="1200" y="58" text-anchor="end" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold">
+    中国地质大学（武汉）
+  </text>
+
+  <!-- ==================== 主内容区域 ==================== -->
+  <g id="mainTitle">
+    <text x="640" y="320" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="56" font-weight="bold">
+      基于强化学习的多任务约束优化算法研究
+    </text>
+  </g>
+
+  <g id="subtitle">
+    <text x="640" y="390" text-anchor="middle" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28">
+      学士学位论文答辩
+    </text>
+  </g>
+
+  <!-- 装饰分割线 -->
+  <line x1="420" y1="430" x2="860" y2="430" stroke="#0066CC" stroke-width="2"/>
+  <circle cx="640" cy="430" r="5" fill="#0066CC"/>
+
+  <!-- ==================== 答辩人信息区域 ==================== -->
+  <g id="authorInfo">
+    <text x="640" y="500" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="24">
+      答辩人：董文卿
+    </text>
+    <text x="640" y="540" text-anchor="middle" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="20">
+      指导老师：龚文引 教授
+    </text>
+    <text x="640" y="580" text-anchor="middle" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">
+      中国地质大学（武汉）计算机学院
+    </text>
+  </g>
+
+  <!-- ==================== 底部信息 ==================== -->
+  <rect x="0" y="665" width="1280" height="55" fill="#F5F7FA"/>
+  <text x="640" y="698" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+    2026年5月
+  </text>
+</svg>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">总体流程：训练 → 验证 → 测试</text>
+
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">训练阶段共享更新 Q 表 → 验证选模 → 测试冻结部署</text>
+
+  <!-- ==================== 三阶段流程 ==================== -->
+  <!-- 阶段1: 训练 -->
+  <g id="stage1">
+    <rect x="40" y="155" width="370" height="470" fill="#E8F4FC" rx="12" stroke="#003366" stroke-width="2"/>
+    <rect x="40" y="155" width="370" height="50" fill="#003366" rx="12"/>
+    <rect x="40" y="185" width="370" height="20" fill="#003366"/>
+    <text x="225" y="190" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold">训练阶段</text>
+
+    <use data-icon="tabler-outline/users" x="190" y="225" width="48" height="48" fill="#003366"/>
+    <text x="225" y="295" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">多任务共享 Q 表</text>
+
+    <text x="225" y="330" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="60" dy="0">· difficulty_weighted 采样策略</tspan>
+      <tspan x="60" dy="22">· 多任务交替训练，共同更新</tspan>
+      <tspan x="60" dy="22">   同一张 Q 表</tspan>
+      <tspan x="60" dy="22">· 阶段感知奖励引导学习</tspan>
+      <tspan x="60" dy="22">· epsilon-greedy 探索策略</tspan>
+      <tspan x="60" dy="22">· 延迟信用分配窗口</tspan>
+    </text>
+
+    <rect x="60" y="480" width="330" height="40" fill="#003366" rx="6"/>
+    <text x="225" y="506" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">保存 q_table.json</text>
+  </g>
+
+  <!-- 箭头1 -->
+  <g id="arrow1">
+    <polygon points="420,390 440,380 440,400" fill="#0066CC"/>
+    <line x1="415" y1="390" x2="435" y2="390" stroke="#0066CC" stroke-width="3"/>
+  </g>
+
+  <!-- 阶段2: 验证 -->
+  <g id="stage2">
+    <rect x="455" y="155" width="370" height="470" fill="#E8F4FC" rx="12" stroke="#0066CC" stroke-width="2"/>
+    <rect x="455" y="155" width="370" height="50" fill="#0066CC" rx="12"/>
+    <rect x="455" y="185" width="370" height="20" fill="#0066CC"/>
+    <text x="640" y="190" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold">验证阶段</text>
+
+    <use data-icon="tabler-outline/check" x="590" y="225" width="48" height="48" fill="#0066CC"/>
+    <text x="640" y="295" text-anchor="middle" fill="#0066CC" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">验证集选模</text>
+
+    <text x="640" y="330" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="475" dy="0">· 周期性在验证任务上评估</tspan>
+      <tspan x="475" dy="22">· 以 robust_transfer_score</tspan>
+      <tspan x="475" dy="22">   等指标选择最佳 Q 表</tspan>
+      <tspan x="475" dy="22">· 从若干 checkpoint 中挑选</tspan>
+      <tspan x="475" dy="22">   更稳健的控制器</tspan>
+    </text>
+
+    <rect x="475" y="480" width="330" height="40" fill="#0066CC" rx="6"/>
+    <text x="640" y="506" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">选择最佳 checkpoint</text>
+  </g>
+
+  <!-- 箭头2 -->
+  <g id="arrow2">
+    <polygon points="835,390 855,380 855,400" fill="#0066CC"/>
+    <line x1="830" y1="390" x2="850" y2="390" stroke="#0066CC" stroke-width="3"/>
+  </g>
+
+  <!-- 阶段3: 测试 -->
+  <g id="stage3">
+    <rect x="870" y="155" width="370" height="470" fill="#E8F4FC" rx="12" stroke="#CC0000" stroke-width="2"/>
+    <rect x="870" y="155" width="370" height="50" fill="#CC0000" rx="12"/>
+    <rect x="870" y="185" width="370" height="20" fill="#CC0000"/>
+    <text x="1055" y="190" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold">测试阶段</text>
+
+    <use data-icon="tabler-outline/lock" x="1005" y="225" width="48" height="48" fill="#CC0000"/>
+    <text x="1055" y="295" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold">冻结部署</text>
+
+    <text x="1055" y="330" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">
+      <tspan x="890" dy="0">· 冻结共享 Q 表，不再更新</tspan>
+      <tspan x="890" dy="22">· 贪婪策略 + 近邻状态估计</tspan>
+      <tspan x="890" dy="22">· 安全回退机制</tspan>
+      <tspan x="890" dy="22">· 脆弱阶段动作约束</tspan>
+      <tspan x="890" dy="22">· 与固定参数 CDE 做对比</tspan>
+    </text>
+
+    <rect x="890" y="480" width="330" height="40" fill="#CC0000" rx="6"/>
+    <text x="1055" y="506" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">生成评估报告</text>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第三章 RL-CDE 算法</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">7 / 25</text>
+</svg>

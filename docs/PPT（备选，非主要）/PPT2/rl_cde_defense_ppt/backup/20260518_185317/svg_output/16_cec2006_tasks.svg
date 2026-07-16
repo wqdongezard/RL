@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="70" fill="#003366"/>
+  <rect x="0" y="0" width="6" height="70" fill="#CC0000"/>
+  <text x="40" y="46" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold">CEC2006 代表性任务收敛分析</text>
+  <rect x="0" y="70" width="1280" height="50" fill="#E8F4FC"/>
+  <rect x="0" y="70" width="6" height="50" fill="#0066CC"/>
+  <text x="40" y="102" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18">g05/g15 可行性突破，g22 违约压降，g02/g07 目标改进</text>
+
+  <!-- 收敛曲线图 -->
+  <g id="convergenceCurves">
+    <image href="../images/fig5_3_shared_g22_best_so_far.png" x="40" y="135" width="600" height="270" preserveAspectRatio="xMidYMid meet"/>
+    <image href="../images/fig5_4_shared_g23_best_so_far.png" x="660" y="135" width="580" height="270" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <!-- 代表性任务数据表 -->
+  <g id="dataTable">
+    <rect x="40" y="420" width="1200" height="230" fill="#F5F7FA" rx="8"/>
+    <!-- 表头 -->
+    <rect x="40" y="420" width="1200" height="35" fill="#003366" rx="4"/>
+    <text x="100" y="445" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">任务</text>
+    <text x="250" y="445" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">CDE 评分</text>
+    <text x="400" y="445" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">RL 评分</text>
+    <text x="520" y="445" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">PIR</text>
+    <text x="640" y="445" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">CDE FR</text>
+    <text x="760" y="445" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">RL FR</text>
+    <text x="880" y="445" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">CDE 违约</text>
+    <text x="1040" y="445" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">RL 违约</text>
+    <text x="1170" y="445" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">p值</text>
+
+    <!-- g05 -->
+    <text x="100" y="480" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">g05</text>
+    <text x="250" y="480" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">1.000e+06</text>
+    <text x="400" y="480" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">5159</text>
+    <text x="520" y="480" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">99.48%</text>
+    <text x="640" y="480" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.0%</text>
+    <text x="760" y="480" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">100.0%</text>
+    <text x="880" y="480" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.035</text>
+    <text x="1040" y="480" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0</text>
+    <text x="1170" y="480" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.008</text>
+
+    <!-- g15 -->
+    <line x1="60" y1="490" x2="1220" y2="490" stroke="#D0D7E0" stroke-width="1"/>
+    <text x="100" y="515" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">g15</text>
+    <text x="250" y="515" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">1.000e+06</text>
+    <text x="400" y="515" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">1.258e+05</text>
+    <text x="520" y="515" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">87.42%</text>
+    <text x="640" y="515" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.0%</text>
+    <text x="760" y="515" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">87.5%</text>
+    <text x="880" y="515" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.001</text>
+    <text x="1040" y="515" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.063</text>
+    <text x="1170" y="515" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.016</text>
+
+    <!-- g22 -->
+    <line x1="60" y1="525" x2="1220" y2="525" stroke="#D0D7E0" stroke-width="1"/>
+    <text x="100" y="555" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">g22</text>
+    <text x="250" y="555" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">7.899e+06</text>
+    <text x="400" y="555" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">5.491e+06</text>
+    <text x="520" y="555" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">30.48%</text>
+    <text x="640" y="555" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.0%</text>
+    <text x="760" y="555" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.0%</text>
+    <text x="880" y="555" text-anchor="middle" fill="#CC0000" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">6.899e+06</text>
+    <text x="1040" y="555" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">4.491e+06</text>
+    <text x="1170" y="555" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.289</text>
+
+    <!-- g07 -->
+    <line x1="60" y1="565" x2="1220" y2="565" stroke="#D0D7E0" stroke-width="1"/>
+    <text x="100" y="595" text-anchor="middle" fill="#003366" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">g07</text>
+    <text x="250" y="595" text-anchor="middle" fill="#333333" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">34.875</text>
+    <text x="400" y="595" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">24.567</text>
+    <text x="520" y="595" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="bold">29.56%</text>
+    <text x="640" y="595" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">100.0%</text>
+    <text x="760" y="595" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">100.0%</text>
+    <text x="880" y="595" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0</text>
+    <text x="1040" y="595" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0</text>
+    <text x="1170" y="595" text-anchor="middle" fill="#28A745" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">0.008</text>
+  </g>
+
+  <line x1="40" y1="665" x2="1240" y2="665" stroke="#E8F4FC" stroke-width="1"/>
+  <text x="640" y="695" text-anchor="middle" fill="#999999" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12">第五章 实验与结果分析</text>
+  <text x="1220" y="695" text-anchor="end" fill="#666666" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14">16 / 25</text>
+</svg>

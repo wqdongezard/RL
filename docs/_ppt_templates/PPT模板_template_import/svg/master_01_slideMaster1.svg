@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="master-shape-1026" data-name="标题占位符 1" data-ph-type="title">
+<rect x="63.83" y="63.83" width="1151.67" height="74.17" fill="#F8FAFC" fill-opacity="0.18" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1"/><text x="71.83" y="81.83" font-size="12" fill="#64748B">ph title idx=4294967295</text>
+</g>
+<g id="master-shape-1027" data-name="文本占位符 2" data-ph-type="body">
+<rect x="63.83" y="156.5" width="1151.67" height="499.67" fill="#F8FAFC" fill-opacity="0.18" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1"/><text x="71.83" y="174.5" font-size="12" fill="#64748B">ph body idx=4294967295</text>
+</g>
+<g id="master-shape-4" data-name="日期占位符 3" data-ph-type="dt">
+<rect x="64.33" y="663" width="283.33" height="33.17" fill="#F8FAFC" fill-opacity="0.18" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1"/><text x="72.33" y="681" font-size="12" fill="#64748B">ph dt idx=2</text>
+</g>
+<g id="master-shape-5" data-name="页脚占位符 4" data-ph-type="ftr">
+<rect x="432.17" y="663" width="415.67" height="33.17" fill="#F8FAFC" fill-opacity="0.18" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1"/><text x="440.17" y="681" font-size="12" fill="#64748B">ph ftr idx=3</text>
+</g>
+<g id="master-shape-6" data-name="灯片编号占位符 5" data-ph-type="sldNum">
+<rect x="932" y="663" width="283.5" height="33.17" fill="#F8FAFC" fill-opacity="0.18" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1"/><text x="940" y="681" font-size="12" fill="#64748B">ph sldNum idx=4</text>
+</g></svg>
