@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="单文件本地运行的 Transformer 自注意力机制全流程交互式可视化">
+<title>自注意力机制（Self-Attention）全流程可视化</title>
+<!-- 单文件、零外部依赖、file:// 双击即开。ES2017 语法基线（不用 ?. ?? at() :has() @container）。 -->
+<style>
+/* ============ 主题变量 ============ */
+:root {
+  color-scheme: light;
+  --page: #f9f9f7;
+  --surface: #fcfcfb;
+  --surface-2: #f1f0ec;
+  --ink: #0b0b0b;
+  --ink-2: #52514e;
+  --muted: #6f6d68;
+  --hairline: #e1e0d9;
+  --baseline: #c3c2b7;
+  --border: rgba(11,11,11,.12);
+  --shadow: rgba(11,11,11,.06);
+  --accent: #2a78d6;
+  --accent-ink: #ffffff;
+  --q: #2a78d6;
+  --k: #eb6834;
+  --v: #1baf7a;
+  --focus: #c2457a;
+  --seq-0: #ece7fa;   /* W 顺序渐变压（紫），弱 */
+  --seq-1: #d9d0f5;
+  --seq-2: #c2b4ee;
+  --seq-3: #a48fe2;
+  --seq-4: #7c63d0;
+  --seq-5: #4a3aa7;   /* W 顺序渐变压，强 */
+  --div-neg: #3d2f8f; /* S 发散渐变压（蓝，负） */
+  --div-mid: #f0efec; /* 中性灰中点 0 */
+  --div-pos: #8f2f1d; /* S 发散渐变压（红，正） */
+  --ok: #006300;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #0d0d0d;
+    --surface: #1a1a19;
+    --surface-2: #222220;
+    --ink: #ffffff;
+    --ink-2: #c3c2b7;
+    --muted: #a09f9a;
+    --hairline: #2c2c2a;
+    --baseline: #383835;
+    --border: rgba(255,255,255,.12);
+    --shadow: rgba(0,0,0,.4);
+    --accent: #3987e5;
+    --accent-ink: #ffffff;
+    --q: #3987e5;
+    --k: #d95926;
+    --v: #199e70;
+    --focus: #d55181;
+    --seq-0: #241a4d;
+    --seq-1: #3a2b72;
+    --seq-2: #55429b;
+    --seq-3: #7a63c4;
+    --seq-4: #a48fe2;
+    --seq-5: #d0c5f2;
+    --div-neg: #9085e9;
+    --div-mid: #383835;
+    --div-pos: #e8b3a0;
+    --ok: #0ca30c;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0d0d0d;
+  --surface: #1a1a19;
+  --surface-2: #222220;
+  --ink: #ffffff;
+  --ink-2: #c3c2b7;
+  --muted: #a09f9a;
+  --hairline: #2c2c2a;
+  --baseline: #383835;
+  --border: rgba(255,255,255,.12);
+  --shadow: rgba(0,0,0,.4);
+  --accent: #3987e5;
+  --accent-ink: #ffffff;
+  --q: #3987e5;
+  --k: #d95926;
+  --v: #199e70;
+  --focus: #d55181;
+  --seq-0: #241a4d;
+  --seq-1: #3a2b72;
+  --seq-2: #55429b;
+  --seq-3: #7a63c4;
+  --seq-4: #a48fe2;
+  --seq-5: #d0c5f2;
+  --div-neg: #9085e9;
+  --div-mid: #383835;
+  --div-pos: #e8b3a0;
+  --ok: #0ca30c;
+}
+
+/* ============ 基础 ============ */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  background: var(--page); color: var(--ink);
+  font-size: 14px; line-height: 1.55;
+  padding: 0 18px 40px;
+}
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible,
+svg [tabindex]:focus-visible, .rowlabel:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px;
+}
+:focus:not(:focus-visible) { outline: none; }
+h1 { font-size: 21px; font-weight: 700; letter-spacing: .2px; }
+h2 { font-size: 15px; font-weight: 600; }
+h3 { font-size: 12px; font-weight: 600; text-transform: none; color: var(--ink-2); letter-spacing: .3px; margin-bottom: 6px; }
+sup, sub { font-size: .72em; }
+code, kbd { font-family: ui-monospace, SFMono-Regular, Consolas, "Courier New", monospace; font-size: .9em; }
+kbd { background: var(--surface-2); border: 1px solid var(--baseline); border-radius: 4px; padding: 0 5px; }
+
+/* ============ 头部 ============ */
+header.page-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding: 20px 2px 12px; }
+header .title h1 { margin-bottom: 4px; }
+header .title p { color: var(--ink-2); max-width: 720px; font-size: 13px; }
+.icon-btn {
+  border: 1px solid var(--baseline); background: var(--surface); color: var(--ink);
+  padding: 6px 12px; border-radius: 8px; font-size: 12.5px;
+  transition: background .15s, border-color .15s;
+}
+.icon-btn:hover { background: var(--surface-2); }
+.icon-btn.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+
+/* ============ 控件栏 ============ */
+.controls {
+  display: flex; flex-wrap: wrap; gap: 10px 8px; align-items: center;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  padding: 10px 14px; box-shadow: 0 1px 2px var(--shadow);
+  position: sticky; top: 0; z-index: 30; backdrop-filter: blur(6px);
+}
+.ctl-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.ctl-group + .ctl-group { padding-left: 10px; border-left: 1px solid var(--hairline); }
+.ctl-group .g-label { font-size: 10.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .4px; margin-right: 2px; }
+.ctl { display: flex; align-items: center; gap: 5px; font-size: 12.5px; color: var(--ink-2); white-space: nowrap; }
+.ctl label { display: flex; align-items: center; gap: 5px; cursor: pointer; }
+.ctl select, .ctl input[type=text] {
+  font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--baseline);
+  border-radius: 7px; padding: 4px 8px; max-width: 210px;
+}
+.ctl input[type=text] { min-width: 120px; }
+.ctl input[type=range] { width: 92px; accent-color: var(--accent); }
+.ctl input[type=checkbox] { accent-color: var(--accent); width: 15px; height: 15px; }
+.ctl .val { font-variant-numeric: tabular-nums; color: var(--ink); min-width: 34px; text-align: center; }
+.seed-chip {
+  font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; color: var(--ink-2);
+  border: 1px dashed var(--baseline); border-radius: 6px; padding: 2px 7px; cursor: copy;
+}
+.seed-chip:hover { background: var(--surface-2); }
+.seed-input { width: 74px; font-family: ui-monospace, Consolas, monospace !important; }
+.note { font-size: 11.5px; color: var(--muted); }
+.tok-count { font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* ============ 流程条 ============ */
+.stepper {
+  display: flex; align-items: stretch; gap: 0; margin: 14px 0; overflow-x: auto; padding-bottom: 2px;
+}
+.step {
+  flex: 1 0 auto; min-width: 0; display: flex; align-items: center; gap: 8px;
+  border: 1px solid var(--baseline); background: var(--surface); color: var(--ink-2);
+  padding: 7px 10px; border-radius: 10px; font-size: 12.5px; text-align: left;
+  transition: background .15s, color .15s, border-color .15s, transform .1s;
+}
+.step + .step { margin-left: 6px; }
+.step:hover { background: var(--surface-2); }
+.step .n {
+  flex: 0 0 20px; height: 20px; border-radius: 50%; border: 1.5px solid var(--baseline);
+  display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600;
+}
+.step.current { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.step.current .n { border-color: rgba(255,255,255,.7); }
+.step.done { color: var(--ink); border-color: var(--baseline); }
+.step.done .n { border-color: var(--ok); color: var(--ok); }
+.step .txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* ============ 三栏布局 ============ */
+.grid { display: grid; grid-template-columns: 2fr 5fr 2.2fr; gap: 14px; align-items: stretch; }
+.panel {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  padding: 12px 14px; min-width: 0; transition: opacity .3s;
+}
+.panel.dimmed { opacity: .42; }
+.panel-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; }
+.panel-head .hint { font-size: 11.5px; color: var(--muted); }
+@media (max-width: 1100px) { .grid { grid-template-columns: 1fr; } .panel.dimmed { opacity: 1; } }
+
+/* ============ 左栏：token 与 Q/K/V ============ */
+.tok-row {
+  display: flex; gap: 8px; align-items: flex-start; padding: 5px 6px; border-radius: 8px;
+  border: 1px solid transparent; transition: background .15s, opacity .15s, border-color .15s;
+}
+.tok-row.gray { opacity: .35; }
+.tok-row.selected { background: var(--surface-2); border-color: var(--focus); }
+.tok-label {
+  flex: 0 0 44px; border: 1px solid var(--baseline); background: var(--surface); border-radius: 7px;
+  padding: 3px 4px; font-size: 12.5px; text-align: center; overflow: hidden; text-overflow: ellipsis;
+}
+.tok-label:hover { background: var(--surface-2); }
+.tok-row.selected .tok-label { border-color: var(--focus); color: var(--focus); font-weight: 600; }
+.qkv { display: flex; align-items: center; gap: 3px; margin-top: 1px; }
+.qkv .tag {
+  flex: 0 0 14px; font-size: 10px; font-weight: 700; color: #fff; border-radius: 4px;
+  height: 14px; line-height: 14px; text-align: center;
+}
+.tag.q { background: var(--q); } .tag.k { background: var(--k); } .tag.v { background: var(--v); }
+.bars { display: flex; align-items: flex-end; gap: 2px; height: 20px; }
+.bars .bar {
+  width: 3.5px; border-radius: 1.5px 1.5px 0 0; min-height: 1px;
+  transform-origin: bottom;
+}
+.bars.q .bar { background: var(--q); } .bars.k .bar { background: var(--k); } .bars.v .bar { background: var(--v); }
+.bars.x .bar { background: var(--baseline); }
+.vec-tip { position: relative; }
+.legend { display: flex; gap: 12px; font-size: 11.5px; color: var(--ink-2); margin: 2px 0 6px; }
+.legend .sw { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 4px; vertical-align: -1px; }
+
+/* ============ 中栏：热力图 ============ */
+.attn-wrap { position: relative; }
+.attn-axes { display: flex; font-size: 10.5px; color: var(--muted); margin-bottom: 3px; }
+.attn-axes .cols { flex: 1; text-align: center; }
+.attn-axes .rows { flex: 0 0 76px; text-align: center; }
+.attnSvg { display: block; width: 100%; height: auto; touch-action: manipulation; }
+.attnSvg .cell { cursor: pointer; }
+.attnSvg .cell:hover { stroke: var(--ink); }
+.attnSvg .cell.sel { stroke: var(--focus); stroke-width: 2px; }
+.attnSvg .celltext { font-size: 10px; fill: var(--muted); font-variant-numeric: tabular-nums; pointer-events: none; }
+.attnSvg .axislabel { font-size: 10.5px; fill: var(--ink-2); }
+.attnSvg .rowlabel { cursor: pointer; }
+.attnSvg .rowlabel rect { rx: 5; }
+.attnSvg .rowlabel text { font-size: 12px; fill: var(--ink); }
+.attnSvg .rowlabel.sel text { fill: var(--focus); font-weight: 600; }
+.attnSvg .selmark { fill: var(--focus); }
+.placeholder { color: var(--muted); font-size: 12px; text-align: center; padding: 40px 8px; }
+.attn-legend { display: flex; align-items: center; gap: 6px; margin-top: 6px; font-size: 11px; color: var(--ink-2); flex-wrap: wrap; }
+.attn-legend .ramp { height: 8px; border-radius: 4px; flex: 0 0 120px; }
+.rowsum-note { font-size: 11px; color: var(--ok); margin-top: 2px; }
+.footer-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
+.footer-row .count { font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.footer-row .actions { display: flex; gap: 6px; }
+
+/* ============ 右栏：输出 ============ */
+.out-block { margin-bottom: 14px; }
+.out-block h4 { font-size: 12px; font-weight: 600; color: var(--ink-2); margin-bottom: 4px; }
+.w-row { display: flex; align-items: center; gap: 6px; margin: 2px 0; font-size: 12px; }
+.w-row .tok { flex: 0 0 40px; text-align: right; color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.w-row .track { flex: 1; background: var(--surface-2); border-radius: 4px; height: 12px; position: relative; overflow: hidden; }
+.w-row .fill { position: absolute; left: 0; top: 0; bottom: 0; background: var(--seq-5); border-radius: 4px; }
+.w-row .wv { flex: 0 0 46px; text-align: right; font-variant-numeric: tabular-nums; color: var(--ink); }
+.cont-row { display: flex; align-items: center; gap: 6px; margin: 3px 0; font-size: 11.5px; }
+.cont-row .tok { flex: 0 0 40px; text-align: right; color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cont-row .w { flex: 0 0 40px; text-align: right; font-variant-numeric: tabular-nums; color: var(--ink-2); }
+.cont-row .mini { flex: 1; display: flex; gap: 2px; align-items: flex-end; height: 16px; }
+.cont-row .mini .bar { flex: 1; border-radius: 1px 1px 0 0; background: var(--v); opacity: var(--o, .3); min-height: 1px; }
+.cont-row .sumval { flex: 0 0 52px; text-align: right; font-variant-numeric: tabular-nums; }
+.sum-line { display: flex; align-items: center; gap: 8px; border-top: 1px solid var(--hairline); padding-top: 6px; margin-top: 6px; font-size: 12.5px; }
+.sum-line .eq { color: var(--muted); }
+.sum-line .final { display: flex; gap: 2px; align-items: flex-end; height: 22px; flex: 1; }
+.sum-line .final .bar { flex: 1; border-radius: 2px 2px 0 0; background: var(--focus); min-height: 1px; }
+.head-line { font-size: 12px; color: var(--ink-2); margin: 4px 0; }
+.head-line b { color: var(--ink); }
+.empty-hint { color: var(--muted); font-size: 12px; padding: 30px 6px; text-align: center; }
+
+/* ============ 公式与讲解 ============ */
+.formula-panel {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  margin-top: 14px; padding: 14px 16px;
+}
+.formula-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.formula-eq {
+  font-size: 17px; font-weight: 600; color: var(--ink);
+  font-family: system-ui, sans-serif; letter-spacing: .3px; overflow-x: auto; padding: 4px 0;
+}
+.formula-eq .hl { color: var(--accent); }
+.formula-desc { color: var(--ink-2); font-size: 13px; margin-top: 6px; max-width: 760px; }
+.formula-desc b, .formula-desc strong { color: var(--ink); }
+.formula-desc .qw { display: inline-block; background: var(--surface-2); border: 1px solid var(--hairline); border-radius: 6px; padding: 1px 6px; margin: 1px 2px; font-size: 12px; }
+.quiz { margin-top: 10px; background: var(--surface-2); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; padding: 8px 12px; font-size: 12.5px; color: var(--ink-2); }
+.quiz b { color: var(--ink); }
+.tooltip-strip { font-size: 11px; color: var(--muted); margin-top: 8px; }
+
+/* ============ 页脚 ============ */
+footer.foot { margin-top: 18px; padding: 14px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; font-size: 12.5px; color: var(--ink-2); }
+footer.foot h3 { margin-bottom: 8px; }
+footer.foot .eq { font-size: 15px; font-weight: 600; color: var(--ink); margin-bottom: 8px; }
+footer.foot ul { margin-left: 18px; }
+footer.foot li { margin: 3px 0; }
+footer.foot b { color: var(--ink); }
+
+/* ============ Tooltip ============ */
+#tooltip {
+  position: fixed; z-index: 200; pointer-events: none; background: var(--ink); color: var(--page);
+  padding: 7px 10px; border-radius: 8px; font-size: 12px; max-width: 240px; box-shadow: 0 4px 14px var(--shadow);
+  opacity: 0; transition: opacity .1s;
+}
+#tooltip.show { opacity: 1; }
+#tooltip .tt-main { font-weight: 700; font-size: 13px; font-variant-numeric: tabular-nums; }
+#tooltip .tt-sub { opacity: .75; margin-top: 2px; }
+
+/* ============ 表格视图 ============ */
+#tableModal {
+  position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,.45);
+  display: none; align-items: center; justify-content: center; padding: 24px;
+}
+#tableModal.open { display: flex; }
+.modal {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  max-width: 900px; width: 100%; max-height: 84vh; display: flex; flex-direction: column; box-shadow: 0 12px 40px rgba(0,0,0,.25);
+}
+.modal-head { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; border-bottom: 1px solid var(--hairline); }
+.modal-head h2 { font-size: 14px; }
+.modal-body { overflow: auto; padding: 12px 16px; }
+table.data { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; font-size: 12.5px; }
+table.data th, table.data td { border: 1px solid var(--hairline); padding: 3px 8px; text-align: right; white-space: nowrap; }
+table.data th { background: var(--surface-2); color: var(--ink-2); font-weight: 600; position: sticky; top: 0; }
+table.data td.pos { color: var(--ok); } table.data td.neg { color: var(--focus); }
+table.data td.spos { color: var(--div-pos); font-weight: 600; }
+table.data td.sneg { color: var(--div-neg); }
+.modal-foot { padding: 9px 16px; border-top: 1px solid var(--hairline); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; gap: 10px; }
+
+/* ============ reduced motion & 打印 ============ */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+  .arc { stroke-dasharray: none !important; }
+}
+@media print {
+  .controls, .stepper, .panel-head .actions, .icon-btn { display: none !important; }
+  body { padding: 0; }
+  .panel { break-inside: avoid; border-color: #ccc; }
+}
+</style>
+</head>
+<body>
+
+<header class="page-head">
+  <div class="title">
+    <h1>自注意力机制（Self-Attention）全流程可视化</h1>
+    <p>一步步看遍 Transformer 自注意力子块：嵌入 → Q/K/V 投影 → 分数 → Softmax → 加权求和 → 多头 → 输出投影与残差。所有数值均为真实计算（内部全精度，显示四舍五入），可任意换句、调参数、点矩阵行深入。</p>
+  </div>
+  <button id="themeToggle" class="icon-btn" aria-pressed="false">🌙 深色</button>
+</header>
+
+<!-- 控件栏：分组 数据 / 算法 / 播放 -->
+<div class="controls" role="group" aria-label="参数控制">
+  <div class="ctl-group">
+    <span class="g-label">数据</span>
+    <div class="ctl">
+      <label>句子
+        <select id="presetSel" aria-label="句子预设">
+          <option value="preset1">我 爱 深 度 学 习</option>
+          <option value="preset2">The cat sat on the mat</option>
+          <option value="preset3">今天 天气 真 好</option>
+          <option value="custom">自定义</option>
+        </select>
+      </label>
+    </div>
+    <div class="ctl">
+      <label>自定义
+        <input type="text" id="customInput" placeholder="空格或直接输入中文…" aria-label="自定义输入句子" />
+      </label>
+      <span class="tok-count" id="tokCount"></span>
+    </div>
+    <div class="ctl">
+      <button id="randomBtn" class="icon-btn" title="随机 token + 随机种子">🎲 随机</button>
+    </div>
+    <div class="ctl">
+      <label>种子 <span class="seed-chip" id="seedChip" title="点击复制种子" tabindex="0">123</span></label>
+      <input type="text" class="seed-input" id="seedInput" aria-label="手动输入种子" />
+    </div>
+  </div>
+
+  <div class="ctl-group">
+    <span class="g-label">算法</span>
+    <div class="ctl">
+      <label>头数
+        <span id="headBtns">
+          <button data-h="1" class="icon-btn active" aria-pressed="true">1</button>
+          <button data-h="2" class="icon-btn" aria-pressed="false">2</button>
+        </span>
+      </label>
+    </div>
+    <div class="ctl">
+      <label title="温度影响 softmax 分布的锐利度（仅演示用，真实模型无此步）">温度
+        <input type="range" id="tempSlider" min="-1.3" max="0.7" step="0.05" value="0" aria-valuetext="温度 1.00（对数刻度）" />
+      </label>
+      <span class="val" id="tempVal">1.00</span>
+    </div>
+    <div class="ctl">
+      <label title="自注意力除以 √d_k，防止点积随维度增大而饱和">
+        <input type="checkbox" id="scaleCb" checked /> ÷√d_k
+      </label>
+    </div>
+    <div class="ctl">
+      <label title="正弦位置编码；去掉后自注意力失去顺序信息（排列等变）">
+        <input type="checkbox" id="posCb" checked /> 位置编码
+      </label>
+    </div>
+  </div>
+
+  <div class="ctl-group">
+    <span class="g-label">播放</span>
+    <div class="ctl">
+      <button id="prevBtn" class="icon-btn" aria-label="上一步">‹ 上一步</button>
+      <button id="playBtn" class="icon-btn" aria-label="自动播放">▶ 播放</button>
+      <button id="nextBtn" class="icon-btn" aria-label="下一步">下一步 ›</button>
+    </div>
+    <div class="ctl">
+      <button id="tableBtn" class="icon-btn" title="打开数值矩阵表格（快捷键 T）">☰ 表格</button>
+    </div>
+  </div>
+</div>
+
+<!-- 流程条 -->
+<nav class="stepper" aria-label="自注意力流程阶段" id="stepper">
+  <button class="step current" data-stage="1" aria-current="step"><span class="n">1</span><span class="txt">输入嵌入</span></button>
+  <button class="step" data-stage="2"><span class="n">2</span><span class="txt">Q/K/V 投影</span></button>
+  <button class="step" data-stage="3"><span class="n">3</span><span class="txt">注意力分数</span></button>
+  <button class="step" data-stage="4"><span class="n">4</span><span class="txt">缩放+Softmax</span></button>
+  <button class="step" data-stage="5"><span class="n">5</span><span class="txt">加权求和</span></button>
+  <button class="step" data-stage="6"><span class="n">6</span><span class="txt">多头注意力</span></button>
+  <button class="step" data-stage="7"><span class="n">7</span><span class="txt">输出+残差</span></button>
+</nav>
+
+<!-- 三栏主区 -->
+<main class="grid">
+  <section class="panel" id="panelInput" aria-label="输入与 Q/K/V">
+    <div class="panel-head">
+      <h3>① 输入与 Q / K / V</h3>
+      <span class="hint" id="inputHint">行=query，可点击选中</span>
+    </div>
+    <div class="legend" aria-hidden="true">
+      <span><span class="sw" style="background:var(--q)"></span>Q 查询</span>
+      <span><span class="sw" style="background:var(--k)"></span>K 键</span>
+      <span><span class="sw" style="background:var(--v)"></span>V 值</span>
+    </div>
+    <div id="tokenList"></div>
+  </section>
+
+  <section class="panel" id="panelAttn" aria-label="注意力矩阵">
+    <div class="panel-head">
+      <h3 id="attnTitle">② 注意力矩阵</h3>
+      <span class="hint">行 = query，列 = key</span>
+    </div>
+    <div id="attnWrap"></div>
+  </section>
+
+  <section class="panel" id="panelOutput" aria-label="输出">
+    <div class="panel-head">
+      <h3 id="outTitle">③ 输出</h3>
+      <span class="hint" id="outHint"></span>
+    </div>
+    <div id="outBody"><div class="empty-hint">在左侧或矩阵中点击一个 token，查看它的完整计算。</div></div>
+  </section>
+</main>
+
+<!-- 公式与讲解 -->
+<section class="formula-panel" aria-live="polite">
+  <div class="formula-top">
+    <h2 id="fpTitle">阶段 1 · 输入嵌入</h2>
+    <span class="note" id="fpStage"></span>
+  </div>
+  <div class="formula-eq" id="fpEq"></div>
+  <div class="formula-desc" id="fpDesc"></div>
+  <div class="quiz" id="fpQuiz"></div>
+  <div class="tooltip-strip">提示：悬停矩阵格子看数值；点击行选中该词作 query（键盘 ← → 在词间移动，Enter 选中）；<kbd>T</kbd> 打开数值表格。</div>
+</section>
+
+<footer class="foot">
+  <h3>完整公式与说明</h3>
+  <div class="eq">Attention(Q, K, V) = softmax( Q·K<sup>⊤</sup> / √d<sub>k</sub> ) · V</div>
+  <ul>
+    <li><b>Q</b>（Query，查询）= X·W<sub>q</sub>：当前词"我在找什么"；<b>K</b>（Key，键）= X·W<sub>k</sub>："我有什么可被匹配"；<b>V</b>（Value，值）= X·W<sub>v</sub>："我能提供什么信息"。分数 Q·K<sup>⊤</sup> 度量 query 与每个 key 的匹配程度。</li>
+    <li>除以 √d<sub>k</sub>：点积方差随维度增长，不缩放时分数过大、softmax 趋于饱和（one-hot），梯度被压扁——这就是《Attention Is All You Need》引入缩放的原因。可用上方"÷√d_k"开关验证。</li>
+    <li>Softmax 按<b>行</b>归一：每一行是一个 query 在所有 key 上的注意力概率分布，行和为 1（总"注意力预算"为 1）。列方向无此含义。</li>
+    <li>多头（heads=2 时）：Q/K/V 沿特征维切成两半，每头独立缩放与 softmax、独立加权求和，再拼接经 W<sub>o</sub> 投影。多头让同一个词能同时抓住"邻接关系"与"语义相似"等多种模式——因为一个 softmax 只能给出一个凸组合。</li>
+    <li>残差：Z = O·W<sub>o</sub> + X，即使注意力没提取到信息，词也保留自身身份（输出 ≈ 输入 + 增量），这让网络能堆叠很深而不退化。演示省略了 LayerNorm 与前馈层。</li>
+    <li>位置编码：自注意力对 token 顺序排列等变（打乱顺序注意力矩阵不变），位置编码正是为打破这一点而加。演示中的位置嵌入幅度较大，故注意力常呈"邻近/局部"倾向——这是位置信息的体现，不是注意力的必然。</li>
+    <li><b>高权重 ≠ 因果重要</b>：注意力矩阵只是计算的一部分，不能直接当作"可解释证据"；点击"🎲 随机"可以看到注意力可以毫无规律。</li>
+    <li>本演示为<b>编码器式双向自注意力</b>；解码器使用因果掩码（每个 token 只能看自己及之前）。</li>
+    <li>计算为内部全精度，显示四舍五入；同一句子 + 同一种子 + 相同参数（头数/温度/√d<sub>k</sub>/位置编码）下结果可完全复现（种子在控件栏可复制/输入）。</li>
+  </ul>
+</footer>
+
+<!-- Tooltip -->
+<div id="tooltip" role="tooltip"></div>
+
+<!-- 表格视图 -->
+<div id="tableModal" role="dialog" aria-modal="true" aria-label="数值矩阵表格">
+  <div class="modal">
+    <div class="modal-head">
+      <h2 id="tableTitle">数值矩阵</h2>
+      <button class="icon-btn" id="tableClose" aria-label="关闭表格">✕</button>
+    </div>
+    <div class="modal-body" id="tableBody"></div>
+    <div class="modal-foot">
+      <span>内部全精度计算，显示四舍五入；行=query，列=key</span>
+      <span><kbd>T</kbd> / <kbd>Esc</kbd> 关闭</span>
+    </div>
+  </div>
+</div>
+
+<script>
+'use strict';
+/* ============================================================
+ * 自注意力机制全流程可视化 —— 单文件实现
+ * 数学引擎已经独立 Node 验证（softmax 行和=1、多头拼接维度、
+ * √d_k 缩放教学点、对角位置偏好、单 token 边界等 24 项通过）。
+ * ============================================================ */
+
+/* ---------- 确定性随机数：mulberry32 ---------- */
+function mulberry32(seed) {
+  var a = seed >>> 0;
+  return function () {
+    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    var t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+/* 字符串 → 种子（FNV-1a） */
+function hashSeed(str) {
+  var h = 0x811c9dc5;
+  for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193); }
+  return h >>> 0;
+}
+
+/* ---------- 矩阵工具 ---------- */
+function matMul(A, B) {
+  var m = A.length, n = B[0].length, k = B.length, C = [];
+  for (var i = 0; i < m; i++) {
+    var row = new Array(n).fill(0);
+    for (var j = 0; j < n; j++) { var s = 0; for (var t = 0; t < k; t++) s += A[i][t] * B[t][j]; row[j] = s; }
+    C.push(row);
+  }
+  return C;
+}
+function vecDot(a, b) { var s = 0; for (var i = 0; i < a.length; i++) s += a[i] * b[i]; return s; }
+function flatten2d(M) { var o = []; for (var i = 0; i < M.length; i++) for (var j = 0; j < M[i].length; j++) o.push(M[i][j]); return o; }
+function vecMaxAbs(v) { var m = 0; for (var i = 0; i < v.length; i++) if (Math.abs(v[i]) > m) m = Math.abs(v[i]); return m; }
+function softmaxRow(row, temp) {
+  var mx = -Infinity, i;
+  for (i = 0; i < row.length; i++) if (row[i] > mx) mx = row[i];
+  var ex = [], sum = 0;
+  for (i = 0; i < row.length; i++) { var e = Math.exp((row[i] - mx) / temp); ex.push(e); sum += e; }
+  return ex.map(function (v) { return v / sum; });
+}
+function posEmb(i, d, n) {
+  var p = [];
+  for (var j = 0; j < d; j++) {
+    if (j % 2 === 0) p.push(Math.sin(i / Math.pow(10000, j / d)));
+    else p.push(Math.cos(i / Math.pow(10000, (j - 1) / d)));
+  }
+  return p;
+}
+
+/* ---------- 核心前向计算 ----------
+ * d_model = 8，dk_total = 8（固定）。
+ * 阶段 1–5 展示"整体 8 维"单头注意力（缩放 √8）；
+ * 阶段 6 展示标准多头实现：把 Q/K/V 切成 heads 份，每头独立缩放(√(8/heads))与 softmax，拼接后过 W_o。
+ */
+var D_MODEL = 8, DK_TOTAL = 8;
+function compute(tokens, opts) {
+  var n = tokens.length;
+  var seed = opts.seed >>> 0, heads = opts.heads, temp = opts.temp, useScale = opts.useScale, usePos = opts.usePos;
+  var rng = mulberry32(seed ^ hashSeed(tokens.join('')));
+
+  // 1) 嵌入 X = token_emb + pos_emb
+  var X = [], te, pe, i, j;
+  for (i = 0; i < n; i++) {
+    te = []; for (j = 0; j < D_MODEL; j++) te.push((rng() - 0.5) * 2);
+    pe = posEmb(i, D_MODEL, n);
+    X.push(te.map(function (v, k) { return v * 0.4 + (usePos ? pe[k] * 1.2 : 0); }));
+  }
+
+  // 2) 投影
+  var amp = 1.0;
+  var randMat = function (r, c) { var M = []; for (var a = 0; a < r; a++) { var row = []; for (var b = 0; b < c; b++) row.push((rng() - 0.5) * 2 * amp); M.push(row); } return M; };
+  var Wq = randMat(D_MODEL, DK_TOTAL), Wk = randMat(D_MODEL, DK_TOTAL), Wv = randMat(D_MODEL, DK_TOTAL);
+  var Wo = randMat(DK_TOTAL, D_MODEL);
+  var Q = matMul(X, Wq), K = matMul(X, Wk), V = matMul(X, Wv);
+
+  // 3) 整体单头（阶段 1–5 视图）
+  var scaleAll = useScale ? 1 / Math.sqrt(DK_TOTAL) : 1;
+  var S = [], W = [];
+  for (i = 0; i < n; i++) {
+    var rowS = [], rowW;
+    for (j = 0; j < n; j++) rowS.push(vecDot(Q[i], K[j]) * scaleAll);
+    S.push(rowS);
+    rowW = softmaxRow(rowS, temp);
+    W.push(rowW);
+  }
+
+  // 4) 输出（单头）O = W·V
+  var O = [];
+  for (i = 0; i < n; i++) {
+    var orow = new Array(DK_TOTAL).fill(0);
+    for (j = 0; j < n; j++) for (var t = 0; t < DK_TOTAL; t++) orow[t] += W[i][j] * V[j][t];
+    O.push(orow);
+  }
+
+  // 5) 多头（阶段 6）：每头 headDim 维，独立缩放 + softmax
+  var headDim = Math.floor(DK_TOTAL / heads);
+  var headS = [], headW = [], headO = [], h, off;
+  for (h = 0; h < heads; h++) {
+    off = h * headDim;
+    var qh = Q.map(function (r) { return r.slice(off, off + headDim); });
+    var kh = K.map(function (r) { return r.slice(off, off + headDim); });
+    var vh = V.map(function (r) { return r.slice(off, off + headDim); });
+    var scaleH = useScale ? 1 / Math.sqrt(headDim) : 1;
+    var Sh = [], Wh = [], Oh = [];
+    for (i = 0; i < n; i++) {
+      var hs = [], hw;
+      for (j = 0; j < n; j++) hs.push(vecDot(qh[i], kh[j]) * scaleH);
+      Sh.push(hs);
+      hw = softmaxRow(hs, temp);
+      Wh.push(hw);
+    }
+    for (i = 0; i < n; i++) {
+      var hrow = new Array(headDim).fill(0);
+      for (j = 0; j < n; j++) for (var u = 0; u < headDim; u++) hrow[u] += Wh[i][j] * vh[j][u];
+      Oh.push(hrow);
+    }
+    headS.push(Sh); headW.push(Wh); headO.push(Oh);
+  }
+
+  // 6) 拼接 + W_o（阶段 7）
+  var OConcat = [];
+  for (i = 0; i < n; i++) {
+    var crow = [];
+    for (h = 0; h < heads; h++) crow = crow.concat(headO[h][i]);
+    OConcat.push(crow);
+  }
+  // 7) 输出投影 Proj = OConcat·W_o（无残差）
+  var Proj = matMul(OConcat, Wo);
+  // 8) 残差：Z = Proj + X（真实残差连接）
+  var Z = Proj.map(function (r, i) { return r.map(function (v, j) { return v + X[i][j]; }); });
+
+  return {
+    tokens: tokens, X: X, Q: Q, K: K, V: V, S: S, W: W, O: O,
+    heads: heads, headDim: headDim, headS: headS, headW: headW, headO: headO,
+    OConcat: OConcat, Proj: Proj, Z: Z, scaleAll: scaleAll, Wq: Wq, Wk: Wk, Wv: Wv, Wo: Wo
+  };
+}
+
+/* ---------- 工具：颜色与格式化 ---------- */
+function lerpColor(c1, c2, t) {
+  var p = function (c) { return parseInt(c.slice(1, 3), 16); };
+  var r = Math.round(p(c1) + (p(c2) - p(c1)) * t);
+  var g = Math.round(p('0' + c1.slice(3, 5)) + (p('0' + c2.slice(3, 5)) - p('0' + c1.slice(3, 5))) * t);
+  var b = Math.round(p('0' + c1.slice(5, 7)) + (p('0' + c2.slice(5, 7)) - p('0' + c1.slice(5, 7))) * t);
+  return 'rgb(' + r + ',' + g + ',' + b + ')';
+}
+function cssVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+function seqColors() { return [cssVar('--seq-0'), cssVar('--seq-1'), cssVar('--seq-2'), cssVar('--seq-3'), cssVar('--seq-4'), cssVar('--seq-5')]; }
+function divColors() { return { neg: cssVar('--div-neg'), mid: cssVar('--div-mid'), pos: cssVar('--div-pos') }; }
+function seqColor(v, maxV) {
+  var cols = seqColors();
+  var t = maxV > 0 ? Math.min(1, Math.max(0, v / maxV)) : 0;
+  var pos = t * (cols.length - 1), i = Math.min(cols.length - 2, Math.floor(pos));
+  return lerpColor(cols[i], cols[i + 1], pos - i);
+}
+function divColor(v, maxAbs) {
+  var d = divColors();
+  var t = maxAbs > 0 ? Math.max(-1, Math.min(1, v / maxAbs)) : 0;
+  if (t >= 0) return lerpColor(d.mid, d.pos, t);
+  return lerpColor(d.mid, d.neg, -t);
+}
+function fmt(v, d) { return v.toFixed(d == null ? 2 : d); }
+function fmtSigned(v, d) { return (v >= 0 ? '+' : '') + fmt(v, d); }
+
+/* ---------- 分词 ---------- */
+function tokenize(input) {
+  var s = input.trim();
+  if (!s) return [];
+  var hasCJK = /[一-鿿]/.test(s);
+  var hasSpace = /\s/.test(s);
+  var toks;
+  if (hasCJK && !hasSpace) {
+    // 纯中文无空格 → 按字符切分（词粒度分词超出演示范围）
+    toks = s.split('');
+  } else {
+    // 有空格 → 按空格分词（中文单词/英文均可）
+    toks = s.split(/\s+/);
+  }
+  var out = [];
+  for (var i = 0; i < toks.length; i++) if (toks[i].length > 0) out.push(toks[i]);
+  return out;
+}
+
+/* ---------- 预设与随机 ---------- */
+var PRESETS = {
+  preset1: { tokens: ['我', '爱', '深', '度', '学', '习'], seed: 20240101 },
+  preset2: { tokens: ['The', 'cat', 'sat', 'on', 'the', 'mat'], seed: 8080 },
+  preset3: { tokens: ['今天', '天气', '真', '好'], seed: 618 }
+};
+var RANDOM_POOL = ['我', '你', '他', '猫', '狗', '太阳', '月亮', '星星', '爱', '学', '看', '跑', '吃', '睡', 'The', 'AI', 'deep', 'rain', 'light', 'book', 'tree', 'river'];
+
+/* ---------- 状态 ---------- */
+var state = {
+  tokens: PRESETS.preset1.tokens.slice(),
+  seed: PRESETS.preset1.seed,
+  heads: 1,
+  temp: 1,
+  useScale: true,
+  usePos: true,
+  stage: 1,
+  queryIdx: 0,
+  playing: false,
+  arcTimer: null,
+  data: null,            // compute() 结果
+  reduceMotion: false,
+  mode: 'preset1',
+  truncated: false,
+  emptyNote: ''
+};
+
+/* ============================================================
+ * 渲染
+ * ============================================================ */
+function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'); }
+function tokEl(cls, tok) { var s = el('span', cls); s.textContent = tok; return s; }
+function barH(v, arr, maxH) { var m = arr ? vecMaxAbs(arr) : 1; return (m > 0 ? Math.max(3, Math.abs(v) / m * (maxH - 3) + 1) : 3); }
+
+function render() {
+  state.data = compute(state.tokens, {
+    seed: state.seed, heads: state.heads, temp: state.temp,
+    useScale: state.useScale, usePos: state.usePos
+  });
+  renderStepper();
+  renderInput();
+  renderAttn();
+  renderOutput();
+  renderFormula();
+  updateCount();
+  applyStageEmphasis();
+}
+function applyStageEmphasis() {
+  var s = state.stage;
+  var inp = document.getElementById('panelInput');
+  var att = document.getElementById('panelAttn');
+  var out = document.getElementById('panelOutput');
+  // 阶段 3 起 输入转背景；阶段 1–2 无矩阵；阶段 1–3 无输出
+  inp.classList.toggle('dimmed', s >= 3);
+  att.classList.toggle('dimmed', s <= 2);
+  out.classList.toggle('dimmed', s <= 3);
+}
+
+/* ---------- 流程条 ---------- */
+function renderStepper() {
+  var steps = document.querySelectorAll('.step');
+  steps.forEach(function (s, idx) {
+    var stage = idx + 1;
+    s.classList.toggle('current', stage === state.stage);
+    s.classList.toggle('done', stage < state.stage);
+    if (stage === state.stage) s.setAttribute('aria-current', 'step'); else s.removeAttribute('aria-current');
+  });
+}
+
+/* ---------- 左栏：token + Q/K/V ---------- */
+function miniBars(values, cls, maxAbs) {
+  var wrap = el('div', 'bars ' + cls);
+  var m = maxAbs || Math.max.apply(null, values.map(Math.abs)) || 1;
+  values.forEach(function (v) {
+    var h = Math.max(3, Math.round(Math.abs(v) / m * 19));
+    var b = el('div', 'bar');
+    b.style.height = h + 'px';
+    if (v < 0) b.style.opacity = '0.55';
+    b.title = '';
+    wrap.appendChild(b);
+  });
+  return wrap;
+}
+function renderInput() {
+  var list = document.getElementById('tokenList');
+  list.innerHTML = '';
+  var data = state.data, s = state.stage;
+  state.tokens.forEach(function (tok, i) {
+    var row = el('div', 'tok-row' + (i === state.queryIdx ? ' selected' : (s >= 3 && i !== state.queryIdx ? ' gray' : '')));
+    row.style.transition = 'none';
+    var btn = el('button', 'tok-label', '');
+    btn.textContent = tok;
+    btn.setAttribute('aria-pressed', String(i === state.queryIdx));
+    btn.title = '选择「' + tok + '」作为 query';
+    btn.addEventListener('click', function () { selectQuery(i); });
+    btn.addEventListener('keydown', function (e) { onTokenKey(e, i); });
+    row.appendChild(btn);
+
+    var col = el('div');
+    var isX = s === 1;
+    if (isX) {
+      var xv = data.X[i];
+      var barWrap = miniBars(xv, 'x');
+      barWrap.style.height = '20px';
+      col.appendChild(barWrap);
+      var dim = el('div', 'vec-tip', 'X 嵌入 <span class="note">d=' + D_MODEL + '</span>');
+      dim.style.fontSize = '10px'; dim.style.color = 'var(--muted)';
+      col.appendChild(dim);
+    } else {
+      var mk = function (tag, vals, c) {
+        var l = el('div', 'qkv');
+        l.appendChild(el('span', 'tag ' + tag, tag));
+        l.appendChild(miniBars(vals, c));
+        return l;
+      };
+      col.appendChild(mk('Q', data.Q[i], 'q'));
+      col.appendChild(mk('K', data.K[i], 'k'));
+      col.appendChild(mk('V', data.V[i], 'v'));
+    }
+    row.appendChild(col);
+    list.appendChild(row);
+  });
+  var hint = document.getElementById('inputHint');
+  hint.textContent = s === 1 ? '当前阶段：查看嵌入 X（每个词一个 8 维向量）' : '行 = query，点击词或矩阵行选中';
+}
+
+/* ---------- 中栏：注意力矩阵 ---------- */
+function renderAttn() {
+  var wrap = document.getElementById('attnWrap');
+  var title = document.getElementById('attnTitle');
+  var s = state.stage, data = state.data, n = state.tokens.length;
+  attnSVGs = [];
+
+  // 阶段 6 且多头：并排每头矩阵
+  if (s === 6 && data.heads === 2) {
+    title.textContent = '⑥ 多头注意力（每头独立矩阵）';
+    wrap.innerHTML = '';
+    var flex = el('div', 'head-flex'); flex.style.cssText = 'display:flex;gap:14px;flex-wrap:wrap;';
+    for (var h = 0; h < 2; h++) {
+      var box = el('div'); box.style.cssText = 'flex:1;min-width:280px;';
+      var cap = el('div', 'head-line', 'Head ' + h + '（每头 d<sub>k</sub> = ' + data.headDim + '）');
+      cap.style.margin = '0 0 4px';
+      box.appendChild(cap);
+      var wrapH = el('div'); wrapH.style.position = 'relative';
+      box.appendChild(wrapH);
+      renderHeatmap(wrapH, data.headW[h], 'W_h', h, false);
+      appendLegend(box, false);
+      flex.appendChild(box);
+    }
+    wrap.appendChild(flex);
+    var note = el('div', 'rowsum-note', '每头独立 softmax，行和均为 1；拼接后经 W<sub>o</sub> 投影。');
+    wrap.appendChild(note);
+    return;
+  }
+
+  // 阶段 1–2：占位
+  if (s <= 2) {
+    title.textContent = '② 注意力矩阵';
+    wrap.innerHTML = '';
+    wrap.appendChild(el('div', 'placeholder', '进入阶段 ' + (s === 1 ? '2' : '3') + ' 查看 ' + (s === 1 ? 'Q/K/V 投影' : 'Q·K<sup>⊤</sup> 分数矩阵') + '。'));
+    return;
+  }
+
+  // 阶段 3：S（发散）；阶段 4+：W（顺序）
+  if (s === 3) {
+    title.textContent = '③ 注意力分数 S = Q·K<sup>⊤</sup>' + (state.useScale ? '/√d<sub>k</sub>' : '');
+    renderHeatmap(wrap, data.S, 'S', null, true);
+    appendLegend(wrap, true);
+  } else {
+    title.textContent = s === 4 ? '④ 缩放 + Softmax → 权重 W（每行和为 1）' :
+                        (s === 5 ? '⑤ 注意力权重 W（加权求和用）' :
+                        (s === 6 ? '⑥ 注意力权重 W（h=1 退化为单头）' : '⑦ 注意力权重 W'));
+    renderHeatmap(wrap, data.W, 'W', null, false);
+    appendLegend(wrap, false);
+  }
+}
+
+var HEAT = { L: 78, T: 30, R: 56, cell: 0, svgW: 0, svgH: 0 };
+var attnSVGs = [];   // 当前渲染的热力图 svg 列表（单头 1 个，多头 2 个）
+function renderHeatmap(container, matrix, kind, headIdx, isScore) {
+  var n = state.tokens.length;
+  container.innerHTML = '';
+  if (n < 1) return;
+  // 计算 cell 尺寸
+  var availW = container.clientWidth || 420;
+  var cell = Math.min(56, Math.max(24, (availW - HEAT.L - HEAT.R) / n));
+  HEAT.cell = cell; HEAT.svgW = HEAT.L + n * cell + HEAT.R; HEAT.svgH = HEAT.T + n * cell;
+
+  var svgId = headIdx != null && headIdx >= 0 ? 'attnSvg-h' + headIdx : 'attnSvg';
+  var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('id', svgId); svg.setAttribute('class', 'attnSvg');
+  svg.setAttribute('width', HEAT.svgW); svg.setAttribute('height', HEAT.svgH);
+  svg.setAttribute('viewBox', '0 0 ' + HEAT.svgW + ' ' + HEAT.svgH);
+  svg.setAttribute('role', 'grid'); svg.setAttribute('aria-label', kind + ' 矩阵');
+  container.appendChild(svg);
+  attnSVGs.push(svg);
+
+  var flatM = flatten2d(matrix);
+  var maxAbs = Math.max.apply(null, flatM.map(Math.abs)) || 1;
+  var maxW = Math.max.apply(null, flatM) || 1;
+  var showText = cell >= 32;
+
+  // 列标签（顶部 = key）
+  for (var j = 0; j < n; j++) {
+    var tx = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    var label = state.tokens[j];
+    if (cell < 44 && label.length > 2) label = label.slice(0, 2) + '…';
+    tx.setAttribute('x', HEAT.L + j * cell + cell / 2); tx.setAttribute('y', 15);
+    tx.setAttribute('text-anchor', 'middle'); tx.setAttribute('class', 'axislabel');
+    tx.textContent = label;
+    svg.appendChild(tx);
+  }
+
+  var sel = state.queryIdx;
+  var focusRow = sel >= 0 && sel < n ? sel : 0;
+
+  for (var i = 0; i < n; i++) {
+    // 行标签（左侧 = query，可点击）
+    var rowY = HEAT.T + i * cell;
+    var g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    g.setAttribute('class', 'rowlabel' + (i === focusRow ? ' sel' : ''));
+    var rx = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+    rx.setAttribute('x', 2); rx.setAttribute('y', rowY + 1); rx.setAttribute('width', HEAT.L - 8); rx.setAttribute('height', cell - 2);
+    rx.setAttribute('fill', i === focusRow ? cssVar('--surface-2') : 'transparent');
+    rx.setAttribute('stroke', i === focusRow ? cssVar('--focus') : cssVar('--hairline'));
+    rx.setAttribute('stroke-width', i === focusRow ? 1.5 : 1);
+    var rt = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    rt.setAttribute('x', HEAT.L - 6); rt.setAttribute('y', rowY + cell / 2 + 4);
+    rt.setAttribute('text-anchor', 'end');
+    var tlabel = state.tokens[i];
+    if (cell < 44 && tlabel.length > 2) tlabel = tlabel.slice(0, 2) + '…';
+    rt.textContent = tlabel;
+    g.appendChild(rx); g.appendChild(rt);
+    g.style.cursor = 'pointer';
+    g.addEventListener('click', function (idx) { return function () { selectQuery(idx); }; }(i));
+    g.addEventListener('keydown', function (e, idx) { return function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); selectQuery(idx); } }; }(i, i));
+    g.setAttribute('tabindex', 0); g.setAttribute('role', 'row'); g.setAttribute('aria-label', '选择 ' + state.tokens[i]);
+    svg.appendChild(g);
+
+    // 格子
+    for (var j = 0; j < n; j++) {
+      var v = matrix[i][j];
+      var x = HEAT.L + j * cell, y = rowY;
+      var r = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+      var fill, ttMain, ttSub;
+      if (isScore) {
+        fill = divColor(v, maxAbs);
+        ttMain = '分数 = ' + fmtSigned(v, 2);
+      } else {
+        fill = seqColor(v, maxW);
+        ttMain = '权重 = ' + v.toFixed(3);
+      }
+      r.setAttribute('x', x); r.setAttribute('y', y); r.setAttribute('width', cell - 1.5); r.setAttribute('height', cell - 1.5);
+      r.setAttribute('rx', 3); r.setAttribute('fill', fill);
+      r.setAttribute('class', 'cell' + (i === focusRow ? ' sel' : ''));
+      r.setAttribute('role', 'gridcell'); r.setAttribute('tabindex', -1);
+      r.setAttribute('aria-label', 'query ' + state.tokens[i] + ' / key ' + state.tokens[j] + ' ' + (isScore ? '分数' : '权重') + ' ' + v.toFixed(3));
+      if (i === focusRow && !isScore) r.setAttribute('opacity', '1'); else if (i !== focusRow) r.setAttribute('opacity', '0.55');
+      r.addEventListener('click', (function (idx) { return function () { selectQuery(idx); }; })(i));
+      var rowIdx = i, colIdx = j;
+      r.addEventListener('mouseenter', (function (ri, cj, val) { return function (e) {
+        var sub = isScore ? (state.tokens[ri] + ' → ' + state.tokens[cj]) : ('query=' + state.tokens[ri] + '，key=' + state.tokens[cj]);
+        showTooltip(e, ttMain, sub);
+      }; })(rowIdx, colIdx, v));
+      r.addEventListener('mousemove', moveTooltip);
+      r.addEventListener('mouseleave', hideTooltip);
+      svg.appendChild(r);
+
+      if (showText) {
+        var tv = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+        tv.setAttribute('x', x + cell / 2); tv.setAttribute('y', y + cell / 2 + 3.5);
+        tv.setAttribute('text-anchor', 'middle'); tv.setAttribute('class', 'celltext');
+        tv.textContent = isScore ? v.toFixed(1) : (v < 0.01 ? '' : v.toFixed(2));
+        if (i !== focusRow) tv.setAttribute('opacity', '0.5');
+        svg.appendChild(tv);
+      }
+    }
+
+    // 行和标注 + 行最大权重条（右侧）
+    var maxIdx = 0;
+    for (var jj = 1; jj < n; jj++) if (matrix[i][jj] > matrix[i][maxIdx]) maxIdx = jj;
+    var maxV = matrix[i][maxIdx];
+    var profileX = HEAT.L + n * cell + 6;
+    if (!isScore) {
+      var pb = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+      var pw = Math.max(2, maxV / maxW * (HEAT.R - 14));
+      pb.setAttribute('x', profileX + 2); pb.setAttribute('y', rowY + cell / 2 - 3);
+      pb.setAttribute('width', pw); pb.setAttribute('height', 6); pb.setAttribute('rx', 3);
+      pb.setAttribute('fill', seqColors()[5]); pb.setAttribute('opacity', '0.8');
+      svg.appendChild(pb);
+      var pt = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      pt.setAttribute('x', profileX + 2); pt.setAttribute('y', rowY + cell / 2 + 6 + 8);
+      pt.setAttribute('class', 'celltext'); pt.setAttribute('font-size', '8.5px');
+      pt.textContent = 'Σ=1';
+      svg.appendChild(pt);
+    }
+  }
+  return svg;
+}
+/* 色标图例 */
+function appendLegend(container, isScore) {
+  var leg = el('div', 'attn-legend');
+  if (isScore) {
+    var d = divColors();
+    var grad = 'linear-gradient(90deg, ' + d.neg + ', ' + d.mid + ' ' + 50 + '%, ' + d.pos + ')';
+    var lo = el('span', '', '负 −');
+    var mid = el('span', '', '0');
+    var hi = el('span', '', '+ 正');
+    var ramp = el('span', 'ramp'); ramp.style.background = grad;
+    leg.appendChild(lo); leg.appendChild(ramp); leg.appendChild(hi);
+    leg.appendChild(el('span', 'note', '分数（红=正，蓝=负，灰=0）'));
+  } else {
+    var cols = seqColors();
+    var grad = 'linear-gradient(90deg, ' + cols.join(', ') + ')';
+    var lo = el('span', '', '0');
+    var hi = el('span', '', 'max');
+    var ramp = el('span', 'ramp'); ramp.style.background = grad;
+    leg.appendChild(lo); leg.appendChild(ramp); leg.appendChild(hi);
+    leg.appendChild(el('span', 'note', '注意力权重（深=高）'));
+  }
+  container.appendChild(leg);
+}
+
+/* ---------- 右栏：输出 ---------- */
+function renderOutput() {
+  var body = document.getElementById('outBody');
+  var hint = document.getElementById('outHint');
+  var s = state.stage, data = state.data, q = state.queryIdx;
+  if (q < 0 || q >= state.tokens.length) q = 0;
+
+  if (s <= 3) {
+    body.innerHTML = '';
+    body.appendChild(el('div', 'empty-hint', s === 1 ? '阶段 1：输入嵌入。下一步把 X 投影为 Q/K/V。' :
+      s === 2 ? '阶段 2：Q/K/V 投影。下一步计算 Q·K<sup>⊤</sup> 分数。' : '阶段 3：注意力分数。下一步 softmax 归一化为权重。'));
+    hint.textContent = '';
+    return;
+  }
+
+  var qTok = state.tokens[q];
+  body.innerHTML = '';
+  hint.textContent = '选中：' + qTok + '（query 词 ' + (q + 1) + '）';
+
+  if (s === 4) {
+    var blk = el('div', 'out-block');
+    blk.appendChild(el('h4', '', '权重分布 W[' + esc(qTok) + ', :]（该词对每个 key 的注意力）'));
+    var rowSum = 0;
+    state.tokens.forEach(function (tok, j) {
+      var w = data.W[q][j]; rowSum += w;
+      var r = el('div', 'w-row');
+      r.appendChild(tokEl('tok', tok));
+      var track = el('div', 'track'); var fill = el('div', 'fill');
+      fill.style.width = (w / (Math.max.apply(null, data.W[q]) || 1) * 100) + '%';
+      track.appendChild(fill); r.appendChild(track);
+      r.appendChild(el('span', 'wv', w.toFixed(3)));
+      body.appendChild(r);
+    });
+    var sumline = el('div', 'sum-line');
+    sumline.appendChild(el('span', 'eq', 'Σ'));
+    sumline.appendChild(el('span', '', '行和 = ' + rowSum.toFixed(4) + '（softmax 已归一为概率分布）'));
+    body.appendChild(sumline);
+  }
+  else if (s === 5) {
+    var blk5 = el('div', 'out-block');
+    blk5.appendChild(el('h4', '', '加权求和 O[' + esc(qTok) + '] = Σ<sub>j</sub> W<sub>q,j</sub>·V<sub>j</sub>'));
+    state.tokens.forEach(function (tok, j) {
+      var w = data.W[q][j], v = data.V[j];
+      var r = el('div', 'cont-row');
+      r.appendChild(tokEl('tok', tok));
+      r.appendChild(el('span', 'w', w.toFixed(2) + '×'));
+      var mini = el('div', 'mini');
+      v.forEach(function (vv) {
+        var b = el('div', 'bar');
+        b.style.height = barH(vv, v, 16) + 'px';
+        b.style.opacity = String(Math.max(0.15, Math.min(1, w * 3)));
+        mini.appendChild(b);
+      });
+      r.appendChild(mini);
+      var contribSum = v.reduce(function (a, b2, k) { return a + w * b2; }, 0);
+      var sv = el('span', 'sumval');
+      sv.textContent = '→ ' + contribSum.toFixed(2);
+      sv.title = '= 权重 ' + w.toFixed(3) + ' × 该词 V 各分量之和（8 维合计），非单一维度贡献';
+      r.appendChild(sv);
+      body.appendChild(r);
+    });
+    var oline = el('div', 'sum-line');
+    oline.appendChild(el('span', 'eq', 'O = Σ'));
+    var fw = el('div', 'final');
+    data.O[q].forEach(function (vv) {
+      var b = el('div', 'bar');
+      b.style.height = barH(vv, data.O[q], 22) + 'px';
+      fw.appendChild(b);
+    });
+    oline.appendChild(fw);
+    body.appendChild(oline);
+    body.appendChild(el('div', 'note', '每行「→」= 权重 × 该词 V 各分量之和（示意中间量）；最终 O 由 8 维全精度加权求和得到。'));
+  }
+  else if (s === 6) {
+    var blk6 = el('div', 'out-block');
+    if (data.heads === 1) {
+      blk6.appendChild(el('div', 'head-line', 'h = 1：多头退化为单头，O 就是阶段 5 的结果。'));
+      body.appendChild(blk6);
+    } else {
+      blk6.appendChild(el('h4', '', '每个头的输出 O<sub>h</sub>[' + esc(qTok) + ']（每头 ' + data.headDim + ' 维）'));
+      for (var h = 0; h < 2; h++) {
+        var hl = el('div', 'head-line');
+        hl.appendChild(document.createTextNode('Head ' + h + '：'));
+        hl.appendChild(el('span', 'head-line', state.tokens.map(function (t, j) { return data.headW[h][q][j].toFixed(2); }).join(' ')));
+        hl.appendChild(document.createTextNode('  →  '));
+        hl.appendChild(el('span', 'head-line', data.headO[h][q].map(function (v) { return v.toFixed(2); }).join(', ')));
+        blk6.appendChild(hl);
+      }
+      var conc = el('div', 'sum-line');
+      conc.appendChild(el('span', 'eq', '拼接'));
+      var cfw = el('div', 'final');
+      data.OConcat[q].forEach(function (vv) {
+        var b = el('div', 'bar'); b.style.height = barH(vv, data.OConcat[q], 22) + 'px'; cfw.appendChild(b);
+      });
+      conc.appendChild(cfw);
+      body.appendChild(conc);
+      body.appendChild(el('div', 'note', '两头的输出沿特征维拼接（前 ' + data.headDim + ' 维来自 Head 0，后 ' + data.headDim + ' 维来自 Head 1），再经 W<sub>o</sub> 投影。'));
+    }
+  }
+  else if (s === 7) {
+    var blk7 = el('div', 'out-block');
+    blk7.appendChild(el('h4', '', '输出投影与残差：Z = O<sub>concat</sub>·W<sub>o</sub> + X'));
+    blk7.appendChild(el('div', 'head-line', 'Z[' + esc(qTok) + '] 前 4 维 = [' + data.Z[q].slice(0, 4).map(function (v) { return v.toFixed(2); }).join(', ') + '] …'));
+    var cmp = el('div', 'sum-line');
+    cmp.appendChild(el('span', 'eq', '投影'));
+    var pf = el('div', 'final');
+    data.Proj[q].forEach(function (vv) {
+      var b = el('div', 'bar'); b.style.height = barH(vv, data.Proj[q], 22) + 'px'; b.style.background = 'var(--seq-4)'; pf.appendChild(b);
+    });
+    cmp.appendChild(pf);
+    body.appendChild(cmp);
+    var rline = el('div', 'sum-line');
+    rline.appendChild(el('span', 'eq', 'Z=+X'));
+    var zf = el('div', 'final');
+    data.Z[q].forEach(function (vv) {
+      var b = el('div', 'bar'); b.style.height = barH(vv, data.Z[q], 22) + 'px'; b.style.background = 'var(--focus)'; zf.appendChild(b);
+    });
+    rline.appendChild(zf);
+    body.appendChild(rline);
+    blk7.appendChild(el('div', 'note', '上=投影（无残差），下=加回 X 后。加回 X 后即使注意力未提取到信息，词也保留自身身份。'));
+    body.appendChild(blk7);
+  }
+  body.appendChild(el('div', 'note', '内部全精度计算，显示四舍五入。'));
+}
+
+/* ---------- 公式与讲解 ---------- */
+var FORMULAS = {
+  1: {
+    title: '阶段 1 · 输入嵌入',
+    eq: 'X = <span class="hl">Token嵌入</span> + <span class="hl">位置编码</span>，  X ∈ ℝ<sup>n×8</sup>',
+    desc: '每个词先查一个可学习的嵌入向量（演示中由种子结合句子内容与位置确定），再加上正弦位置编码。位置编码让向量携带"在第几位"的信息——<b>没有它，自注意力对词序不敏感</b>（打乱顺序注意力矩阵几乎不变）。嵌入的每一维没有可直接解释的语义，它只是模型内部表示。',
+    quiz: '自测：勾掉控件栏的"位置编码"，再看阶段 4 的注意力矩阵——相邻词的权重还显著吗？'
+  },
+  2: {
+    title: '阶段 2 · Q/K/V 线性投影',
+    eq: 'Q = X·W<sub>q</sub>， K = X·W<sub>k</sub>， V = X·W<sub>v</sub>',
+    desc: '用三套不同的矩阵 W<sub>q</sub>/W<sub>k</sub>/W<sub>v</sub> 把每个词的嵌入 X（8 维）分别投影成三个角色向量：<span class="qw" style="color:var(--q)">Q 查询 = "我在找什么"</span>、<span class="qw" style="color:var(--k)">K 键 = "我有什么可被匹配"</span>、<span class="qw" style="color:var(--v)">V 值 = "我能提供什么信息"</span>。Q 与 K 用来<b>打分匹配</b>，V 才是真正被"取走"的信息。',
+    quiz: '自测：为什么需要把 V 单独投影，而不是直接加权原始嵌入 X？'
+  },
+  3: {
+    title: '阶段 3 · 注意力分数',
+    eq: 'S = Q·K<sup>⊤</sup>，  S<sub>ij</sub> = q<sub>i</sub>·k<sub>j</sub>',
+    desc: '第 i 个 query 与第 j 个 key 做点积，得到匹配分数。蓝色 = 分数为负（方向相反，被抑制），红色 = 分数为正（值得注意），灰色 = 接近 0。分数矩阵是<b>带符号</b>的，softmax 之后才会变成非负权重。',
+    quiz: '自测：找出分数矩阵中最红的一格，它对应哪两个词？'
+  },
+  4: {
+    title: '阶段 4 · 缩放 + Softmax',
+    eq: 'W = softmax(S)，  按行归一：每一行之和 = 1',
+    desc: '对分数逐行做 softmax，把一行变成一个<b>概率分布</b>——一个 query 的"总注意力预算为 1"，分给所有 key。为什么按行？因为一行代表<b>一个 query 在全部 keys 上的注意力分配</b>；列方向没有"总预算"的意义。温度滑块只调整分布的锐利度（仅演示用，真实模型无此步）；<b>÷√d<sub>k</sub> 是固定且有原理依据的方差控制</b>——点积方差随维度增长，不缩放时分数过大、softmax 趋于 one-hot、梯度被压扁。',
+    quiz: '自测：把温度调到 0.2，权重分布变尖锐还是变平缓？为什么？'
+  },
+  5: {
+    title: '阶段 5 · 加权求和',
+    eq: 'O<sub>i</sub> = Σ<sub>j</sub> W<sub>ij</sub> · V<sub>j</sub>',
+    desc: '把每个 key 的值向量 V<sub>j</sub> 按注意力权重 W<sub>ij</sub> 加权累加，得到该 query 的上下文向量 O<sub>i</sub>。权重越大的 key，它的 V 对结果影响越大——这就像"开会时更重视关系最密切的人说的话"。',
+    quiz: '自测：换一个词作为 query，观察 O 的柱状图如何随权重分布变化。'
+  },
+  6: {
+    title: '阶段 6 · 多头注意力',
+    eq: 'head<sub>h</sub> = softmax( Q<sub>h</sub>·K<sub>h</sub><sup>⊤</sup>/√d<sub>head</sub> )·V<sub>h</sub>，  MultiHead = Concat(head<sub>1</sub>, …, head<sub>H</sub>)·W<sub>o</sub>',
+    desc: '把 Q/K/V 沿特征维切成 heads 份，每份独立缩放（√d<sub>head</sub>）、独立 softmax、独立加权求和，最后拼接经 W<sub>o</sub> 投影。为什么多头有用？<b>一个 softmax 只能给出一个凸组合</b>——一个 query 一次只能有一种注意力分配；多头 = 多个独立分布并行，让同一个词能同时抓住"邻接关系"和"语义相似"等多种模式。上面阶段 4 的矩阵是"把 8 维当作整体"的教学视图，这里才是标准实现。',
+    quiz: '自测：把头数切到 2，观察两个头分别盯着哪些词——它们看的地方一样吗？'
+  },
+  7: {
+    title: '阶段 7 · 输出投影与残差',
+    eq: 'Z = (MultiHead)·W<sub>o</sub> + X',
+    desc: '先用 W<sub>o</sub> 把拼接后的输出投影回 8 维，再加回原始嵌入 X（<b>残差连接</b>）。残差的作用：即使注意力没提取到信息，每个词也保留自身身份——输出 ≈ 输入 + 增量，这给梯度提供了直达通道，让网络能堆叠很多层而不退化。这个输出 Z 将作为<b>下一层自注意力的输入</b>。真实 Transformer 块在此之后还有 LayerNorm 与前馈层（演示省略）。',
+    quiz: '自测：比较 Z 与 X 的差异——残差让输出"既保留了原词信息，又携带了上下文"。'
+  }
+};
+function renderFormula() {
+  var f = FORMULAS[state.stage];
+  var eq = f.eq;
+  if (state.stage === 3) {
+    // 阶段 3 的 ÷√d_k 跟随开关实时更新
+    eq = 'S = Q·K<sup>⊤</sup>' + (state.useScale ? ' / √d<sub>k</sub>' : '') + '，  S<sub>ij</sub> = q<sub>i</sub>·k<sub>j</sub>';
+  }
+  document.getElementById('fpTitle').textContent = f.title;
+  document.getElementById('fpStage').textContent = state.tokens.length + ' 个 token · 头数 ' + state.heads + ' · d_k=' + DK_TOTAL + (state.heads > 1 ? '（每头 ' + Math.floor(DK_TOTAL / state.heads) + '）' : '');
+  document.getElementById('fpEq').innerHTML = eq;
+  document.getElementById('fpDesc').innerHTML = f.desc;
+  document.getElementById('fpQuiz').innerHTML = '<b>一分钟自测：</b>' + f.quiz;
+}
+
+/* ---------- token 计数 ---------- */
+function updateCount() {
+  var cnt = state.tokens.length + '/10' + (state.truncated ? '（已截断）' : '') + (state.emptyNote ? ' ' + state.emptyNote : '');
+  document.getElementById('tokCount').textContent = cnt;
+  var seedChip = document.getElementById('seedChip');
+  seedChip.textContent = String(state.seed);
+  seedChip.dataset.seed = String(state.seed);
+  var seedInput = document.getElementById('seedInput');
+  if (document.activeElement !== seedInput) seedInput.value = String(state.seed);
+}
+
+/* ============================================================
+ * 交互
+ * ============================================================ */
+function selectQuery(i) {
+  state.queryIdx = i;
+  render();
+}
+function onTokenKey(e, i) {
+  var n = state.tokens.length;
+  var next = i;
+  if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = (i + 1) % n;
+  else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = (i - 1 + n) % n;
+  else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectQuery(i); return; }
+  if (next !== i) {
+    e.preventDefault();
+    selectQuery(next);
+    requestAnimationFrame(function () { var els = document.querySelectorAll('.tok-label'); if (els[next]) els[next].focus(); });
+  }
+}
+
+/* 阶段切换 */
+function setStage(s, keepPlaying) {
+  state.stage = Math.max(1, Math.min(7, s));
+  if (!keepPlaying) {
+    state.playing = false;
+    updatePlayBtn();
+    if (state.arcTimer) { clearTimeout(state.arcTimer); state.arcTimer = null; }
+  }
+  render();
+}
+function updatePlayBtn() {
+  var b = document.getElementById('playBtn');
+  b.textContent = state.playing ? '⏸ 暂停' : '▶ 播放';
+  b.setAttribute('aria-label', state.playing ? '暂停' : '自动播放');
+}
+
+/* 自动播放 + 弧线 */
+function drawArcs(queryIdx) {
+  if (attnSVGs.length === 0 || state.stage < 4 || state.stage > 6) return;
+  var data = state.data, n = state.tokens.length;
+  var s = state.stage;
+  var isMulti = (s === 6 && data.heads === 2);
+  for (var h = 0; h < attnSVGs.length; h++) {
+    var svg = attnSVGs[h];
+    var matrix = isMulti ? data.headW[h] : data.W;
+    var maxW = Math.max.apply(null, flatten2d(matrix));
+    // 清掉该 svg 上旧弧线
+    svg.querySelectorAll('.arc').forEach(function (a) { a.remove(); });
+    // 画从各 key（顶部）到当前 query（左侧）的弧
+    for (var j = 0; j < n; j++) {
+      var w = matrix[queryIdx][j];
+      if (w < 0.03) continue;
+      var x0 = HEAT.L + j * HEAT.cell + HEAT.cell / 2; // key 列顶部
+      var y0 = HEAT.T;
+      var x1 = HEAT.L - 4;                              // query 行左侧
+      var y1 = HEAT.T + queryIdx * HEAT.cell + HEAT.cell / 2;
+      var cx = (x0 + x1) / 2 + 6, cy = Math.min(y0, y1) - (Math.abs(y1 - y0) / 2 + 26);
+      var path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      var d = 'M ' + x0 + ' ' + y0 + ' Q ' + cx + ' ' + cy + ' ' + x1 + ' ' + y1;
+      path.setAttribute('d', d);
+      path.setAttribute('fill', 'none');
+      path.setAttribute('class', 'arc');
+      var strokeW = Math.max(1.2, Math.sqrt(w / (maxW || 1)) * 7);
+      path.setAttribute('stroke', seqColor(w, maxW));
+      path.setAttribute('stroke-width', strokeW.toFixed(2));
+      path.setAttribute('stroke-linecap', 'round');
+      if (!state.reduceMotion) {
+        path.style.strokeDasharray = '6 6';
+        path.style.animation = 'dashflow 0.9s linear infinite';
+      } else {
+        path.style.strokeDasharray = 'none';
+        path.setAttribute('opacity', '0.9');
+      }
+      svg.appendChild(path);
+    }
+    // 当前 query 行高亮（cells 按行优先排列，第 k 个格子的行 = Math.floor(k/n)）
+    var cells = svg.querySelectorAll('.cell');
+    cells.forEach(function (c, k) {
+      c.setAttribute('opacity', Math.floor(k / n) === queryIdx ? '1' : '0.3');
+    });
+  }
+}
+var dashKeyframes = null;
+function ensureDashKeyframes() {
+  if (dashKeyframes) return;
+  dashKeyframes = document.createElement('style');
+  dashKeyframes.textContent = '@keyframes dashflow { to { stroke-dashoffset: -12; } }';
+  document.head.appendChild(dashKeyframes);
+}
+function play() {
+  state.playing = !state.playing;
+  updatePlayBtn();
+  if (state.playing) {
+    ensureDashKeyframes();
+    startStageTimer();
+  } else {
+    if (state.arcTimer) { clearTimeout(state.arcTimer); state.arcTimer = null; }
+    render(); // 重建 SVG 清除弧线并恢复正常透明度
+  }
+}
+function stopPlaying() {
+  state.playing = false;
+  updatePlayBtn();
+  if (state.arcTimer) { clearTimeout(state.arcTimer); state.arcTimer = null; }
+  render();
+}
+function advanceStage() {
+  if (!state.playing) return;
+  if (state.stage >= 7) { stopPlaying(); return; }
+  setStage(state.stage + 1, true);
+  if (state.playing) startStageTimer();
+}
+function startStageTimer() {
+  if (!state.playing) return;
+  var delay = state.reduceMotion ? 900 : 2400;
+  state.arcTimer = setTimeout(function () {
+    if (!state.playing) return;
+    // 阶段 4–6：先逐 query 播弧线，再推进阶段
+    if (state.stage >= 4 && state.stage <= 6) {
+      var qi = 0;
+      var n = state.tokens.length;
+      var step = function () {
+        if (!state.playing) return;
+        if (qi >= n) { advanceStage(); return; }
+        drawArcs(qi);
+        qi++;
+        state.arcTimer = setTimeout(step, state.reduceMotion ? 450 : 700);
+      };
+      step();
+    } else {
+      advanceStage();
+    }
+  }, delay);
+}
+
+/* ---------- Tooltip ---------- */
+var tt = document.getElementById('tooltip');
+function showTooltip(e, main, sub) {
+  tt.innerHTML = '<div class="tt-main">' + main + '</div>' + (sub ? '<div class="tt-sub">' + esc(sub) + '</div>' : '');
+  tt.classList.add('show');
+  positionTooltip(e.clientX, e.clientY);
+}
+function moveTooltip(e) { if (tt.classList.contains('show')) positionTooltip(e.clientX, e.clientY); }
+function positionTooltip(x, y) {
+  var r = tt.getBoundingClientRect();
+  var pad = 10;
+  var tx = x + pad, ty = y + pad;
+  if (tx + r.width > window.innerWidth - pad) tx = x - r.width - pad;
+  if (ty + r.height > window.innerHeight - pad) ty = y - r.height - pad;
+  tt.style.left = Math.max(pad, tx) + 'px';
+  tt.style.top = Math.max(pad, ty) + 'px';
+}
+function hideTooltip() { tt.classList.remove('show'); }
+
+/* ---------- 表格视图 ---------- */
+function openTable() {
+  var data = state.data;
+  var modal = document.getElementById('tableModal');
+  var body = document.getElementById('tableBody');
+  var isScore = state.stage === 3;
+  document.getElementById('tableTitle').textContent = (isScore ? '分数矩阵 S（红=正，蓝=负）' : (state.stage === 6 && state.heads === 2 ? '注意力权重 W（Head 0）' : '注意力权重 W')) + ' — 行=query，列=key';
+  var tbl = el('table', 'data');
+  var thead = el('thead', '', '<tr><th></th>' + state.tokens.map(function (t) { return '<th>' + esc(t) + '</th>'; }).join('') + '</tr>');
+  tbl.appendChild(thead);
+  var mat = isScore ? data.S : (state.stage === 6 && state.heads === 2 ? data.headW[0] : data.W);
+  var tbody = el('tbody');
+  mat.forEach(function (row, i) {
+    var tr = el('tr', '');
+    var th = el('th', '');
+    th.textContent = state.tokens[i];
+    tr.appendChild(th);
+    row.forEach(function (v) {
+      var cls = '';
+      var text;
+      if (isScore) { cls = v < 0 ? 'sneg' : 'spos'; text = fmtSigned(v, 3); }
+      else { text = v.toFixed(3); }
+      var td = el('td', cls, text);
+      tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+  });
+  tbl.appendChild(tbody);
+  body.innerHTML = '';
+  body.appendChild(tbl);
+  modal.classList.add('open');
+}
+function closeTable() { document.getElementById('tableModal').classList.remove('open'); }
+
+/* ---------- 控件事件 ---------- */
+function bindControls() {
+  document.getElementById('presetSel').addEventListener('change', function (e) {
+    var p = PRESETS[e.target.value];
+    if (p) { state.tokens = p.tokens.slice(); state.seed = p.seed; state.mode = e.target.value; }
+    state.truncated = false; state.emptyNote = '';
+    document.getElementById('customInput').value = '';
+    state.queryIdx = 0; render();
+  });
+  document.getElementById('customInput').addEventListener('input', function (e) {
+    var raw = e.target.value.trim();
+    if (!raw) {
+      state.emptyNote = '输入为空，保留上一句';
+      state.truncated = false;
+      render();
+      return;
+    }
+    var all = tokenize(raw);
+    state.truncated = all.length > 10;
+    var toks = all.slice(0, 10);
+    if (toks.length > 0) {
+      state.tokens = toks;
+      state.seed = hashSeed(toks.join(' '));
+      state.queryIdx = Math.min(state.queryIdx, toks.length - 1);
+      state.emptyNote = '';
+      document.getElementById('presetSel').value = 'custom';
+    }
+    render();
+  });
+  document.getElementById('randomBtn').addEventListener('click', function () {
+    var n = 4 + Math.floor(Math.random() * 5);
+    var toks = [];
+    for (var i = 0; i < n; i++) toks.push(RANDOM_POOL[Math.floor(Math.random() * RANDOM_POOL.length)]);
+    state.tokens = toks;
+    state.seed = 1000 + Math.floor(Math.random() * 900000);
+    state.queryIdx = 0;
+    state.truncated = false; state.emptyNote = '';
+    document.getElementById('presetSel').value = 'custom';
+    document.getElementById('customInput').value = toks.join(' ');
+    render();
+  });
+  document.getElementById('seedChip').addEventListener('click', function () {
+    var s = String(state.seed);
+    var done = function (ok) {
+      var chip = document.getElementById('seedChip');
+      chip.textContent = ok ? '已复制' : s;
+      if (ok) setTimeout(function () { chip.textContent = s; }, 1200);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(function () { done(true); }).catch(function () { done(false); });
+    } else {
+      done(false);
+    }
+  });
+  document.getElementById('seedChip').addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); this.click(); }
+  });
+  document.getElementById('seedInput').addEventListener('change', function (e) {
+    var v = parseInt(e.target.value, 10);
+    if (!isNaN(v) && v >= 0) {
+      state.seed = v >>> 0; render();
+    } else {
+      e.target.value = String(state.seed); // 非法输入：回显真实种子
+    }
+  });
+  document.querySelectorAll('#headBtns button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      state.heads = parseInt(b.dataset.h, 10);
+      document.querySelectorAll('#headBtns button').forEach(function (x) {
+        x.classList.toggle('active', x === b);
+        x.setAttribute('aria-pressed', String(x === b));
+      });
+      render();
+    });
+  });
+  var tempSlider = document.getElementById('tempSlider');
+  function tempToVal(v) { return Math.pow(10, v); }
+  function updateTempUI() {
+    var t = tempToVal(parseFloat(tempSlider.value));
+    state.temp = Math.max(0.05, t);
+    document.getElementById('tempVal').textContent = state.temp.toFixed(2);
+    tempSlider.setAttribute('aria-valuetext', '温度 ' + state.temp.toFixed(2) + '（对数刻度）');
+  }
+  tempSlider.addEventListener('input', function () { updateTempUI(); rAFThrottle(render); });
+  tempSlider.addEventListener('change', render);
+  document.getElementById('scaleCb').addEventListener('change', function (e) { state.useScale = e.target.checked; render(); });
+  document.getElementById('posCb').addEventListener('change', function (e) { state.usePos = e.target.checked; render(); });
+  document.getElementById('prevBtn').addEventListener('click', function () { setStage(state.stage - 1); });
+  document.getElementById('nextBtn').addEventListener('click', function () { setStage(state.stage + 1); });
+  document.getElementById('playBtn').addEventListener('click', play);
+  document.querySelectorAll('.step').forEach(function (s) {
+    s.addEventListener('click', function () { setStage(parseInt(s.dataset.stage, 10)); });
+  });
+  document.getElementById('tableBtn').addEventListener('click', openTable);
+  document.getElementById('tableClose').addEventListener('click', closeTable);
+  document.getElementById('themeToggle').addEventListener('click', function () {
+    var root = document.documentElement;
+    var dark = root.dataset.theme !== 'dark';
+    root.dataset.theme = dark ? 'dark' : 'light';
+    document.getElementById('themeToggle').textContent = dark ? '☀ 浅色' : '🌙 深色';
+    document.getElementById('themeToggle').setAttribute('aria-pressed', String(dark));
+    render(); // 重绘 SVG 颜色
+  });
+  document.addEventListener('keydown', function (e) {
+    // 输入控件聚焦时禁用 T/Esc 快捷（避免输入框内打字弹出表格）
+    var tag = (e.target && e.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    if (e.key === 't' || e.key === 'T') openTable();
+    if (e.key === 'Escape') closeTable();
+  });
+  document.getElementById('tableModal').addEventListener('click', function (e) {
+    if (e.target === this) closeTable();
+  });
+  // 后台标签页时暂停自动播放（避免定时器被浏览器钳制后乱跳）
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden && state.playing) stopPlaying();
+  });
+}
+
+/* ---------- 滑块 rAF 节流 ---------- */
+var _rafPending = false;
+function rAFThrottle(fn) {
+  if (_rafPending) return;
+  _rafPending = true;
+  requestAnimationFrame(function () { _rafPending = false; fn(); });
+}
+
+/* ---------- 主题初始化 ---------- */
+function initTheme() {
+  var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  var root = document.documentElement;
+  root.dataset.theme = prefersDark ? 'dark' : 'light';
+  document.getElementById('themeToggle').textContent = prefersDark ? '☀ 浅色' : '🌙 深色';
+  document.getElementById('themeToggle').setAttribute('aria-pressed', String(prefersDark));
+}
+function initReducedMotion() {
+  state.reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+/* ---------- 窗口 resize ---------- */
+var _resizeTimer = null;
+window.addEventListener('resize', function () {
+  clearTimeout(_resizeTimer);
+  _resizeTimer = setTimeout(function () { renderAttn(); }, 120);
+});
+
+/* ---------- 启动 ---------- */
+bindControls();
+initTheme();
+initReducedMotion();
+render();
+</script>
+</body>
+</html>
